@@ -61,6 +61,13 @@ const definedTermSchema = {
   ...(meaning ? { description: meaning } : {}),
   inDefinedTermSet: { '@type': 'DefinedTermSet', name: t.lexicon.title },
 };
+// 延伸閱讀：四念處公式裡的關鍵詞（ātāpī sampajāno satimā…、身受心法隨觀）導向念處經與四念處修法頁。
+// 只列手選詞條，不按出處自動配對（bhikkhu 之類的泛用詞也出現在 MN10）。不影響 title／description。
+const SATIPATTHANA_KEYS = new Set([
+  'satipatthana', 'satimant', 'sampajana', 'atapi', 'abhijjhadomanassa',
+  'kaya', 'citta', 'kayanupassi', 'vedananupassi', 'vedananupassana', 'dhammanupassi',
+]);
+const showSatipatthanaLinks = !noindex && SATIPATTHANA_KEYS.has(key ?? '');
 const provLabel: Record<Provenance, string> = {
   canonical: t.world.provCanonical,
   commentarial: t.world.provCommentarial,
@@ -188,6 +195,16 @@ const provLabel: Record<Provenance, string> = {
         )
       }
     </section>
+    )}
+
+    {showSatipatthanaLinks && (
+      <section class="lex-section">
+        <h2>延伸閱讀</h2>
+        <p>
+          {headword} 是四念處修法裡的用詞。整段經文見<a href={url('/read/mn10')}>念處經（中部10）全文白話對照</a>；
+          修法步驟見<a href={url('/topics/satipatthana-practice')}>四念處的修行方法</a>。
+        </p>
+      </section>
     )}
 
     {/* 在經文裡（字典漏斗：詞活在原句裡＋一鍵讀整段，把查詞導向閱讀） */}
