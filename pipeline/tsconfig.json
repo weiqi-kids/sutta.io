@@ -2,7 +2,8 @@
   "extends": "../tsconfig.base.json",
   "compilerOptions": {
     "types": ["node"],
-    "outDir": "dist"
+    "outDir": "dist",
+    "rootDir": ".."
   },
   "include": ["src/**/*.ts", "../contracts/study_page_types.ts"]
 }

@@ -10,11 +10,26 @@ import type {
   SuttaCrossRefs,
 } from '@tipitaka/contracts';
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
-// site/src/lib → repo 根 data/
-export const DATA_DIR = path.resolve(__dirname, '../../../data');
-const FIXTURES_DIR = path.resolve(__dirname, '../../../fixtures');
-const CONTENT_DIR = path.resolve(__dirname, '../../../content');
+// repo 根：往上找 pnpm-workspace.yaml。不能用「__dirname + 固定 ../../..」：
+// build 時本檔被打包進 dist 內的 chunk，import.meta.url 指向 chunk 位置；Astro 7 的 chunk 層級
+// 與 Astro 5 不同，固定相對路徑會讀不到 data/，動態路由靜默產出 0 頁。先從本檔位置找，再從 cwd 找。
+function findRepoRoot(): string {
+  const starts = [path.dirname(fileURLToPath(import.meta.url)), process.cwd()];
+  for (const start of starts) {
+    let dir = start;
+    for (;;) {
+      if (fs.existsSync(path.join(dir, 'pnpm-workspace.yaml'))) return dir;
+      const up = path.dirname(dir);
+      if (up === dir) break;
+      dir = up;
+    }
+  }
+  throw new Error(`找不到 repo 根（pnpm-workspace.yaml），起點：${starts.join(', ')}`);
+}
+export const REPO_ROOT = findRepoRoot();
+export const DATA_DIR = path.join(REPO_ROOT, 'data');
+const FIXTURES_DIR = path.join(REPO_ROOT, 'fixtures');
+const CONTENT_DIR = path.join(REPO_ROOT, 'content');
 
 function readJsonIfExists<T>(file: string): T | null {
   try {

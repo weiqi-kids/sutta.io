@@ -10,12 +10,12 @@
     "embed": "tsx src/run.ts --only=embed"
   },
   "dependencies": {
-    "@huggingface/transformers": "^3.3.3",
+    "@huggingface/transformers": "^4.3.2",
     "@tipitaka/contracts": "workspace:*",
-    "better-sqlite3": "^11.8.1"
+    "better-sqlite3": "^13.2.0"
   },
   "devDependencies": {
-    "@types/better-sqlite3": "^7.6.12",
-    "@types/node": "^22.10.5"
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^26.6.11"
   }
 }

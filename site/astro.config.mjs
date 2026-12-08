@@ -54,6 +54,8 @@ export default defineConfig({
   base: '/',
   trailingSlash: 'ignore',
   output: 'static',
+  // Astro 7 預設改為 'jsx'（會吃掉行內元素間空白）；維持 Astro 5 的壓縮行為，升級不改頁面輸出。
+  compressHTML: true,
   // /questions 已於 2026-07-08 併入 /topics（分類問題地圖）；保留舊 URL 可達，導向新 hub。
   redirects: {
     '/questions': '/topics',

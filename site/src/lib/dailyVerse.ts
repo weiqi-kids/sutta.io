@@ -4,11 +4,9 @@
 // 沿用主題頁「segment_id build 期解析防捏造」原則。任何無法解析或未 approved 的條目直接略過。
 import fs from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
-import { getSutta } from './data';
+import { getSutta, REPO_ROOT } from './data';
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const POOL_FILE = path.resolve(__dirname, '../../../content/daily/verses.json');
+const POOL_FILE = path.join(REPO_ROOT, 'content/daily/verses.json');
 
 interface PoolEntry {
   segment_id: string;
