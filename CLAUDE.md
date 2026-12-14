@@ -9,9 +9,9 @@
 
 深層需求 = **受苦 ＋ 不信任被稀釋的教法 ＋ 想親自查證**。這需求在中文圈嚴重未被滿足(CBETA 文言無巴利、莊春江服務已入門者、民間/商業佛教「稀釋」厚);在英文圈早被巨頭填滿(SuttaCentral/ATI/DPD)。
 
-→ **英文不是次要市場,是錯的戰場。軸線只有中文受眾**;`/en/` 是鏡像噪音,不給軸線地位(見 [[sutta-io-audience-chinese-only]])。中文性本身就是護城河。
+→ **英文不是次要市場,是錯的戰場。軸線只有中文受眾**;`/en/` 是鏡像噪音,不給軸線地位(見 [[sutta-io-audience-chinese-only]])。2026-12-14 起 `/en/` 收錄試驗中(見下段),策略軸線不變。中文性本身就是護城河。
 
-**`/en/` 不收錄(2026-11-15 用戶拍板)**:`/en/` 全區輸出 `noindex,follow`(`Base.astro` 依 locale 一律加),頁面與網址照留;整區不進 sitemap(`astro.config.mjs` keepInSitemap,sitemap 亦不輸出 en alternate);中文頁不再輸出 hreflang;`robots.txt` **不可**擋 `/en/`(擋了 Google 讀不到 noindex)。build 後守門 `site/scripts/check-en-noindex.mjs` 鎖住以上四點。seo-ops `trackUrls` 不列 `/en/`。要恢復英文收錄須站主重新拍板。
+**`/en/` 重新開放收錄(2026-12-14 用戶拍板,試驗)**:推翻 2026-11-15「`/en/` 整區 noindex」。現況:`/en/` 一般頁可收錄、進 sitemap(含 zh-Hant/en alternate),中英頁互輸出 hreflang(zh-Hant/en/x-default=中文);`/en/read/*`、`/en/agama/<經號>` 與薄詞條照舊 noindex 不進 sitemap,其中文對應頁以 `altNoindex` 不輸出 hreflang。守門 `check-sitemap-noindex.mjs` 照跑(`check-en-noindex.mjs` 已刪)。seo-ops `trackUrls` 加列 `/en/` 主要頁。**判定日 2027-02-01**,看三件事:① `/en/` 的 GSC 曝光與點擊;② 是否有英文查詢詞帶來實際點擊(不只曝光);③ 中文頁曝光與點擊有沒有被拖累。判定結果交站主決定去留。
 
 **暫時的 `sitemap-retired.xml`(2026-12-07 起)**:build 最後一步 `site/scripts/retired-sitemap.mjs` 把 dist 裡 noindex 且不在主 sitemap 的頁列成一份 sitemap、並在 robots.txt 補一行,催 Google 重爬讀到 noindex。不改任何頁的收錄狀態。Google 重爬完就移除,判斷條件與移除步驟寫在該檔檔頭。
 

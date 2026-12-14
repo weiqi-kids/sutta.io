@@ -3,6 +3,8 @@
 // 為什麼要有（2026-12-07）：11 月把 /en/ 整區與出現次數不足的中文詞條設成 noindex 並移出 sitemap，
 // 但頁面一移出 sitemap，Google 就少了回來爬的理由——最後爬取停在設 noindex 之前，還把這些頁當成已收錄，
 // 收窄等於還沒被看到。這份 sitemap 用 lastmod＝設 noindex 的日期，請 Google 回來重爬、讀到 noindex。
+// 2026-12-14 站主拍板 /en/ 重新開放收錄（試驗）：/en/ 一般頁不再 noindex、回到主 sitemap，本檔自然不再列；
+// 仍會列的 /en/ 只剩本來就 noindex 的 /en/read/*、/en/agama/<經號>、薄詞條 /en/lexicon/*。
 // 同款做法見 aeiou.now 的 site/scripts/retired-sitemap.mjs。
 //
 // 這支不改任何頁的 noindex 狀態，只照 build 產物如實列出；主 sitemap（sitemap-index.xml／sitemap-0.xml）不動，
@@ -15,7 +17,7 @@
 //   2. 刪掉本檔，並在 GSC 的 Sitemap 頁移除 sitemap-retired.xml
 // 留著不拿的代價：GSC 會持續回報「已提交的網址標示為 noindex」，蓋掉真正的不同步警訊。
 //
-// 必須排在 check-sitemap-noindex.mjs、check-en-noindex.mjs 之後跑：那兩支把 dist 裡所有 sitemap*.xml
+// 必須排在 check-sitemap-noindex.mjs 之後跑：它把 dist 裡所有 sitemap*.xml
 // 都當成「請收錄」來檢查，本檔是刻意列 noindex 頁，先產出會被擋。
 // 用法：node scripts/retired-sitemap.mjs [dist 目錄，預設 dist]
 import { readFileSync, readdirSync, statSync, writeFileSync, existsSync, appendFileSync } from 'node:fs';
@@ -27,7 +29,7 @@ const OUT = 'sitemap-retired.xml';
 const ORIGIN = 'https://sutta.io'; // 與 astro.config.mjs 的 site 一致
 
 // 設 noindex 的日期（歷史事實，來源＝git 歷史與 astro.config.mjs 註解）
-const EN_DATE = '2026-11-20'; // /en/ 整區 noindex 上線
+const EN_DATE = '2026-11-20'; // /en/ 整區 noindex 上線日（2026-12-14 已撤回）；現只用於仍 noindex 的 /en/ 頁當 lastmod
 const OCC_RAISED_DATE = '2026-11-01'; // 詞條門檻調高那天，新落到門檻下的詞條
 const OCC_MIN_BEFORE = 8; // 調高前的門檻；出現次數在此之上、現行門檻之下＝11/01 才變 noindex
 const LEX_BASE_DATE = '2026-07-14'; // 現行詞條判準定案日；更早就不可收錄的空殼詞條以此為準
