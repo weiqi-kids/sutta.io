@@ -1,0 +1,6745 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T12:00:27.118Z",
+  "ga4": {
+    "range": "7daysAgo..yesterday",
+    "sessions": 106,
+    "users": 268,
+    "views": 299,
+    "avgDurationSec": 19,
+    "engagedSessions": 33,
+    "botFiltered": {
+      "sessions": 170,
+      "engaged": 0,
+      "rawSessions": 276,
+      "rawEngaged": 33,
+      "groups": [
+        "China/Direct",
+        "United States/Direct"
+      ]
+    },
+    "taiwanOrganicSessions": 25,
+    "channelsRange": "8daysAgo..2daysAgo",
+    "channels": [
+      {
+        "channel": "Direct",
+        "sessions": 38,
+        "engaged": 2
+      },
+      {
+        "channel": "Organic Search",
+        "sessions": 33,
+        "engaged": 23
+      },
+      {
+        "channel": "Unassigned",
+        "sessions": 7,
+        "engaged": 0
+      },
+      {
+        "channel": "AI Assistant",
+        "sessions": 4,
+        "engaged": 3
+      },
+      {
+        "channel": "Organic Social",
+        "sessions": 1,
+        "engaged": 1
+      },
+      {
+        "channel": "Referral",
+        "sessions": 1,
+        "engaged": 0
+      }
+    ],
+    "topPages": [
+      {
+        "path": "/",
+        "views": 36
+      },
+      {
+        "path": "/agama/ma98/",
+        "views": 8
+      },
+      {
+        "path": "/topics/",
+        "views": 8
+      },
+      {
+        "path": "/nikaya/",
+        "views": 7
+      },
+      {
+        "path": "/topics/satipatthana-practice/",
+        "views": 7
+      },
+      {
+        "path": "/agama/",
+        "views": 6
+      },
+      {
+        "path": "/browse/",
+        "views": 6
+      },
+      {
+        "path": "/en/topics/anapanasati/",
+        "views": 6
+      },
+      {
+        "path": "/read/mn10/",
+        "views": 6
+      },
+      {
+        "path": "/topics/anatta/",
+        "views": 6
+      },
+      {
+        "path": "/topics/dependent-origination/",
+        "views": 6
+      },
+      {
+        "path": "/topics/letting-go/",
+        "views": 6
+      },
+      {
+        "path": "/agama/ma10/",
+        "views": 5
+      },
+      {
+        "path": "/agama/ma99/",
+        "views": 5
+      },
+      {
+        "path": "/en/nikaya/",
+        "views": 5
+      }
+    ],
+    "aiReferrals": {
+      "range": "28daysAgo..yesterday",
+      "total": 12,
+      "engaged": 6,
+      "sources": [
+        {
+          "source": "chatgpt.com",
+          "sessions": 12,
+          "engaged": 6
+        }
+      ]
+    },
+    "daily": [
+      {
+        "date": "2026-10-23",
+        "sessions": 10,
+        "avgDurationSec": 8,
+        "engaged": 1,
+        "taiwanOrganic": 0
+      },
+      {
+        "date": "2026-10-24",
+        "sessions": 17,
+        "avgDurationSec": 78,
+        "engaged": 5,
+        "taiwanOrganic": 3
+      },
+      {
+        "date": "2026-10-25",
+        "sessions": 18,
+        "avgDurationSec": 12,
+        "engaged": 5,
+        "taiwanOrganic": 1
+      },
+      {
+        "date": "2026-10-26",
+        "sessions": 10,
+        "avgDurationSec": 29,
+        "engaged": 3,
+        "taiwanOrganic": 4
+      },
+      {
+        "date": "2026-10-27",
+        "sessions": 16,
+        "avgDurationSec": 4,
+        "engaged": 1,
+        "taiwanOrganic": 2
+      },
+      {
+        "date": "2026-10-28",
+        "sessions": 15,
+        "avgDurationSec": 12,
+        "engaged": 4,
+        "taiwanOrganic": 3
+      },
+      {
+        "date": "2026-10-29",
+        "sessions": 9,
+        "avgDurationSec": 190,
+        "engaged": 3,
+        "taiwanOrganic": 1
+      },
+      {
+        "date": "2026-10-30",
+        "sessions": 9,
+        "avgDurationSec": 14,
+        "engaged": 4,
+        "taiwanOrganic": 0
+      },
+      {
+        "date": "2026-10-31",
+        "sessions": 7,
+        "avgDurationSec": 3,
+        "engaged": 0,
+        "taiwanOrganic": 0
+      },
+      {
+        "date": "2026-11-01",
+        "sessions": 10,
+        "avgDurationSec": 4,
+        "engaged": 1,
+        "taiwanOrganic": 1
+      },
+      {
+        "date": "2026-11-02",
+        "sessions": 9,
+        "avgDurationSec": 15,
+        "engaged": 5,
+        "taiwanOrganic": 5
+      },
+      {
+        "date": "2026-11-03",
+        "sessions": 14,
+        "avgDurationSec": 6,
+        "engaged": 1,
+        "taiwanOrganic": 2
+      },
+      {
+        "date": "2026-11-04",
+        "sessions": 8,
+        "avgDurationSec": 151,
+        "engaged": 1,
+        "taiwanOrganic": 2
+      },
+      {
+        "date": "2026-11-05",
+        "sessions": 25,
+        "avgDurationSec": 8,
+        "engaged": 2,
+        "taiwanOrganic": 2
+      },
+      {
+        "date": "2026-11-06",
+        "sessions": 12,
+        "avgDurationSec": 17,
+        "engaged": 2,
+        "taiwanOrganic": 2
+      },
+      {
+        "date": "2026-11-07",
+        "sessions": 9,
+        "avgDurationSec": 6,
+        "engaged": 1,
+        "taiwanOrganic": 3
+      },
+      {
+        "date": "2026-11-08",
+        "sessions": 11,
+        "avgDurationSec": 20,
+        "engaged": 1,
+        "taiwanOrganic": 3
+      },
+      {
+        "date": "2026-11-09",
+        "sessions": 18,
+        "avgDurationSec": 16,
+        "engaged": 3,
+        "taiwanOrganic": 2
+      },
+      {
+        "date": "2026-11-10",
+        "sessions": 17,
+        "avgDurationSec": 19,
+        "engaged": 5,
+        "taiwanOrganic": 4
+      },
+      {
+        "date": "2026-11-11",
+        "sessions": 30,
+        "avgDurationSec": 21,
+        "engaged": 10,
+        "taiwanOrganic": 7
+      },
+      {
+        "date": "2026-11-12",
+        "sessions": 22,
+        "avgDurationSec": 91,
+        "engaged": 3,
+        "taiwanOrganic": 3
+      },
+      {
+        "date": "2026-11-13",
+        "sessions": 11,
+        "avgDurationSec": 8,
+        "engaged": 3,
+        "taiwanOrganic": 4
+      },
+      {
+        "date": "2026-11-14",
+        "sessions": 4,
+        "avgDurationSec": 60,
+        "engaged": 1,
+        "taiwanOrganic": 1
+      },
+      {
+        "date": "2026-11-15",
+        "sessions": 7,
+        "avgDurationSec": 25,
+        "engaged": 5,
+        "taiwanOrganic": 2
+      },
+      {
+        "date": "2026-11-16",
+        "sessions": 11,
+        "avgDurationSec": 8,
+        "engaged": 3,
+        "taiwanOrganic": 3
+      },
+      {
+        "date": "2026-11-17",
+        "sessions": 18,
+        "avgDurationSec": 210,
+        "engaged": 8,
+        "taiwanOrganic": 5
+      },
+      {
+        "date": "2026-11-18",
+        "sessions": 19,
+        "avgDurationSec": 47,
+        "engaged": 6,
+        "taiwanOrganic": 9
+      },
+      {
+        "date": "2026-11-19",
+        "sessions": 22,
+        "avgDurationSec": 142,
+        "engaged": 14,
+        "taiwanOrganic": 8
+      },
+      {
+        "date": "2026-11-20",
+        "sessions": 18,
+        "avgDurationSec": 82,
+        "engaged": 6,
+        "taiwanOrganic": 2
+      },
+      {
+        "date": "2026-11-21",
+        "sessions": 13,
+        "avgDurationSec": 258,
+        "engaged": 3,
+        "taiwanOrganic": 2
+      },
+      {
+        "date": "2026-11-22",
+        "sessions": 32,
+        "avgDurationSec": 2,
+        "engaged": 0,
+        "taiwanOrganic": 0
+      },
+      {
+        "date": "2026-11-23",
+        "sessions": 20,
+        "avgDurationSec": 3,
+        "engaged": 1,
+        "taiwanOrganic": 1
+      },
+      {
+        "date": "2026-11-24",
+        "sessions": 33,
+        "avgDurationSec": 73,
+        "engaged": 3,
+        "taiwanOrganic": 3
+      },
+      {
+        "date": "2026-11-25",
+        "sessions": 14,
+        "avgDurationSec": 29,
+        "engaged": 4,
+        "taiwanOrganic": 2
+      },
+      {
+        "date": "2026-11-26",
+        "sessions": 30,
+        "avgDurationSec": 96,
+        "engaged": 8,
+        "taiwanOrganic": 6
+      },
+      {
+        "date": "2026-11-27",
+        "sessions": 20,
+        "avgDurationSec": 4,
+        "engaged": 2,
+        "taiwanOrganic": 1
+      },
+      {
+        "date": "2026-11-28",
+        "sessions": 13,
+        "avgDurationSec": 1,
+        "engaged": 0,
+        "taiwanOrganic": 0
+      },
+      {
+        "date": "2026-11-29",
+        "sessions": 13,
+        "avgDurationSec": 6,
+        "engaged": 1,
+        "taiwanOrganic": 0
+      },
+      {
+        "date": "2026-11-30",
+        "sessions": 11,
+        "avgDurationSec": 2,
+        "engaged": 0,
+        "taiwanOrganic": 1
+      },
+      {
+        "date": "2026-12-01",
+        "sessions": 15,
+        "avgDurationSec": 4,
+        "engaged": 2,
+        "taiwanOrganic": 1
+      },
+      {
+        "date": "2026-12-02",
+        "sessions": 14,
+        "avgDurationSec": 3,
+        "engaged": 1,
+        "taiwanOrganic": 2
+      },
+      {
+        "date": "2026-12-03",
+        "sessions": 8,
+        "avgDurationSec": 17,
+        "engaged": 2,
+        "taiwanOrganic": 1
+      },
+      {
+        "date": "2026-12-04",
+        "sessions": 19,
+        "avgDurationSec": 7,
+        "engaged": 2,
+        "taiwanOrganic": 1
+      },
+      {
+        "date": "2026-12-05",
+        "sessions": 58,
+        "avgDurationSec": 29,
+        "engaged": 6,
+        "taiwanOrganic": 4
+      },
+      {
+        "date": "2026-12-06",
+        "sessions": 114,
+        "avgDurationSec": 29,
+        "engaged": 3,
+        "taiwanOrganic": 0
+      },
+      {
+        "date": "2026-12-07",
+        "sessions": 79,
+        "avgDurationSec": 33,
+        "engaged": 4,
+        "taiwanOrganic": 3
+      },
+      {
+        "date": "2026-12-08",
+        "sessions": 46,
+        "avgDurationSec": 4,
+        "engaged": 1,
+        "taiwanOrganic": 1
+      },
+      {
+        "date": "2026-12-09",
+        "sessions": 34,
+        "avgDurationSec": 2,
+        "engaged": 2,
+        "taiwanOrganic": 0
+      },
+      {
+        "date": "2026-12-10",
+        "sessions": 26,
+        "avgDurationSec": 70,
+        "engaged": 3,
+        "taiwanOrganic": 1
+      },
+      {
+        "date": "2026-12-11",
+        "sessions": 50,
+        "avgDurationSec": 19,
+        "engaged": 7,
+        "taiwanOrganic": 4
+      },
+      {
+        "date": "2026-12-12",
+        "sessions": 31,
+        "avgDurationSec": 6,
+        "engaged": 3,
+        "taiwanOrganic": 0
+      },
+      {
+        "date": "2026-12-13",
+        "sessions": 31,
+        "avgDurationSec": 21,
+        "engaged": 3,
+        "taiwanOrganic": 5
+      },
+      {
+        "date": "2026-12-14",
+        "sessions": 42,
+        "avgDurationSec": 47,
+        "engaged": 7,
+        "taiwanOrganic": 3
+      },
+      {
+        "date": "2026-12-15",
+        "sessions": 32,
+        "avgDurationSec": 24,
+        "engaged": 5,
+        "taiwanOrganic": 4
+      },
+      {
+        "date": "2026-12-16",
+        "sessions": 26,
+        "avgDurationSec": 1,
+        "engaged": 1,
+        "taiwanOrganic": 1
+      },
+      {
+        "date": "2026-12-17",
+        "sessions": 64,
+        "avgDurationSec": 9,
+        "engaged": 7,
+        "taiwanOrganic": 8,
+        "attributionPending": true
+      }
+    ]
+  },
+  "gsc": {
+    "range": "2026-12-08..2026-12-15",
+    "totals": {
+      "clicks": 13,
+      "impressions": 742,
+      "ctr": 0.01752021563342318,
+      "position": 13.950134770889488
+    },
+    "daily": {
+      "range": "2026-11-17..2026-12-15",
+      "days": [
+        {
+          "date": "2026-11-17",
+          "impressions": 82,
+          "clicks": 1
+        },
+        {
+          "date": "2026-11-18",
+          "impressions": 141,
+          "clicks": 5
+        },
+        {
+          "date": "2026-11-19",
+          "impressions": 136,
+          "clicks": 2
+        },
+        {
+          "date": "2026-11-20",
+          "impressions": 151,
+          "clicks": 2
+        },
+        {
+          "date": "2026-11-21",
+          "impressions": 82,
+          "clicks": 1
+        },
+        {
+          "date": "2026-11-22",
+          "impressions": 2,
+          "clicks": 0
+        },
+        {
+          "date": "2026-11-23",
+          "impressions": 2,
+          "clicks": 0
+        },
+        {
+          "date": "2026-11-24",
+          "impressions": 121,
+          "clicks": 0
+        },
+        {
+          "date": "2026-11-25",
+          "impressions": 196,
+          "clicks": 3
+        },
+        {
+          "date": "2026-11-26",
+          "impressions": 36,
+          "clicks": 0
+        },
+        {
+          "date": "2026-11-27",
+          "impressions": 4,
+          "clicks": 0
+        },
+        {
+          "date": "2026-11-28",
+          "impressions": 5,
+          "clicks": 0
+        },
+        {
+          "date": "2026-11-29",
+          "impressions": 2,
+          "clicks": 0
+        },
+        {
+          "date": "2026-11-30",
+          "impressions": 6,
+          "clicks": 0
+        },
+        {
+          "date": "2026-12-01",
+          "impressions": 7,
+          "clicks": 0
+        },
+        {
+          "date": "2026-12-02",
+          "impressions": 4,
+          "clicks": 0
+        },
+        {
+          "date": "2026-12-03",
+          "impressions": 6,
+          "clicks": 0
+        },
+        {
+          "date": "2026-12-04",
+          "impressions": 81,
+          "clicks": 2
+        },
+        {
+          "date": "2026-12-05",
+          "impressions": 116,
+          "clicks": 5
+        },
+        {
+          "date": "2026-12-06",
+          "impressions": 3,
+          "clicks": 0
+        },
+        {
+          "date": "2026-12-07",
+          "impressions": 15,
+          "clicks": 0
+        },
+        {
+          "date": "2026-12-08",
+          "impressions": 51,
+          "clicks": 0
+        },
+        {
+          "date": "2026-12-09",
+          "impressions": 17,
+          "clicks": 0
+        },
+        {
+          "date": "2026-12-10",
+          "impressions": 311,
+          "clicks": 1
+        },
+        {
+          "date": "2026-12-11",
+          "impressions": 153,
+          "clicks": 5
+        },
+        {
+          "date": "2026-12-12",
+          "impressions": 13,
+          "clicks": 1
+        },
+        {
+          "date": "2026-12-13",
+          "impressions": 163,
+          "clicks": 6
+        },
+        {
+          "date": "2026-12-14",
+          "impressions": 24,
+          "clicks": 0
+        },
+        {
+          "date": "2026-12-15",
+          "impressions": 10,
+          "clicks": 0
+        }
+      ]
+    },
+    "topQueries": [
+      {
+        "query": "nikayas",
+        "clicks": 1,
+        "impressions": 5,
+        "ctr": 0.2,
+        "position": 6.6
+      },
+      {
+        "query": "tathagata",
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 6
+      },
+      {
+        "query": "中阿含經白話文",
+        "clicks": 1,
+        "impressions": 7,
+        "ctr": 0.14285714285714285,
+        "position": 1.1428571428571428
+      },
+      {
+        "query": "5 nikayas",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "query": "addasa",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "query": "anapanasati",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 50.5
+      },
+      {
+        "query": "anathapindika",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 12
+      },
+      {
+        "query": "anatta",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 69.5
+      },
+      {
+        "query": "anatta buddhism",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 58
+      },
+      {
+        "query": "anatta in buddhism",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 60
+      },
+      {
+        "query": "anatta no self",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 71
+      },
+      {
+        "query": "anattā",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 47.666666666666664
+      },
+      {
+        "query": "annata buddhism",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 54.5
+      },
+      {
+        "query": "annata meaning",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 33
+      },
+      {
+        "query": "anuruddho",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 6.666666666666667
+      },
+      {
+        "query": "avijjā",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "query": "brahma definition",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 18
+      },
+      {
+        "query": "buhta",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "query": "by word count",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "query": "definition of anatta",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 56
+      },
+      {
+        "query": "deseti",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "query": "domanassa",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "query": "dutiya",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "query": "er porer ta",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "query": "gotamas",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 34.5
+      }
+    ],
+    "topPages": [
+      {
+        "page": "https://sutta.io/agama/",
+        "clicks": 3,
+        "impressions": 18,
+        "ctr": 0.16666666666666666,
+        "position": 3.7777777777777777
+      },
+      {
+        "page": "https://sutta.io/en/nikaya/",
+        "clicks": 2,
+        "impressions": 73,
+        "ctr": 0.0273972602739726,
+        "position": 10.246575342465754
+      },
+      {
+        "page": "https://sutta.io/en/topics/anapanasati/",
+        "clicks": 1,
+        "impressions": 21,
+        "ctr": 0.047619047619047616,
+        "position": 29.142857142857142
+      },
+      {
+        "page": "https://sutta.io/en/topics/marana/",
+        "clicks": 1,
+        "impressions": 9,
+        "ctr": 0.1111111111111111,
+        "position": 6.666666666666667
+      },
+      {
+        "page": "https://sutta.io/lexicon/sassatisamam/",
+        "clicks": 1,
+        "impressions": 1,
+        "ctr": 1,
+        "position": 2
+      },
+      {
+        "page": "https://sutta.io/lexicon/tathagata/",
+        "clicks": 1,
+        "impressions": 7,
+        "ctr": 0.14285714285714285,
+        "position": 6.142857142857143
+      },
+      {
+        "page": "https://sutta.io/nikaya/",
+        "clicks": 1,
+        "impressions": 51,
+        "ctr": 0.0196078431372549,
+        "position": 3.176470588235294
+      },
+      {
+        "page": "https://sutta.io/read/mn21/",
+        "clicks": 1,
+        "impressions": 6,
+        "ctr": 0.16666666666666666,
+        "position": 5.166666666666667
+      },
+      {
+        "page": "https://sutta.io/search/",
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 8.5
+      },
+      {
+        "page": "https://sutta.io/topics/satipatthana/",
+        "clicks": 1,
+        "impressions": 1,
+        "ctr": 1,
+        "position": 8
+      },
+      {
+        "page": "https://sutta.io/",
+        "clicks": 0,
+        "impressions": 45,
+        "ctr": 0,
+        "position": 17.266666666666666
+      },
+      {
+        "page": "https://sutta.io/about/",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 10.714285714285714
+      },
+      {
+        "page": "https://sutta.io/browse/",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 25.428571428571427
+      },
+      {
+        "page": "https://sutta.io/en/",
+        "clicks": 0,
+        "impressions": 41,
+        "ctr": 0,
+        "position": 22.926829268292682
+      },
+      {
+        "page": "https://sutta.io/en/about/",
+        "clicks": 0,
+        "impressions": 56,
+        "ctr": 0,
+        "position": 20.196428571428573
+      },
+      {
+        "page": "https://sutta.io/en/agama/",
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 14.153846153846153
+      },
+      {
+        "page": "https://sutta.io/en/browse/",
+        "clicks": 0,
+        "impressions": 40,
+        "ctr": 0,
+        "position": 20.6
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/",
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 15.583333333333334
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/abbhannasi/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/abhijjhadomanassa/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/addasa/",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 9.833333333333334
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/agati/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/amanasikara/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/ananta/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/anapanassati/",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 5.666666666666667
+      }
+    ],
+    "appearance": {
+      "rows": []
+    },
+    "groupTotals": {
+      "主題頁": {
+        "imp": 49,
+        "clk": 1,
+        "n": 12
+      },
+      "經文": {
+        "imp": 18,
+        "clk": 1,
+        "n": 8
+      },
+      "辭典": {
+        "imp": 164,
+        "clk": 2,
+        "n": 94
+      },
+      "英文版": {
+        "imp": 403,
+        "clk": 4,
+        "n": 66
+      },
+      "中阿含總覽": {
+        "imp": 18,
+        "clk": 3,
+        "n": 1
+      },
+      "尼柯耶導覽": {
+        "imp": 51,
+        "clk": 1,
+        "n": 1
+      },
+      "經文目錄": {
+        "imp": 7,
+        "clk": 0,
+        "n": 1
+      }
+    },
+    "channelHealth": {
+      "主題頁": {
+        "imp": 49,
+        "clk": 1,
+        "ctr": 0.02040816326530612,
+        "position": 14.020408163265307,
+        "pagesWithImpressions": 12,
+        "bands": {
+          "前3": 14,
+          "4-5": 0,
+          "6-8": 1,
+          "9-15": 20,
+          "16+": 14
+        },
+        "bandStats": {
+          "前3": {
+            "pages": 2,
+            "imp": 14,
+            "clicks": 0,
+            "ctr": 0
+          },
+          "4-5": {
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          },
+          "6-8": {
+            "pages": 1,
+            "imp": 1,
+            "clicks": 1,
+            "ctr": 1
+          },
+          "9-15": {
+            "pages": 6,
+            "imp": 20,
+            "clicks": 0,
+            "ctr": 0
+          },
+          "16+": {
+            "pages": 3,
+            "imp": 14,
+            "clicks": 0,
+            "ctr": 0
+          }
+        },
+        "opportunityBands": [
+          {
+            "band": "4-5",
+            "action": "snippet",
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          },
+          {
+            "band": "6-8",
+            "action": "intent",
+            "pages": 1,
+            "imp": 1,
+            "clicks": 1,
+            "ctr": 1
+          },
+          {
+            "band": "9-15",
+            "action": "rescue",
+            "pages": 6,
+            "imp": 20,
+            "clicks": 0,
+            "ctr": 0
+          }
+        ],
+        "topPage": {
+          "page": "https://sutta.io/topics/anatta/",
+          "imp": 10
+        },
+        "cliff": [],
+        "rescue": []
+      },
+      "經文": {
+        "imp": 18,
+        "clk": 1,
+        "ctr": 0.05555555555555555,
+        "position": 3.6666666666666665,
+        "pagesWithImpressions": 8,
+        "bands": {
+          "前3": 7,
+          "4-5": 11,
+          "6-8": 0,
+          "9-15": 0,
+          "16+": 0
+        },
+        "bandStats": {
+          "前3": {
+            "pages": 3,
+            "imp": 7,
+            "clicks": 0,
+            "ctr": 0
+          },
+          "4-5": {
+            "pages": 5,
+            "imp": 11,
+            "clicks": 1,
+            "ctr": 0.09090909090909091
+          },
+          "6-8": {
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          },
+          "9-15": {
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          },
+          "16+": {
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          }
+        },
+        "opportunityBands": [
+          {
+            "band": "4-5",
+            "action": "snippet",
+            "pages": 5,
+            "imp": 11,
+            "clicks": 1,
+            "ctr": 0.09090909090909091
+          },
+          {
+            "band": "6-8",
+            "action": "intent",
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          },
+          {
+            "band": "9-15",
+            "action": "rescue",
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          }
+        ],
+        "topPage": {
+          "page": "https://sutta.io/read/mn21/",
+          "imp": 6
+        },
+        "cliff": [],
+        "rescue": []
+      },
+      "辭典": {
+        "imp": 164,
+        "clk": 2,
+        "ctr": 0.012195121951219513,
+        "position": 7.670731707317073,
+        "pagesWithImpressions": 94,
+        "bands": {
+          "前3": 33,
+          "4-5": 26,
+          "6-8": 69,
+          "9-15": 30,
+          "16+": 6
+        },
+        "bandStats": {
+          "前3": {
+            "pages": 29,
+            "imp": 33,
+            "clicks": 1,
+            "ctr": 0.030303030303030304
+          },
+          "4-5": {
+            "pages": 19,
+            "imp": 26,
+            "clicks": 0,
+            "ctr": 0
+          },
+          "6-8": {
+            "pages": 26,
+            "imp": 69,
+            "clicks": 1,
+            "ctr": 0.014492753623188406
+          },
+          "9-15": {
+            "pages": 16,
+            "imp": 30,
+            "clicks": 0,
+            "ctr": 0
+          },
+          "16+": {
+            "pages": 4,
+            "imp": 6,
+            "clicks": 0,
+            "ctr": 0
+          }
+        },
+        "opportunityBands": [
+          {
+            "band": "4-5",
+            "action": "snippet",
+            "pages": 19,
+            "imp": 26,
+            "clicks": 0,
+            "ctr": 0
+          },
+          {
+            "band": "6-8",
+            "action": "intent",
+            "pages": 26,
+            "imp": 69,
+            "clicks": 1,
+            "ctr": 0.014492753623188406
+          },
+          {
+            "band": "9-15",
+            "action": "rescue",
+            "pages": 16,
+            "imp": 30,
+            "clicks": 0,
+            "ctr": 0
+          }
+        ],
+        "topPage": {
+          "page": "https://sutta.io/lexicon/kala/",
+          "imp": 18
+        },
+        "cliff": [],
+        "rescue": []
+      },
+      "英文版": {
+        "imp": 403,
+        "clk": 4,
+        "ctr": 0.009925558312655087,
+        "position": 18.327543424317618,
+        "pagesWithImpressions": 66,
+        "bands": {
+          "前3": 13,
+          "4-5": 5,
+          "6-8": 28,
+          "9-15": 128,
+          "16+": 229
+        },
+        "bandStats": {
+          "前3": {
+            "pages": 9,
+            "imp": 13,
+            "clicks": 0,
+            "ctr": 0
+          },
+          "4-5": {
+            "pages": 5,
+            "imp": 5,
+            "clicks": 0,
+            "ctr": 0
+          },
+          "6-8": {
+            "pages": 17,
+            "imp": 28,
+            "clicks": 1,
+            "ctr": 0.03571428571428571
+          },
+          "9-15": {
+            "pages": 18,
+            "imp": 128,
+            "clicks": 2,
+            "ctr": 0.015625
+          },
+          "16+": {
+            "pages": 17,
+            "imp": 229,
+            "clicks": 1,
+            "ctr": 0.004366812227074236
+          }
+        },
+        "opportunityBands": [
+          {
+            "band": "4-5",
+            "action": "snippet",
+            "pages": 5,
+            "imp": 5,
+            "clicks": 0,
+            "ctr": 0
+          },
+          {
+            "band": "6-8",
+            "action": "intent",
+            "pages": 17,
+            "imp": 28,
+            "clicks": 1,
+            "ctr": 0.03571428571428571
+          },
+          {
+            "band": "9-15",
+            "action": "rescue",
+            "pages": 18,
+            "imp": 128,
+            "clicks": 2,
+            "ctr": 0.015625
+          }
+        ],
+        "topPage": {
+          "page": "https://sutta.io/en/nikaya/",
+          "imp": 73
+        },
+        "cliff": [],
+        "rescue": []
+      },
+      "中阿含總覽": {
+        "imp": 18,
+        "clk": 3,
+        "ctr": 0.16666666666666666,
+        "position": 3.7777777777777777,
+        "pagesWithImpressions": 1,
+        "bands": {
+          "前3": 0,
+          "4-5": 18,
+          "6-8": 0,
+          "9-15": 0,
+          "16+": 0
+        },
+        "bandStats": {
+          "前3": {
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          },
+          "4-5": {
+            "pages": 1,
+            "imp": 18,
+            "clicks": 3,
+            "ctr": 0.16666666666666666
+          },
+          "6-8": {
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          },
+          "9-15": {
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          },
+          "16+": {
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          }
+        },
+        "opportunityBands": [
+          {
+            "band": "4-5",
+            "action": "snippet",
+            "pages": 1,
+            "imp": 18,
+            "clicks": 3,
+            "ctr": 0.16666666666666666
+          },
+          {
+            "band": "6-8",
+            "action": "intent",
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          },
+          {
+            "band": "9-15",
+            "action": "rescue",
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          }
+        ],
+        "topPage": {
+          "page": "https://sutta.io/agama/",
+          "imp": 18
+        },
+        "cliff": [],
+        "rescue": []
+      },
+      "尼柯耶導覽": {
+        "imp": 51,
+        "clk": 1,
+        "ctr": 0.0196078431372549,
+        "position": 3.176470588235294,
+        "pagesWithImpressions": 1,
+        "bands": {
+          "前3": 51,
+          "4-5": 0,
+          "6-8": 0,
+          "9-15": 0,
+          "16+": 0
+        },
+        "bandStats": {
+          "前3": {
+            "pages": 1,
+            "imp": 51,
+            "clicks": 1,
+            "ctr": 0.0196078431372549
+          },
+          "4-5": {
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          },
+          "6-8": {
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          },
+          "9-15": {
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          },
+          "16+": {
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          }
+        },
+        "opportunityBands": [
+          {
+            "band": "4-5",
+            "action": "snippet",
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          },
+          {
+            "band": "6-8",
+            "action": "intent",
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          },
+          {
+            "band": "9-15",
+            "action": "rescue",
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          }
+        ],
+        "topPage": {
+          "page": "https://sutta.io/nikaya/",
+          "imp": 51
+        },
+        "cliff": [],
+        "rescue": []
+      },
+      "經文目錄": {
+        "imp": 7,
+        "clk": 0,
+        "ctr": 0,
+        "position": 25.428571428571427,
+        "pagesWithImpressions": 1,
+        "bands": {
+          "前3": 0,
+          "4-5": 0,
+          "6-8": 0,
+          "9-15": 0,
+          "16+": 7
+        },
+        "bandStats": {
+          "前3": {
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          },
+          "4-5": {
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          },
+          "6-8": {
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          },
+          "9-15": {
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          },
+          "16+": {
+            "pages": 1,
+            "imp": 7,
+            "clicks": 0,
+            "ctr": 0
+          }
+        },
+        "opportunityBands": [
+          {
+            "band": "4-5",
+            "action": "snippet",
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          },
+          {
+            "band": "6-8",
+            "action": "intent",
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          },
+          {
+            "band": "9-15",
+            "action": "rescue",
+            "pages": 0,
+            "imp": 0,
+            "clicks": 0,
+            "ctr": 0
+          }
+        ],
+        "topPage": {
+          "page": "https://sutta.io/browse/",
+          "imp": 7
+        },
+        "cliff": [],
+        "rescue": []
+      }
+    },
+    "positionBands": [
+      {
+        "band": "前3",
+        "pages": 44,
+        "imp": 118,
+        "clicks": 2,
+        "ctr": 0.01694915254237288
+      },
+      {
+        "band": "4-5",
+        "pages": 30,
+        "imp": 60,
+        "clicks": 4,
+        "ctr": 0.06666666666666667
+      },
+      {
+        "band": "6-8",
+        "pages": 44,
+        "imp": 98,
+        "clicks": 3,
+        "ctr": 0.030612244897959183
+      },
+      {
+        "band": "9-15",
+        "pages": 42,
+        "imp": 187,
+        "clicks": 3,
+        "ctr": 0.016042780748663103
+      },
+      {
+        "band": "16+",
+        "pages": 26,
+        "imp": 301,
+        "clicks": 1,
+        "ctr": 0.0033222591362126247
+      }
+    ],
+    "pageQueryCross": [
+      {
+        "page": "https://sutta.io/agama/",
+        "query": "中阿含經白話文",
+        "clicks": 1,
+        "impressions": 7,
+        "ctr": 0.14285714285714285,
+        "position": 1.1428571428571428
+      },
+      {
+        "page": "https://sutta.io/en/nikaya/",
+        "query": "nikayas",
+        "clicks": 1,
+        "impressions": 5,
+        "ctr": 0.2,
+        "position": 6.6
+      },
+      {
+        "page": "https://sutta.io/lexicon/tathagata/",
+        "query": "tathagata",
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 6
+      },
+      {
+        "page": "https://sutta.io/",
+        "query": "sutta",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "page": "https://sutta.io/",
+        "query": "閻浮提",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 84
+      },
+      {
+        "page": "https://sutta.io/browse/",
+        "query": "莊春江工作站",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 43
+      },
+      {
+        "page": "https://sutta.io/en/",
+        "query": "pali canon ai",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 28
+      },
+      {
+        "page": "https://sutta.io/en/browse/",
+        "query": "sat buddhism",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 61
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/addasa/",
+        "query": "addasa",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/anuruddha/",
+        "query": "anuruddho",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 6.666666666666667
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/brahma/",
+        "query": "brahma definition",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 18
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/deseti/",
+        "query": "deseti",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/domanassa/",
+        "query": "domanassa",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/dutiya/",
+        "query": "dutiya",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/gotama/",
+        "query": "gotamas",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 34.5
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/gotama/",
+        "query": "site:gotamabuddhism.org",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 97
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/kala/",
+        "query": "kāla",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 46
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/karoti/",
+        "query": "karuthi meaning in english",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 45
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/katama/",
+        "query": "site:www.katahum.com",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 98
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/mahanama/",
+        "query": "site:www.monan-ma.com",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 92
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/papaka/",
+        "query": "papaka meaning",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/pavisi/",
+        "query": "pavisi",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/saka/",
+        "query": "saka language",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/samana/",
+        "query": "samaṇa buddhism",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/samana/",
+        "query": "site:www.samaanata.com",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 98
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/tatiya/",
+        "query": "tatiya",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 12
+      },
+      {
+        "page": "https://sutta.io/en/nikaya/",
+        "query": "5 nikayas",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://sutta.io/en/nikaya/",
+        "query": "by word count",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "page": "https://sutta.io/en/nikaya/",
+        "query": "er porer ta",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "page": "https://sutta.io/en/nikaya/",
+        "query": "nikaya",
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 9.9
+      },
+      {
+        "page": "https://sutta.io/en/nikaya/",
+        "query": "nikaya buddhism",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "page": "https://sutta.io/en/nikaya/",
+        "query": "nikaya meaning",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "page": "https://sutta.io/en/nikaya/",
+        "query": "nikāyas",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 6.8
+      },
+      {
+        "page": "https://sutta.io/en/topics/anapanasati/",
+        "query": "anapanasati",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 50.5
+      },
+      {
+        "page": "https://sutta.io/en/topics/anatta/",
+        "query": "anatta",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 69.5
+      },
+      {
+        "page": "https://sutta.io/en/topics/anatta/",
+        "query": "anatta buddhism",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 58
+      },
+      {
+        "page": "https://sutta.io/en/topics/anatta/",
+        "query": "anatta in buddhism",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 60
+      },
+      {
+        "page": "https://sutta.io/en/topics/anatta/",
+        "query": "anatta no self",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 71
+      },
+      {
+        "page": "https://sutta.io/en/topics/anatta/",
+        "query": "anattā",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 47.666666666666664
+      },
+      {
+        "page": "https://sutta.io/en/topics/anatta/",
+        "query": "annata buddhism",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 54.5
+      },
+      {
+        "page": "https://sutta.io/en/topics/anatta/",
+        "query": "annata meaning",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 33
+      },
+      {
+        "page": "https://sutta.io/en/topics/anatta/",
+        "query": "definition of anatta",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 56
+      },
+      {
+        "page": "https://sutta.io/en/topics/anatta/",
+        "query": "state of anatta",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "page": "https://sutta.io/en/topics/anatta/",
+        "query": "what is anatta",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 55
+      },
+      {
+        "page": "https://sutta.io/en/topics/anatta/",
+        "query": "what is anatta in buddhism",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 49
+      },
+      {
+        "page": "https://sutta.io/lexicon/anathapindika/",
+        "query": "anathapindika",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 12
+      },
+      {
+        "page": "https://sutta.io/lexicon/avijja/",
+        "query": "avijjā",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "page": "https://sutta.io/lexicon/bhuta/",
+        "query": "buhta",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "page": "https://sutta.io/lexicon/hetu/",
+        "query": "hetu",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "page": "https://sutta.io/lexicon/kala/",
+        "query": "kala 意思",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 8.625
+      },
+      {
+        "page": "https://sutta.io/lexicon/kala/",
+        "query": "kala意思",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 7.25
+      },
+      {
+        "page": "https://sutta.io/lexicon/kama/",
+        "query": "kama 中文",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "page": "https://sutta.io/lexicon/kama/",
+        "query": "kama 意思",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 4.5
+      },
+      {
+        "page": "https://sutta.io/lexicon/kama/",
+        "query": "kama意思",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "page": "https://sutta.io/lexicon/magga/",
+        "query": "magga",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 4.5
+      },
+      {
+        "page": "https://sutta.io/lexicon/mahakassapa/",
+        "query": "kassapa buddha",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "page": "https://sutta.io/lexicon/musavada/",
+        "query": "musavada",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "page": "https://sutta.io/lexicon/nibbana/",
+        "query": "nibbāna",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "page": "https://sutta.io/lexicon/nu/",
+        "query": "nu 意思",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://sutta.io/lexicon/nu/",
+        "query": "nu意思",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10.5
+      },
+      {
+        "page": "https://sutta.io/lexicon/pajahati/",
+        "query": "pahati",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "page": "https://sutta.io/lexicon/passanta/",
+        "query": "passanta",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 8.5
+      },
+      {
+        "page": "https://sutta.io/lexicon/sariputta/",
+        "query": "sariputta",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "page": "https://sutta.io/lexicon/satipatthana/",
+        "query": "satipatthana",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "page": "https://sutta.io/lexicon/tathagata/",
+        "query": "tathagata 中文",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 5.5
+      },
+      {
+        "page": "https://sutta.io/lexicon/yoniso/",
+        "query": "yoniso",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "page": "https://sutta.io/nikaya/",
+        "query": "nikaya",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 4.333333333333334
+      },
+      {
+        "page": "https://sutta.io/nikaya/",
+        "query": "nikāyas",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "page": "https://sutta.io/nikaya/",
+        "query": "尼柯耶",
+        "clicks": 0,
+        "impressions": 16,
+        "ctr": 0,
+        "position": 2.1875
+      },
+      {
+        "page": "https://sutta.io/topics/satipatthana-practice/",
+        "query": "四念处的修行方法",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "page": "https://sutta.io/topics/satipatthana-practice/",
+        "query": "四念處的修行方法",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 49.5
+      }
+    ],
+    "strikingDistance": [
+      {
+        "page": "https://sutta.io/en/nikaya/",
+        "query": "nikaya",
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 9.9
+      },
+      {
+        "page": "https://sutta.io/lexicon/kala/",
+        "query": "kala 意思",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 8.625
+      },
+      {
+        "page": "https://sutta.io/en/nikaya/",
+        "query": "nikayas",
+        "clicks": 1,
+        "impressions": 5,
+        "ctr": 0.2,
+        "position": 6.6
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/addasa/",
+        "query": "addasa",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "page": "https://sutta.io/en/nikaya/",
+        "query": "nikāyas",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 6.8
+      },
+      {
+        "page": "https://sutta.io/lexicon/kala/",
+        "query": "kala意思",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 7.25
+      },
+      {
+        "page": "https://sutta.io/lexicon/kama/",
+        "query": "kama 中文",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "page": "https://sutta.io/lexicon/tathagata/",
+        "query": "tathagata 中文",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 5.5
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/anuruddha/",
+        "query": "anuruddho",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 6.666666666666667
+      },
+      {
+        "page": "https://sutta.io/lexicon/tathagata/",
+        "query": "tathagata",
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 6
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/domanassa/",
+        "query": "domanassa",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://sutta.io/lexicon/nu/",
+        "query": "nu意思",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10.5
+      },
+      {
+        "page": "https://sutta.io/lexicon/passanta/",
+        "query": "passanta",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 8.5
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/deseti/",
+        "query": "deseti",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/dutiya/",
+        "query": "dutiya",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/papaka/",
+        "query": "papaka meaning",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/pavisi/",
+        "query": "pavisi",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/saka/",
+        "query": "saka language",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/samana/",
+        "query": "samaṇa buddhism",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/tatiya/",
+        "query": "tatiya",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 12
+      },
+      {
+        "page": "https://sutta.io/en/nikaya/",
+        "query": "5 nikayas",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://sutta.io/en/nikaya/",
+        "query": "nikaya buddhism",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "page": "https://sutta.io/lexicon/anathapindika/",
+        "query": "anathapindika",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 12
+      },
+      {
+        "page": "https://sutta.io/lexicon/avijja/",
+        "query": "avijjā",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "page": "https://sutta.io/lexicon/kama/",
+        "query": "kama意思",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "page": "https://sutta.io/lexicon/mahakassapa/",
+        "query": "kassapa buddha",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "page": "https://sutta.io/lexicon/nibbana/",
+        "query": "nibbāna",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "page": "https://sutta.io/lexicon/nu/",
+        "query": "nu 意思",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://sutta.io/lexicon/pajahati/",
+        "query": "pahati",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "page": "https://sutta.io/lexicon/sariputta/",
+        "query": "sariputta",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      }
+    ],
+    "highImpZeroClick": [
+      {
+        "page": "https://sutta.io/nikaya/",
+        "query": "尼柯耶",
+        "clicks": 0,
+        "impressions": 16,
+        "ctr": 0,
+        "position": 2.1875
+      },
+      {
+        "page": "https://sutta.io/en/nikaya/",
+        "query": "nikaya",
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 9.9
+      },
+      {
+        "page": "https://sutta.io/lexicon/kala/",
+        "query": "kala 意思",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 8.625
+      },
+      {
+        "page": "https://sutta.io/en/topics/anapanasati/",
+        "query": "anapanasati",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 50.5
+      },
+      {
+        "page": "https://sutta.io/en/nikaya/",
+        "query": "nikāyas",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 6.8
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/addasa/",
+        "query": "addasa",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "page": "https://sutta.io/lexicon/tathagata/",
+        "query": "tathagata 中文",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 5.5
+      },
+      {
+        "page": "https://sutta.io/lexicon/kala/",
+        "query": "kala意思",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 7.25
+      },
+      {
+        "page": "https://sutta.io/lexicon/kama/",
+        "query": "kama 中文",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "page": "https://sutta.io/en/topics/anatta/",
+        "query": "anatta",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 69.5
+      },
+      {
+        "page": "https://sutta.io/en/nikaya/",
+        "query": "nikaya meaning",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "page": "https://sutta.io/nikaya/",
+        "query": "nikaya",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 4.333333333333334
+      },
+      {
+        "page": "https://sutta.io/en/lexicon/anuruddha/",
+        "query": "anuruddho",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 6.666666666666667
+      },
+      {
+        "page": "https://sutta.io/en/topics/anatta/",
+        "query": "anattā",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 47.666666666666664
+      }
+    ],
+    "ai": {
+      "status": "open",
+      "checkedAt": "2026-12-18T12:00:22.850Z",
+      "scope": "generativeAi",
+      "range": "2026-11-18~2026-12-15",
+      "totals": {
+        "clicks": 13,
+        "impressions": 312,
+        "ctr": 0.041666666666666664,
+        "position": null
+      },
+      "daily": [
+        {
+          "date": "2026-11-18",
+          "clicks": 3,
+          "impressions": 33,
+          "ctr": 0.09090909090909091
+        },
+        {
+          "date": "2026-11-19",
+          "clicks": 1,
+          "impressions": 19,
+          "ctr": 0.05263157894736842
+        },
+        {
+          "date": "2026-11-20",
+          "clicks": 0,
+          "impressions": 20,
+          "ctr": 0
+        },
+        {
+          "date": "2026-11-21",
+          "clicks": 0,
+          "impressions": 15,
+          "ctr": 0
+        },
+        {
+          "date": "2026-11-22",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0
+        },
+        {
+          "date": "2026-11-23",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "date": "2026-11-24",
+          "clicks": 0,
+          "impressions": 21,
+          "ctr": 0
+        },
+        {
+          "date": "2026-11-25",
+          "clicks": 1,
+          "impressions": 36,
+          "ctr": 0.027777777777777776
+        },
+        {
+          "date": "2026-11-26",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr": 0
+        },
+        {
+          "date": "2026-11-27",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "date": "2026-11-28",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0
+        },
+        {
+          "date": "2026-11-29",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0
+        },
+        {
+          "date": "2026-11-30",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "date": "2026-12-01",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0
+        },
+        {
+          "date": "2026-12-02",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0
+        },
+        {
+          "date": "2026-12-04",
+          "clicks": 0,
+          "impressions": 11,
+          "ctr": 0
+        },
+        {
+          "date": "2026-12-05",
+          "clicks": 3,
+          "impressions": 25,
+          "ctr": 0.12
+        },
+        {
+          "date": "2026-12-06",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "date": "2026-12-07",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0
+        },
+        {
+          "date": "2026-12-08",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0
+        },
+        {
+          "date": "2026-12-09",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "date": "2026-12-10",
+          "clicks": 1,
+          "impressions": 44,
+          "ctr": 0.022727272727272728
+        },
+        {
+          "date": "2026-12-11",
+          "clicks": 0,
+          "impressions": 23,
+          "ctr": 0
+        },
+        {
+          "date": "2026-12-12",
+          "clicks": 1,
+          "impressions": 4,
+          "ctr": 0.25
+        },
+        {
+          "date": "2026-12-13",
+          "clicks": 3,
+          "impressions": 34,
+          "ctr": 0.08823529411764706
+        },
+        {
+          "date": "2026-12-14",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0
+        },
+        {
+          "date": "2026-12-15",
+          "clicks": 0,
+          "impressions": 6,
+          "ctr": 0
+        }
+      ],
+      "topPages": [
+        {
+          "page": "https://sutta.io/agama/",
+          "clicks": 3,
+          "impressions": 20,
+          "ctr": 0.15
+        },
+        {
+          "page": "https://sutta.io/en/nikaya/",
+          "clicks": 2,
+          "impressions": 43,
+          "ctr": 0.046511627906976744
+        },
+        {
+          "page": "https://sutta.io/lexicon/samvara/",
+          "clicks": 1,
+          "impressions": 1,
+          "ctr": 1
+        },
+        {
+          "page": "https://sutta.io/lexicon/somanassa/",
+          "clicks": 1,
+          "impressions": 1,
+          "ctr": 1
+        },
+        {
+          "page": "https://sutta.io/lexicon/uppada/",
+          "clicks": 1,
+          "impressions": 1,
+          "ctr": 1
+        },
+        {
+          "page": "https://sutta.io/nikaya/",
+          "clicks": 1,
+          "impressions": 69,
+          "ctr": 0.014492753623188406
+        },
+        {
+          "page": "https://sutta.io/read/mn118/",
+          "clicks": 1,
+          "impressions": 2,
+          "ctr": 0.5
+        },
+        {
+          "page": "https://sutta.io/read/mn21/",
+          "clicks": 1,
+          "impressions": 3,
+          "ctr": 0.3333333333333333
+        },
+        {
+          "page": "https://sutta.io/read/mn31/",
+          "clicks": 1,
+          "impressions": 1,
+          "ctr": 1
+        },
+        {
+          "page": "https://sutta.io/topics/satipatthana/",
+          "clicks": 1,
+          "impressions": 2,
+          "ctr": 0.5
+        },
+        {
+          "page": "https://sutta.io/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/agama/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/abhijjhadomanassa/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/amanasikara/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/anapanassati/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/anuruddha/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/arocayati/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/asatiamanasikara/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/asava/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/bahu/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/bhavati/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/byapada/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/catuttha/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/ditthadhammasukhavihara/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/domanassa/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/esevanto/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/geyya/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/gotama/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/jatilaka/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/pamada/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/papancasannasankha/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/patinissagga/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/patisevana/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/pattacivara/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/samana/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/sathalika/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/sundarikabharadvaja/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/tanha/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/thana/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/lexicon/vacchayana/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/topics/anapanasati/",
+          "clicks": 0,
+          "impressions": 8,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/topics/anatta/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/topics/four-noble-truths/",
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/topics/marana/",
+          "clicks": 0,
+          "impressions": 10,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/en/topics/reading-guide/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/akusala/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/ananta/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/anuppada/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/apara/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/ariyasacca/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/ariyasavaka/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/asanta/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/bhuta/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/brahma/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/brahmana/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/buddha/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/cunda/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/dasa/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/deva/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/dura/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/ekayana/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/gotama/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/isipatana/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/janati/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/kala/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/kasaya/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/kusala/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/mahacunda/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/makkha/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/namati/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/nava/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/nesohamasmi/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/nibbana/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/nu/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/sakka/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/salayatana/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/samadhiyati/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/satipatthana/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/tanha/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/tathagata/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/ti/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/uddesa/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/vesali/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/lexicon/vinnana/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/read/mn13/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/read/mn14/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/read/mn141/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/read/mn19/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/read/mn22/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/read/mn29/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/topics/ananda/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/topics/anapanasati/",
+          "clicks": 0,
+          "impressions": 10,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/topics/anatta/",
+          "clicks": 0,
+          "impressions": 14,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/topics/calming-angry-thoughts/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/topics/dependent-origination/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/topics/four-noble-truths/",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/topics/marana/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0
+        },
+        {
+          "page": "https://sutta.io/topics/sati/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0
+        }
+      ]
+    }
+  },
+  "index": {
+    "sitemaps": [
+      {
+        "path": "https://sutta.io/sitemap-index.xml",
+        "submitted": 1213,
+        "errors": "0",
+        "warnings": "0",
+        "lastDownloaded": "2026-12-15T12:00:23.431Z",
+        "live": 1213,
+        "children": [
+          {
+            "path": "https://sutta.io/sitemap-0.xml",
+            "count": 1213
+          }
+        ]
+      },
+      {
+        "path": "https://sutta.io/sitemap-retired.xml",
+        "submitted": 10103,
+        "errors": "0",
+        "warnings": "0",
+        "lastDownloaded": "2026-12-14T12:00:59.707Z",
+        "live": 10103
+      }
+    ],
+    "coverage": [
+      {
+        "url": "https://sutta.io/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-12-16T15:24:35Z"
+      },
+      {
+        "url": "https://sutta.io/topics/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-11-15T11:02:15Z"
+      },
+      {
+        "url": "https://sutta.io/topics/anapanasati/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-11-09T17:34:06Z"
+      },
+      {
+        "url": "https://sutta.io/topics/satipatthana-practice/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-10-29T23:37:27Z"
+      },
+      {
+        "url": "https://sutta.io/topics/anatta/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-11-15T06:59:15Z"
+      },
+      {
+        "url": "https://sutta.io/agama/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-12-11T01:56:23Z"
+      },
+      {
+        "url": "https://sutta.io/nikaya/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-12-11T03:20:02Z"
+      },
+      {
+        "url": "https://sutta.io/read/mn10/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-09-27T09:24:49Z"
+      },
+      {
+        "url": "https://sutta.io/lexicon/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-11-07T12:18:40Z"
+      },
+      {
+        "url": "https://sutta.io/topics/marana/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-11-15T06:01:05Z"
+      },
+      {
+        "url": "https://sutta.io/topics/facing-fear/",
+        "coverageState": "URL is unknown to Google",
+        "lastCrawlTime": null
+      },
+      {
+        "url": "https://sutta.io/topics/facing-criticism/",
+        "coverageState": "Discovered - currently not indexed",
+        "lastCrawlTime": null
+      },
+      {
+        "url": "https://sutta.io/topics/letting-go/",
+        "coverageState": "Discovered - currently not indexed",
+        "lastCrawlTime": null
+      },
+      {
+        "url": "https://sutta.io/en/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-11-08T13:41:19Z"
+      },
+      {
+        "url": "https://sutta.io/en/nikaya/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-11-16T05:55:53Z"
+      },
+      {
+        "url": "https://sutta.io/en/browse/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-11-08T21:37:55Z"
+      },
+      {
+        "url": "https://sutta.io/en/topics/",
+        "coverageState": "Excluded by ‘noindex’ tag",
+        "lastCrawlTime": "2026-11-27T23:16:30Z"
+      },
+      {
+        "url": "https://sutta.io/en/lexicon/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-10-26T15:06:48Z"
+      },
+      {
+        "url": "https://sutta.io/en/topics/anapanasati/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-11-15T11:15:53Z",
+        "auto": true
+      },
+      {
+        "url": "https://sutta.io/en/topics/marana/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-11-15T11:59:02Z",
+        "auto": true
+      },
+      {
+        "url": "https://sutta.io/lexicon/sassatisamam/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-10-10T02:02:12Z",
+        "auto": true
+      },
+      {
+        "url": "https://sutta.io/lexicon/tathagata/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-11-08T05:03:22Z",
+        "auto": true
+      },
+      {
+        "url": "https://sutta.io/read/mn21/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-11-17T19:50:55Z",
+        "auto": true
+      },
+      {
+        "url": "https://sutta.io/search/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-11-14T23:20:32Z",
+        "auto": true
+      },
+      {
+        "url": "https://sutta.io/topics/satipatthana/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-10-17T15:13:02Z",
+        "auto": true
+      },
+      {
+        "url": "https://sutta.io/about/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-10-26T15:59:25Z",
+        "auto": true
+      },
+      {
+        "url": "https://sutta.io/browse/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-11-09T16:22:38Z",
+        "auto": true
+      },
+      {
+        "url": "https://sutta.io/en/about/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-11-15T12:29:46Z",
+        "auto": true
+      },
+      {
+        "url": "https://sutta.io/en/agama/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-11-15T16:25:15Z",
+        "auto": true
+      },
+      {
+        "url": "https://sutta.io/en/lexicon/abbhannasi/",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlTime": "2026-09-05T09:49:19Z",
+        "auto": true
+      }
+    ]
+  },
+  "targetTrend": {
+    "range": "2026-12-09..2026-12-15",
+    "prevRange": "2026-12-02..2026-12-08",
+    "rows": [
+      {
+        "query": "尼柯耶",
+        "pinned": true,
+        "position": 2.1875,
+        "prevPosition": 3,
+        "impressions": 16,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "四念處",
+        "pinned": true,
+        "position": null,
+        "prevPosition": null,
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "阿含經",
+        "pinned": true,
+        "position": null,
+        "prevPosition": null,
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "四聖諦",
+        "pinned": true,
+        "position": null,
+        "prevPosition": null,
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "巴利",
+        "pinned": true,
+        "position": null,
+        "prevPosition": null,
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "佛經 白話",
+        "pinned": true,
+        "position": null,
+        "prevPosition": null,
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "四念處 怎麼修",
+        "pinned": true,
+        "position": null,
+        "prevPosition": null,
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "阿含經 解釋",
+        "pinned": true,
+        "position": null,
+        "prevPosition": null,
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "kala 意思",
+        "pinned": false,
+        "position": 8.625,
+        "prevPosition": null,
+        "impressions": 8,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "中阿含經白話文",
+        "pinned": false,
+        "position": 1.1428571428571428,
+        "prevPosition": 4,
+        "impressions": 7,
+        "clicks": 1,
+        "ctr": 0.14285714285714285
+      },
+      {
+        "query": "kala意思",
+        "pinned": false,
+        "position": 7.25,
+        "prevPosition": null,
+        "impressions": 4,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "kama 中文",
+        "pinned": false,
+        "position": 11,
+        "prevPosition": 9,
+        "impressions": 4,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "tathagata 中文",
+        "pinned": false,
+        "position": 5.5,
+        "prevPosition": null,
+        "impressions": 4,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "kama 意思",
+        "pinned": false,
+        "position": 4.5,
+        "prevPosition": 5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "nu意思",
+        "pinned": false,
+        "position": 10.5,
+        "prevPosition": null,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "四念處的修行方法",
+        "pinned": false,
+        "position": 49.5,
+        "prevPosition": null,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "kama意思",
+        "pinned": false,
+        "position": 7,
+        "prevPosition": 4,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "nu 意思",
+        "pinned": false,
+        "position": 9,
+        "prevPosition": null,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      }
+    ]
+  },
+  "trends": {
+    "schemaVersion": 1,
+    "enabled": true,
+    "date": "2026-12-18",
+    "generatedAt": "2026-12-18T12:00:26.778Z",
+    "methodology": {
+      "external": "Google Trends Trending Now RSS（熱門）＋ Bing Webmaster GetQueryStats（本站 Bing 查詢）",
+      "siteEvidence": "Google Search Console targetTrend（本站查詢的上升／新出現訊號）",
+      "threshold": 50,
+      "note": "分數是內容審核排序，不是搜尋量預測；自動佇列只收 autoEligible；法規事實與個人健康判斷永遠需要人工查證。"
+    },
+    "sources": [
+      {
+        "id": "google-trends",
+        "engine": "google",
+        "kind": "hot",
+        "status": "ok",
+        "url": "https://trends.google.com/trending/rss?geo=TW",
+        "geo": "TW",
+        "items": [
+          {
+            "id": "google-trends:6223:0",
+            "query": "6223",
+            "approxTraffic": "100+",
+            "approxTrafficNumber": 100,
+            "publishedAt": "2026-12-18T11:30:00.000Z",
+            "link": "https://trends.google.com/trending/rss?geo=TW",
+            "news": []
+          },
+          {
+            "id": "google-trends:韓瑩:1",
+            "query": "韓瑩",
+            "approxTraffic": "100+",
+            "approxTrafficNumber": 100,
+            "publishedAt": "2026-12-18T11:30:00.000Z",
+            "link": "https://trends.google.com/trending/rss?geo=TW",
+            "news": []
+          },
+          {
+            "id": "google-trends:沈伯洋銅鑼燒:2",
+            "query": "沈伯洋銅鑼燒",
+            "approxTraffic": "100+",
+            "approxTrafficNumber": 100,
+            "publishedAt": "2026-12-18T11:10:00.000Z",
+            "link": "https://trends.google.com/trending/rss?geo=TW",
+            "news": [
+              {
+                "title": "人氣帶動買氣！沈伯洋「愛吃的銅鑼燒」引發搶購",
+                "source": "Yahoo新聞",
+                "url": "https://tw.news.yahoo.com/%E4%BA%BA%E6%B0%A3%E5%B8%B6%E5%8B%95%E8%B2%B7%E6%B0%A3-%E6%B2%88%E4%BC%AF%E6%B4%8B-%E6%84%9B%E5%90%83%E7%9A%84%E9%8A%85%E9%91%BC%E7%87%92-%E5%BC%95%E7%99%BC%E6%90%B6%E8%B3%BC-125500580.html"
+              },
+              {
+                "title": "開戰了？沈伯洋帶貨王掀搶購 高嘉瑜突下「1戰帖」：比一比就知道",
+                "source": "三立新聞",
+                "url": "https://www.setn.com/news/1957671"
+              },
+              {
+                "title": "沈伯洋吃銅鑼燒畫面曝光粉絲跨縣市朝聖- 政治",
+                "source": "華視新聞網",
+                "url": "https://news.cts.com.tw/cts/politics/202612/202612183113549.html"
+              }
+            ]
+          },
+          {
+            "id": "google-trends:anya taylor-joy:3",
+            "query": "anya taylor-joy",
+            "approxTraffic": "100+",
+            "approxTrafficNumber": 100,
+            "publishedAt": "2026-12-18T11:10:00.000Z",
+            "link": "https://trends.google.com/trending/rss?geo=TW",
+            "news": [
+              {
+                "title": "A-Lister, 30, Shocks New York City With ‘Boob Top’ in Winter",
+                "source": "Yahoo News UK",
+                "url": "https://uk.news.yahoo.com/lister-30-shocks-york-city-204235029.html"
+              },
+              {
+                "title": "Anya Taylor-Joy Makes the Case for Winter Underboob in a Black Mugler Two-Piece",
+                "source": "ELLE",
+                "url": "https://www.elle.com/culture/celebrities/a74734057/anya-taylor-joy-mugler-underboob-outfit-december-2026-photos/"
+              },
+              {
+                "title": "Anya Taylor-Joy is the ultimate Hollywood heartstopper in mesmerising dress of dreams",
+                "source": "HELLO!",
+                "url": "https://www.hellomagazine.com/fashion/celebrity-style/941551/anya-taylor-joy-hollywood-heartstopper-plunging-dynamite/"
+              }
+            ]
+          },
+          {
+            "id": "google-trends:蔡依林演唱會:4",
+            "query": "蔡依林演唱會",
+            "approxTraffic": "10000+",
+            "approxTrafficNumber": 10000,
+            "publishedAt": "2026-12-18T11:00:00.000Z",
+            "link": "https://trends.google.com/trending/rss?geo=TW",
+            "news": [
+              {
+                "title": "蔡依林大巨蛋「入場攻略公開」 雙人星宇商務艙 同步入手購票序號",
+                "source": "自由財經",
+                "url": "https://ec.ltn.com.tw/article/breakingnews/5673560"
+              },
+              {
+                "title": "中午12點前快繳費！蔡依林演唱會補償最後一天 晚上7點遠大清票 | 音樂 | 娛樂",
+                "source": "NOWnews今日新聞",
+                "url": "https://www.nownews.com/news/6901624"
+              },
+              {
+                "title": "蔡依林大巨蛋搶票爆災情！遠大售票道歉了：補償方案、付款期限全說了",
+                "source": "噓！星聞",
+                "url": "https://stars.udn.com/star/story/10092/9944603"
+              }
+            ]
+          },
+          {
+            "id": "google-trends:彩票:5",
+            "query": "彩票",
+            "approxTraffic": "1000+",
+            "approxTrafficNumber": 1000,
+            "publishedAt": "2026-12-18T10:50:00.000Z",
+            "link": "https://trends.google.com/trending/rss?geo=TW",
+            "news": [
+              {
+                "title": "買花生油爽中1600萬！男玩彩券機誤投金額意外抱走頭獎- 生活",
+                "source": "工商時報",
+                "url": "https://www.ctee.com.tw/news/20261215702116-431401"
+              },
+              {
+                "title": "午休玩線上彩券手滑按錯下注密西根女子意外抱回10萬美元大獎| 奇聞不要看| 全球",
+                "source": "UDN",
+                "url": "https://udn.com/news/story/6810/9934899"
+              },
+              {
+                "title": "原本想買花生油！男子「手滑誤買彩券」 竟爽中1600萬元",
+                "source": "Yahoo新聞",
+                "url": "https://tw.news.yahoo.com/%E5%8E%9F%E6%9C%AC%E6%83%B3%E8%B2%B7%E8%8A%B1%E7%94%9F%E6%B2%B9-%E7%94%B7%E5%AD%90-%E6%89%8B%E6%BB%91%E8%AA%A4%E8%B2%B7%E5%BD%A9%E5%88%B8-%E7%AB%9F%E7%88%BD%E4%B8%AD1600%E8%90%AC%E5%85%83-074500857.html"
+              }
+            ]
+          },
+          {
+            "id": "google-trends:女兒:6",
+            "query": "女兒",
+            "approxTraffic": "200+",
+            "approxTrafficNumber": 200,
+            "publishedAt": "2026-12-18T10:50:00.000Z",
+            "link": "https://trends.google.com/trending/rss?geo=TW",
+            "news": [
+              {
+                "title": "阿雅好奇11歲女兒如何戒掉手機成癮 超齡回答讓她上了一課",
+                "source": "Yahoo新聞",
+                "url": "https://tw.news.yahoo.com/%E9%98%BF%E9%9B%85%E5%A5%BD%E5%A5%8711%E6%AD%B2%E5%A5%B3%E5%85%92%E5%A6%82%E4%BD%95%E6%88%92%E6%8E%89%E6%89%8B%E6%A9%9F%E6%88%90%E7%99%AE-%E8%B6%85%E9%BD%A1%E5%9B%9E%E7%AD%94%E8%AE%93%E5%A5%B9%E4%B8%8A%E4%BA%86-%E8%AA%B2-065057202.html"
+              },
+              {
+                "title": "11歲女兒半夜偷滑手機！阿雅問「怎麼戒癮」成熟回答讓她嘆：被上了一課",
+                "source": "ETtoday星光雲",
+                "url": "https://star.ettoday.net/news/3291022"
+              },
+              {
+                "title": "阿雅好奇11歲女兒如何戒掉手機成癮 超齡回答讓她上了一課 | CTWANT",
+                "source": "LINE TODAY",
+                "url": "https://today.line.me/tw/v3/article/XYmnx7w"
+              }
+            ]
+          },
+          {
+            "id": "google-trends:王美惠:7",
+            "query": "王美惠",
+            "approxTraffic": "100+",
+            "approxTrafficNumber": 100,
+            "publishedAt": "2026-12-18T10:20:00.000Z",
+            "link": "https://trends.google.com/trending/rss?geo=TW",
+            "news": [
+              {
+                "title": "有笑有淚！8立委將轉任縣市首長 國會畢業感言一次看",
+                "source": "自由時報",
+                "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676863"
+              },
+              {
+                "title": "歷經35個會期、9度任衛環召委 劉建國「立院畢業」揭17年不敢懈怠原因",
+                "source": "三立新聞",
+                "url": "https://www.setn.com/news/1957939"
+              },
+              {
+                "title": "8立委從國會走向地方 感性告別立院",
+                "source": "Rti 中央廣播電臺",
+                "url": "https://www.rti.org.tw/news?uid=3&pid=1058277"
+              }
+            ]
+          },
+          {
+            "id": "google-trends:外送:8",
+            "query": "外送",
+            "approxTraffic": "1000+",
+            "approxTrafficNumber": 1000,
+            "publishedAt": "2026-12-18T10:00:00.000Z",
+            "link": "https://trends.google.com/trending/rss?geo=TW",
+            "news": [
+              {
+                "title": "路跑》2026臺北馬拉松週末盛大開跑！國際跑者人數創新高 國內外菁英齊聚金標賽道力拼佳績",
+                "source": "Yahoo運動",
+                "url": "https://tw.sports.yahoo.com/news/%E8%B7%AF%E8%B7%91-2026%E8%87%BA%E5%8C%97%E9%A6%AC%E6%8B%89%E6%9D%BE%E9%80%B1%E6%9C%AB%E7%9B%9B%E5%A4%A7%E9%96%8B%E8%B7%91-%E5%9C%8B%E9%9A%9B%E8%B7%91%E8%80%85%E4%BA%BA%E6%95%B8%E5%89%B5%E6%96%B0%E9%AB%98-%E5%9C%8B%E5%85%A7%E5%A4%96%E8%8F%81%E8%8B%B1%E9%BD%8A%E8%81%9A%E9%87%91%E6%A8%99%E8%B3%BD%E9%81%93%E5%8A%9B%E6%8B%BC%E4%BD%B3%E7%B8%BE-101110108.html"
+              },
+              {
+                "title": "富邦金控打造運動公益生態圈 臺北馬EXPO邀全民共襄盛舉",
+                "source": "中央社 CNA",
+                "url": "https://www.cna.com.tw/business/chinese/453500"
+              },
+              {
+                "title": "台北馬女性破四人數5年翻倍：數據帶你看誰在跑、跑多快",
+                "source": "TNL The News Lens 關鍵評論網",
+                "url": "https://www.thenewslens.com/article/271646"
+              }
+            ]
+          },
+          {
+            "id": "google-trends:kbs 歌謠大祝祭:9",
+            "query": "kbs 歌謠大祝祭",
+            "approxTraffic": "1000+",
+            "approxTrafficNumber": 1000,
+            "publishedAt": "2026-12-18T09:40:00.000Z",
+            "link": "https://trends.google.com/trending/rss?geo=TW",
+            "news": [
+              {
+                "title": "[Official] Yoo Jae-suk Left Off 2026 KBS Entertainment Awards Grand Prize List",
+                "source": "스타뉴스",
+                "url": "https://www.starnewskorea.com/en/star/2026/12/18/2026121811503536733"
+              },
+              {
+                "title": "RESCENE's Woni and Minami join Yoo Jae Suk as presenters for 40th KBS Entertainment Awards",
+                "source": "allkpop",
+                "url": "https://www.allkpop.com/article/2026/12/rescenes-woni-and-minami-join-yoo-jae-suk-as-presenters-for-40th-kbs-entertainment-awards"
+              },
+              {
+                "title": "Yoo Jae-suk, Lee Chan-won, Jun Hyun-moo to Present at 40th KBS Entertainment Awards",
+                "source": "매일경제",
+                "url": "https://www.mk.co.kr/en/hot-issues/12236452"
+              }
+            ]
+          }
+        ],
+        "itemCount": 10
+      },
+      {
+        "id": "bing-webmaster",
+        "engine": "bing",
+        "kind": "site-rising",
+        "status": "ok",
+        "siteUrl": "https://sutta.io/",
+        "freshness": "Bing Webmaster API 官方說明標示資料約每週更新",
+        "items": [
+          {
+            "id": "bing-webmaster:麻煩請幫我整理一份關於不淨觀與安般念的對照表:0",
+            "query": "麻煩請幫我整理一份關於不淨觀與安般念的對照表",
+            "date": "2026-07-31T00:00:00.000Z",
+            "impressions": 4,
+            "clicks": 0,
+            "position": 3,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:vadati meaning:1",
+            "query": "vadati meaning",
+            "date": "2026-07-31T00:00:00.000Z",
+            "impressions": 4,
+            "clicks": 0,
+            "position": 6,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:udaka تعني:2",
+            "query": "udaka تعني",
+            "date": "2026-07-31T00:00:00.000Z",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 5,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:caritum:3",
+            "query": "caritum",
+            "date": "2026-07-31T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 10,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:mahallaka:4",
+            "query": "mahallaka",
+            "date": "2026-07-31T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 7,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:vagaṇaiḥ) – 复合词 deva(天神,阳性)+ gaṇa(群、众,阳性)。复数,第三格(工具格,instrumental),表示动作的执行者:“被诸天神众”。词根 √div(照耀)→ deva。#n##n##n##n#सुपूजितम् (supūjitam) – 过去分词(中性,单数,主格),前缀 su-(好、非常)+ pūjita(被尊敬、被崇拜)。pūjita 来自词根 √p:5",
+            "query": "vagaṇaiḥ) – 复合词 deva（天神，阳性）+ gaṇa（群、众，阳性）。复数，第三格（工具格，instrumental），表示动作的执行者：“被诸天神众”。词根 √div（照耀）→ deva。#N##N##N##N#सुपूजितम् (supūjitam) – 过去分词（中性，单数，主格），前缀 su-（好、非常）+ pūjita（被尊敬、被崇拜）。pūjita 来自词根 √p",
+            "date": "2026-07-31T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 2,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:生聞婆羅門:6",
+            "query": "生聞婆羅門",
+            "date": "2026-07-31T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 7,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:papimant:7",
+            "query": "papimant",
+            "date": "2026-07-31T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 2,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:色受想行識五蘊:8",
+            "query": "色受想行識五蘊",
+            "date": "2026-07-31T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 3,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:does anatta mean emptiness:9",
+            "query": "does anatta mean emptiness",
+            "date": "2026-07-31T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 7,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:觀呼吸十六階佛使:10",
+            "query": "觀呼吸十六階佛使",
+            "date": "2026-07-31T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 2,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:pali dictionary vipāka meaning buddhist karma result:11",
+            "query": "pali dictionary vipāka meaning buddhist karma result",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 4,
+            "clicks": 0,
+            "position": 6,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:kathala meaning:12",
+            "query": "kathala meaning",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 5,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:mahaggata:13",
+            "query": "mahaggata",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 4,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:尼柯耶:14",
+            "query": "尼柯耶",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 7,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:kamaguna sutta:15",
+            "query": "kamaguna sutta",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 6,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:pañcama:16",
+            "query": "pañcama",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 2,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:vanasanda meaning:17",
+            "query": "vanasanda meaning",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 4,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:pubba meaning:18",
+            "query": "pubba meaning",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 5,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:natthi meaning in english:19",
+            "query": "natthi meaning in english",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 3,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:蛇喻經全文:20",
+            "query": "蛇喻經全文",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 3,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:八正道四諦:21",
+            "query": "八正道四諦",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 4,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:lokavidū\" (लोकविदू):22",
+            "query": "lokavidū\" (लोकविदू)",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 7,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:kātuṃ:23",
+            "query": "kātuṃ",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 1,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:yoniso中文?:24",
+            "query": "yoniso中文？",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 3,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:kathala meaning in arabic:25",
+            "query": "kathala meaning in arabic",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 3,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:abbhuta:26",
+            "query": "abbhuta",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 5,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:mahaggata 發音:27",
+            "query": "mahaggata 發音",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 1,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:kathala meaning in arabc:28",
+            "query": "kathala meaning in arabc",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 6,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:五蘊中的識:29",
+            "query": "五蘊中的識",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 10,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:virāga:30",
+            "query": "virāga",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 4,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:vutta meaning:31",
+            "query": "vutta meaning",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 6,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:kula 的形容詞:32",
+            "query": "kula 的形容詞",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 9,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:pamudita meaning:33",
+            "query": "pamudita meaning",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 2,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:define panatipata:34",
+            "query": "define panatipata",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 4,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:what oh sahati mean:35",
+            "query": "what oh sahati mean",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 8,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:what does anatta mean::36",
+            "query": "what does anatta mean:",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 10,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:assutavato:37",
+            "query": "assutavato",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 5,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:is moggallāna an arahant?:38",
+            "query": "is moggallāna an arahant?",
+            "date": "2026-08-07T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 1,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:cittabhāvanā là gì:39",
+            "query": "cittabhāvanā là gì",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 1,
+            "position": 7,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:安般念十六胜行,巴利文suolasawato kang anapanasati ganma:40",
+            "query": "安般念十六胜行，巴利文suolasawato kang anapanasati ganma",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 1,
+            "position": 1,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:byākaroti:41",
+            "query": "byākaroti",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 1,
+            "position": 6,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:anguttara nikaya sariputta foremost in great wisdom moggallana psychic powers:42",
+            "query": "anguttara nikaya sariputta foremost in great wisdom moggallana psychic powers",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 4,
+            "clicks": 0,
+            "position": 4,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:ekāyano ayaṃ translation meaning:43",
+            "query": "ekāyano ayaṃ translation meaning",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 4,
+            "clicks": 0,
+            "position": 1,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:significance of ananda sutta in buddhist teachings:44",
+            "query": "significance of ananda sutta in buddhist teachings",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 2,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:vanasanda meaning:45",
+            "query": "vanasanda meaning",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 4,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:tuṇhībhūta:46",
+            "query": "tuṇhībhūta",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 4,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:kūṭāgāra:47",
+            "query": "kūṭāgāra",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 5,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:abhibhū:48",
+            "query": "abhibhū",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 6,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:noble eightfold path factors theravāda sutta:49",
+            "query": "noble eightfold path factors theravāda sutta",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 6,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:中部 20 《寻止息经》:50",
+            "query": "中部 20 《寻止息经》",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 7,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:punabbhava:51",
+            "query": "punabbhava",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 10,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:saririka:52",
+            "query": "saririka",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 10,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:addasa meaning:53",
+            "query": "addasa meaning",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 3,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:majjhima meaning:54",
+            "query": "majjhima meaning",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 7,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:尼柯耶在线:55",
+            "query": "尼柯耶在线",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 4,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:bhaginī:56",
+            "query": "bhaginī",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 5,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:upasika name meaning:57",
+            "query": "upasika name meaning",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 5,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:尼柯耶 长部 中部 相应部 最早形成:58",
+            "query": "尼柯耶 长部 中部 相应部 最早形成",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 5,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:uttinna means:59",
+            "query": "uttinna means",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 3,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:根據《心經》 「五蘊」包含了色、受、想、行、識。其中「色蘊」代表什麼:60",
+            "query": "根據《心經》 「五蘊」包含了色、受、想、行、識。其中「色蘊」代表什麼",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 3,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:kathala small:61",
+            "query": "kathala small",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 4,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:小 部 尼 迦 耶:62",
+            "query": "小 部 尼 迦 耶",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 7,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:anathapindika是什么意思啊:63",
+            "query": "anathapindika是什么意思啊",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 3,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:niganthaputta:64",
+            "query": "niganthaputta",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 8,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:dasa tathāgatabala (vibh.a: 440):65",
+            "query": "dasa tathāgatabala (vibh.a: 440)",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 7,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:觀呼吸十六階段:66",
+            "query": "觀呼吸十六階段",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 5,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:巴利經文 印度 獅與犀牛:67",
+            "query": "巴利經文 印度 獅與犀牛",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 4,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:\"八正道\" 八正道 定义 八正道(ariyo aṭṭhaṅgiko maggo)是佛陀宣说的趣向解脱的八种正确修行方法:正见、正思惟 definition evidence:68",
+            "query": "\"八正道\" 八正道 定义 八正道（ariyo aṭṭhaṅgiko maggo）是佛陀宣说的趣向解脱的八种正确修行方法：正见、正思惟 definition evidence",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 6,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:ariṭṭha:69",
+            "query": "ariṭṭha",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 1,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:ayoniso meaning:70",
+            "query": "ayoniso meaning",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 2,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:maradheyya sutta dhammacitta:71",
+            "query": "maradheyya sutta dhammacitta",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 5,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:saṅkhāra:72",
+            "query": "saṅkhāra",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 6,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:buddhist breathing system meditation anapanasati sixteen steps:73",
+            "query": "buddhist breathing system meditation anapanasati sixteen steps",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 4,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:akusalamula:74",
+            "query": "akusalamula",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 7,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:cuta meaning:75",
+            "query": "cuta meaning",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 10,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:尼克耶五部:76",
+            "query": "尼克耶五部",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 1,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:祇陀林:77",
+            "query": "祇陀林",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 9,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:十二因緣是從哪部佛經提出:78",
+            "query": "十二因緣是從哪部佛經提出",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 4,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:tumha meaning:79",
+            "query": "tumha meaning",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 3,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:vītisāretvā:80",
+            "query": "vītisāretvā",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 1,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:sattama sanskrit:81",
+            "query": "sattama sanskrit",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 4,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:anatta meaning buddhism for children:82",
+            "query": "anatta meaning buddhism for children",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 10,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:civara meaning:83",
+            "query": "civara meaning",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 7,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:五蘊色受想行識的古譯是什麼:84",
+            "query": "五蘊色受想行識的古譯是什麼",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 2,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:paripuri:85",
+            "query": "paripuri",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 8,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:anathapindika是什么意思:86",
+            "query": "anathapindika是什么意思",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 3,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:kamaguna:87",
+            "query": "kamaguna",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 4,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:五蘊 苦就在受:88",
+            "query": "五蘊 苦就在受",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 8,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:assama definition:89",
+            "query": "assama definition",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 4,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:十二因緣是從哪部佛經開始:90",
+            "query": "十二因緣是從哪部佛經開始",
+            "date": "2026-08-14T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 6,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:安般法門相關經典:91",
+            "query": "安般法門相關經典",
+            "date": "2026-08-21T00:00:00.000Z",
+            "impressions": 2,
+            "clicks": 2,
+            "position": 2,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:尼迦耶:92",
+            "query": "尼迦耶",
+            "date": "2026-08-21T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 1,
+            "position": 4,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:devanikāya:93",
+            "query": "devanikāya",
+            "date": "2026-08-21T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 1,
+            "position": 1,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:the catumaharajika pali names:94",
+            "query": "the catumaharajika pali names",
+            "date": "2026-08-21T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 1,
+            "position": 4,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:五陰即色、受、想、行、識 meaning:95",
+            "query": "五陰即色、受、想、行、識 meaning",
+            "date": "2026-08-21T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 1,
+            "position": 1,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:suttacentral agama translation chinese 阿含经:96",
+            "query": "suttacentral agama translation chinese 阿含经",
+            "date": "2026-08-21T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 1,
+            "position": 1,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:小苦蘊經:97",
+            "query": "小苦蘊經",
+            "date": "2026-08-21T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 1,
+            "position": 3,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:色受想行識為何皆空:98",
+            "query": "色受想行識為何皆空",
+            "date": "2026-08-21T00:00:00.000Z",
+            "impressions": 1,
+            "clicks": 1,
+            "position": 3,
+            "clickPosition": -1
+          },
+          {
+            "id": "bing-webmaster:divisive speech definition buddhism pisuṇavācā:99",
+            "query": "divisive speech definition buddhism pisuṇavācā",
+            "date": "2026-08-21T00:00:00.000Z",
+            "impressions": 8,
+            "clicks": 0,
+            "position": 4,
+            "clickPosition": -1
+          }
+        ],
+        "itemCount": 100
+      }
+    ],
+    "gsc": {
+      "status": "ok",
+      "range": "2026-12-09..2026-12-15",
+      "rowCount": 18
+    },
+    "summary": {
+      "rawExternalItems": 110,
+      "uniqueQueries": 119,
+      "eligible": 1,
+      "reviewOnly": 1,
+      "manualReview": 0,
+      "watch": 10,
+      "filtered": 98
+    },
+    "automation": {
+      "autoApplySafeCopy": true,
+      "maxAutoRefreshesPerDay": 2,
+      "allowNewPages": true,
+      "requireHumanApproval": false,
+      "requireExternalSignal": true
+    },
+    "candidates": [
+      {
+        "id": "trend-尼柯耶",
+        "query": "尼柯耶",
+        "normalizedQuery": "尼柯耶",
+        "score": 56,
+        "status": "eligible",
+        "autoEligible": true,
+        "action": "refresh-existing-page",
+        "hot": false,
+        "rising": true,
+        "riskFlags": [],
+        "matchedTopics": [
+          {
+            "id": "nikaya",
+            "label": "尼柯耶經藏",
+            "url": "https://sutta.io/nikaya/",
+            "terms": [
+              "尼柯耶"
+            ]
+          }
+        ],
+        "matchedTerms": [
+          "尼柯耶"
+        ],
+        "targetUrl": "https://sutta.io/nikaya/",
+        "signals": {
+          "sources": [
+            "bing-webmaster"
+          ],
+          "external": [
+            {
+              "source": "bing-webmaster",
+              "engine": "bing",
+              "kind": "site-rising",
+              "newInSource": false,
+              "impressions": 1,
+              "previousImpressions": 1,
+              "impressionDelta": 0,
+              "impressionGrowth": 0,
+              "traffic": null,
+              "publishedAt": "2026-08-07T00:00:00.000Z",
+              "url": "https://sutta.io/"
+            }
+          ],
+          "gsc": {
+            "position": 2.1875,
+            "previousPosition": 3,
+            "impressions": 16,
+            "clicks": 0,
+            "ctr": 0
+          }
+        },
+        "why": [
+          "本站 Google 搜尋位置正在上升或剛出現",
+          "對應既有頁面「尼柯耶經藏」"
+        ],
+        "previousExternalCount": 1,
+        "patch": {
+          "mode": "safe-copy-plus-fact-review",
+          "safeFiles": [],
+          "protectedFiles": [
+            "data/**",
+            "scripts/**",
+            "site/**"
+          ],
+          "instructions": "可以自動優化安全的閱讀動線與入口文字；來源查證失敗就不寫。"
+        }
+      }
+    ],
+    "rejected": [
+      {
+        "id": "trend-中阿含經白話文",
+        "query": "中阿含經白話文",
+        "normalizedQuery": "中阿含經白話文",
+        "score": 60,
+        "status": "review-only",
+        "autoEligible": false,
+        "action": "refresh-existing-page",
+        "hot": false,
+        "rising": true,
+        "riskFlags": [],
+        "matchedTopics": [
+          {
+            "id": "agama",
+            "label": "阿含經",
+            "url": "https://sutta.io/agama/",
+            "terms": [
+              "阿含",
+              "中阿含"
+            ]
+          }
+        ],
+        "matchedTerms": [
+          "阿含",
+          "中阿含"
+        ],
+        "targetUrl": "https://sutta.io/agama/",
+        "signals": {
+          "sources": [],
+          "external": [],
+          "gsc": {
+            "position": 1.1428571428571428,
+            "previousPosition": 4,
+            "impressions": 7,
+            "clicks": 1,
+            "ctr": 0.14285714285714285
+          }
+        },
+        "why": [
+          "本站 Google 搜尋位置正在上升或剛出現",
+          "對應既有頁面「阿含經」",
+          "符合題材門檻，但依站台自動化規則留給人工審核"
+        ],
+        "previousExternalCount": 0,
+        "patch": {
+          "mode": "human-review-only",
+          "safeFiles": [],
+          "protectedFiles": [
+            "data/**",
+            "scripts/**",
+            "site/**"
+          ],
+          "instructions": "只產生審核 brief，不自動修改站台正文。"
+        }
+      },
+      {
+        "id": "trend-十二因緣是從哪部佛經提出",
+        "query": "十二因緣是從哪部佛經提出",
+        "normalizedQuery": "十二因緣是從哪部佛經提出",
+        "score": 45,
+        "status": "watch",
+        "autoEligible": false,
+        "action": "refresh-existing-page",
+        "hot": false,
+        "rising": false,
+        "riskFlags": [],
+        "matchedTopics": [
+          {
+            "id": "dependent-origination",
+            "label": "緣起",
+            "url": "https://sutta.io/topics/dependent-origination/",
+            "terms": [
+              "因緣",
+              "十二因緣"
+            ]
+          },
+          {
+            "id": "nikaya",
+            "label": "尼柯耶經藏",
+            "url": "https://sutta.io/nikaya/",
+            "terms": [
+              "佛經"
+            ]
+          }
+        ],
+        "matchedTerms": [
+          "因緣",
+          "十二因緣",
+          "佛經"
+        ],
+        "targetUrl": "https://sutta.io/topics/dependent-origination/",
+        "signals": {
+          "sources": [
+            "bing-webmaster"
+          ],
+          "external": [
+            {
+              "source": "bing-webmaster",
+              "engine": "bing",
+              "kind": "site-rising",
+              "newInSource": false,
+              "impressions": 1,
+              "previousImpressions": 1,
+              "impressionDelta": 0,
+              "impressionGrowth": 0,
+              "traffic": null,
+              "publishedAt": "2026-08-14T00:00:00.000Z",
+              "url": "https://sutta.io/"
+            }
+          ],
+          "gsc": null
+        },
+        "why": [
+          "對應既有頁面「緣起」"
+        ],
+        "previousExternalCount": 1,
+        "patch": {
+          "mode": "human-review-only",
+          "safeFiles": [
+            "content/topics/dependent-origination.json"
+          ],
+          "protectedFiles": [
+            "data/**",
+            "scripts/**",
+            "site/**"
+          ],
+          "instructions": "只產生審核 brief，不自動修改站台正文。"
+        }
+      },
+      {
+        "id": "trend-十二因緣是從哪部佛經開始",
+        "query": "十二因緣是從哪部佛經開始",
+        "normalizedQuery": "十二因緣是從哪部佛經開始",
+        "score": 45,
+        "status": "watch",
+        "autoEligible": false,
+        "action": "refresh-existing-page",
+        "hot": false,
+        "rising": false,
+        "riskFlags": [],
+        "matchedTopics": [
+          {
+            "id": "dependent-origination",
+            "label": "緣起",
+            "url": "https://sutta.io/topics/dependent-origination/",
+            "terms": [
+              "因緣",
+              "十二因緣"
+            ]
+          },
+          {
+            "id": "nikaya",
+            "label": "尼柯耶經藏",
+            "url": "https://sutta.io/nikaya/",
+            "terms": [
+              "佛經"
+            ]
+          }
+        ],
+        "matchedTerms": [
+          "因緣",
+          "十二因緣",
+          "佛經"
+        ],
+        "targetUrl": "https://sutta.io/topics/dependent-origination/",
+        "signals": {
+          "sources": [
+            "bing-webmaster"
+          ],
+          "external": [
+            {
+              "source": "bing-webmaster",
+              "engine": "bing",
+              "kind": "site-rising",
+              "newInSource": false,
+              "impressions": 1,
+              "previousImpressions": 1,
+              "impressionDelta": 0,
+              "impressionGrowth": 0,
+              "traffic": null,
+              "publishedAt": "2026-08-14T00:00:00.000Z",
+              "url": "https://sutta.io/"
+            }
+          ],
+          "gsc": null
+        },
+        "why": [
+          "對應既有頁面「緣起」"
+        ],
+        "previousExternalCount": 1,
+        "patch": {
+          "mode": "human-review-only",
+          "safeFiles": [
+            "content/topics/dependent-origination.json"
+          ],
+          "protectedFiles": [
+            "data/**",
+            "scripts/**",
+            "site/**"
+          ],
+          "instructions": "只產生審核 brief，不自動修改站台正文。"
+        }
+      },
+      {
+        "id": "trend-安般念十六胜行-巴利文suolasawato-kang-anapanasati-ganma",
+        "query": "安般念十六胜行，巴利文suolasawato kang anapanasati ganma",
+        "normalizedQuery": "安般念十六胜行,巴利文suolasawato kang anapanasati ganma",
+        "score": 41,
+        "status": "watch",
+        "autoEligible": false,
+        "action": "refresh-existing-page",
+        "hot": false,
+        "rising": false,
+        "riskFlags": [],
+        "matchedTopics": [
+          {
+            "id": "anapanasati",
+            "label": "安般念（出入息念）",
+            "url": "https://sutta.io/topics/anapanasati/",
+            "terms": [
+              "安般念"
+            ]
+          },
+          {
+            "id": "nikaya",
+            "label": "尼柯耶經藏",
+            "url": "https://sutta.io/nikaya/",
+            "terms": [
+              "巴利"
+            ]
+          }
+        ],
+        "matchedTerms": [
+          "安般念",
+          "巴利"
+        ],
+        "targetUrl": "https://sutta.io/topics/anapanasati/",
+        "signals": {
+          "sources": [
+            "bing-webmaster"
+          ],
+          "external": [
+            {
+              "source": "bing-webmaster",
+              "engine": "bing",
+              "kind": "site-rising",
+              "newInSource": false,
+              "impressions": 1,
+              "previousImpressions": 1,
+              "impressionDelta": 0,
+              "impressionGrowth": 0,
+              "traffic": null,
+              "publishedAt": "2026-08-14T00:00:00.000Z",
+              "url": "https://sutta.io/"
+            }
+          ],
+          "gsc": null
+        },
+        "why": [
+          "對應既有頁面「安般念（出入息念）」"
+        ],
+        "previousExternalCount": 1,
+        "patch": {
+          "mode": "human-review-only",
+          "safeFiles": [
+            "content/topics/anapanasati.json"
+          ],
+          "protectedFiles": [
+            "data/**",
+            "scripts/**",
+            "site/**"
+          ],
+          "instructions": "只產生審核 brief，不自動修改站台正文。"
+        }
+      },
+      {
+        "id": "trend-八正道-八正道-定义-八正道-ariyo-aṭṭhaṅgiko-maggo-是佛陀宣说的趣向解脱的八种正确修行方法-正见-正思惟-definition-evid",
+        "query": "\"八正道\" 八正道 定义 八正道（ariyo aṭṭhaṅgiko maggo）是佛陀宣说的趣向解脱的八种正确修行方法：正见、正思惟 definition evidence",
+        "normalizedQuery": "\"八正道\" 八正道 定义 八正道(ariyo aṭṭhaṅgiko maggo)是佛陀宣说的趣向解脱的八种正确修行方法:正见、正思惟 definition evidence",
+        "score": 37,
+        "status": "watch",
+        "autoEligible": false,
+        "action": "refresh-existing-page",
+        "hot": false,
+        "rising": false,
+        "riskFlags": [],
+        "matchedTopics": [
+          {
+            "id": "eightfold-path",
+            "label": "八正道",
+            "url": "https://sutta.io/topics/noble-eightfold-path/",
+            "terms": [
+              "八正道"
+            ]
+          }
+        ],
+        "matchedTerms": [
+          "八正道"
+        ],
+        "targetUrl": "https://sutta.io/topics/noble-eightfold-path/",
+        "signals": {
+          "sources": [
+            "bing-webmaster"
+          ],
+          "external": [
+            {
+              "source": "bing-webmaster",
+              "engine": "bing",
+              "kind": "site-rising",
+              "newInSource": false,
+              "impressions": 1,
+              "previousImpressions": 1,
+              "impressionDelta": 0,
+              "impressionGrowth": 0,
+              "traffic": null,
+              "publishedAt": "2026-08-14T00:00:00.000Z",
+              "url": "https://sutta.io/"
+            }
+          ],
+          "gsc": null
+        },
+        "why": [
+          "對應既有頁面「八正道」"
+        ],
+        "previousExternalCount": 1,
+        "patch": {
+          "mode": "human-review-only",
+          "safeFiles": [
+            "content/topics/noble-eightfold-path.json"
+          ],
+          "protectedFiles": [
+            "data/**",
+            "scripts/**",
+            "site/**"
+          ],
+          "instructions": "只產生審核 brief，不自動修改站台正文。"
+        }
+      },
+      {
+        "id": "trend-八正道四諦",
+        "query": "八正道四諦",
+        "normalizedQuery": "八正道四諦",
+        "score": 37,
+        "status": "watch",
+        "autoEligible": false,
+        "action": "refresh-existing-page",
+        "hot": false,
+        "rising": false,
+        "riskFlags": [],
+        "matchedTopics": [
+          {
+            "id": "eightfold-path",
+            "label": "八正道",
+            "url": "https://sutta.io/topics/noble-eightfold-path/",
+            "terms": [
+              "八正道"
+            ]
+          }
+        ],
+        "matchedTerms": [
+          "八正道"
+        ],
+        "targetUrl": "https://sutta.io/topics/noble-eightfold-path/",
+        "signals": {
+          "sources": [
+            "bing-webmaster"
+          ],
+          "external": [
+            {
+              "source": "bing-webmaster",
+              "engine": "bing",
+              "kind": "site-rising",
+              "newInSource": false,
+              "impressions": 1,
+              "previousImpressions": 1,
+              "impressionDelta": 0,
+              "impressionGrowth": 0,
+              "traffic": null,
+              "publishedAt": "2026-08-07T00:00:00.000Z",
+              "url": "https://sutta.io/"
+            }
+          ],
+          "gsc": null
+        },
+        "why": [
+          "對應既有頁面「八正道」"
+        ],
+        "previousExternalCount": 1,
+        "patch": {
+          "mode": "human-review-only",
+          "safeFiles": [
+            "content/topics/noble-eightfold-path.json"
+          ],
+          "protectedFiles": [
+            "data/**",
+            "scripts/**",
+            "site/**"
+          ],
+          "instructions": "只產生審核 brief，不自動修改站台正文。"
+        }
+      },
+      {
+        "id": "trend-巴利經文-印度-獅與犀牛",
+        "query": "巴利經文 印度 獅與犀牛",
+        "normalizedQuery": "巴利經文 印度 獅與犀牛",
+        "score": 37,
+        "status": "watch",
+        "autoEligible": false,
+        "action": "refresh-existing-page",
+        "hot": false,
+        "rising": false,
+        "riskFlags": [],
+        "matchedTopics": [
+          {
+            "id": "nikaya",
+            "label": "尼柯耶經藏",
+            "url": "https://sutta.io/nikaya/",
+            "terms": [
+              "巴利"
+            ]
+          }
+        ],
+        "matchedTerms": [
+          "巴利"
+        ],
+        "targetUrl": "https://sutta.io/nikaya/",
+        "signals": {
+          "sources": [
+            "bing-webmaster"
+          ],
+          "external": [
+            {
+              "source": "bing-webmaster",
+              "engine": "bing",
+              "kind": "site-rising",
+              "newInSource": false,
+              "impressions": 1,
+              "previousImpressions": 1,
+              "impressionDelta": 0,
+              "impressionGrowth": 0,
+              "traffic": null,
+              "publishedAt": "2026-08-14T00:00:00.000Z",
+              "url": "https://sutta.io/"
+            }
+          ],
+          "gsc": null
+        },
+        "why": [
+          "對應既有頁面「尼柯耶經藏」"
+        ],
+        "previousExternalCount": 1,
+        "patch": {
+          "mode": "human-review-only",
+          "safeFiles": [],
+          "protectedFiles": [
+            "data/**",
+            "scripts/**",
+            "site/**"
+          ],
+          "instructions": "只產生審核 brief，不自動修改站台正文。"
+        }
+      },
+      {
+        "id": "trend-尼柯耶-长部-中部-相应部-最早形成",
+        "query": "尼柯耶 长部 中部 相应部 最早形成",
+        "normalizedQuery": "尼柯耶 长部 中部 相应部 最早形成",
+        "score": 37,
+        "status": "watch",
+        "autoEligible": false,
+        "action": "refresh-existing-page",
+        "hot": false,
+        "rising": false,
+        "riskFlags": [],
+        "matchedTopics": [
+          {
+            "id": "nikaya",
+            "label": "尼柯耶經藏",
+            "url": "https://sutta.io/nikaya/",
+            "terms": [
+              "尼柯耶"
+            ]
+          }
+        ],
+        "matchedTerms": [
+          "尼柯耶"
+        ],
+        "targetUrl": "https://sutta.io/nikaya/",
+        "signals": {
+          "sources": [
+            "bing-webmaster"
+          ],
+          "external": [
+            {
+              "source": "bing-webmaster",
+              "engine": "bing",
+              "kind": "site-rising",
+              "newInSource": false,
+              "impressions": 1,
+              "previousImpressions": 1,
+              "impressionDelta": 0,
+              "impressionGrowth": 0,
+              "traffic": null,
+              "publishedAt": "2026-08-14T00:00:00.000Z",
+              "url": "https://sutta.io/"
+            }
+          ],
+          "gsc": null
+        },
+        "why": [
+          "對應既有頁面「尼柯耶經藏」"
+        ],
+        "previousExternalCount": 1,
+        "patch": {
+          "mode": "human-review-only",
+          "safeFiles": [],
+          "protectedFiles": [
+            "data/**",
+            "scripts/**",
+            "site/**"
+          ],
+          "instructions": "只產生審核 brief，不自動修改站台正文。"
+        }
+      },
+      {
+        "id": "trend-尼柯耶在线",
+        "query": "尼柯耶在线",
+        "normalizedQuery": "尼柯耶在线",
+        "score": 37,
+        "status": "watch",
+        "autoEligible": false,
+        "action": "refresh-existing-page",
+        "hot": false,
+        "rising": false,
+        "riskFlags": [],
+        "matchedTopics": [
+          {
+            "id": "nikaya",
+            "label": "尼柯耶經藏",
+            "url": "https://sutta.io/nikaya/",
+            "terms": [
+              "尼柯耶"
+            ]
+          }
+        ],
+        "matchedTerms": [
+          "尼柯耶"
+        ],
+        "targetUrl": "https://sutta.io/nikaya/",
+        "signals": {
+          "sources": [
+            "bing-webmaster"
+          ],
+          "external": [
+            {
+              "source": "bing-webmaster",
+              "engine": "bing",
+              "kind": "site-rising",
+              "newInSource": false,
+              "impressions": 1,
+              "previousImpressions": 1,
+              "impressionDelta": 0,
+              "impressionGrowth": 0,
+              "traffic": null,
+              "publishedAt": "2026-08-14T00:00:00.000Z",
+              "url": "https://sutta.io/"
+            }
+          ],
+          "gsc": null
+        },
+        "why": [
+          "對應既有頁面「尼柯耶經藏」"
+        ],
+        "previousExternalCount": 1,
+        "patch": {
+          "mode": "human-review-only",
+          "safeFiles": [],
+          "protectedFiles": [
+            "data/**",
+            "scripts/**",
+            "site/**"
+          ],
+          "instructions": "只產生審核 brief，不自動修改站台正文。"
+        }
+      },
+      {
+        "id": "trend-麻煩請幫我整理一份關於不淨觀與安般念的對照表",
+        "query": "麻煩請幫我整理一份關於不淨觀與安般念的對照表",
+        "normalizedQuery": "麻煩請幫我整理一份關於不淨觀與安般念的對照表",
+        "score": 37,
+        "status": "watch",
+        "autoEligible": false,
+        "action": "refresh-existing-page",
+        "hot": false,
+        "rising": false,
+        "riskFlags": [],
+        "matchedTopics": [
+          {
+            "id": "anapanasati",
+            "label": "安般念（出入息念）",
+            "url": "https://sutta.io/topics/anapanasati/",
+            "terms": [
+              "安般念"
+            ]
+          }
+        ],
+        "matchedTerms": [
+          "安般念"
+        ],
+        "targetUrl": "https://sutta.io/topics/anapanasati/",
+        "signals": {
+          "sources": [
+            "bing-webmaster"
+          ],
+          "external": [
+            {
+              "source": "bing-webmaster",
+              "engine": "bing",
+              "kind": "site-rising",
+              "newInSource": false,
+              "impressions": 4,
+              "previousImpressions": 4,
+              "impressionDelta": 0,
+              "impressionGrowth": 0,
+              "traffic": null,
+              "publishedAt": "2026-07-31T00:00:00.000Z",
+              "url": "https://sutta.io/"
+            }
+          ],
+          "gsc": null
+        },
+        "why": [
+          "對應既有頁面「安般念（出入息念）」"
+        ],
+        "previousExternalCount": 1,
+        "patch": {
+          "mode": "human-review-only",
+          "safeFiles": [
+            "content/topics/anapanasati.json"
+          ],
+          "protectedFiles": [
+            "data/**",
+            "scripts/**",
+            "site/**"
+          ],
+          "instructions": "只產生審核 brief，不自動修改站台正文。"
+        }
+      },
+      {
+        "id": "trend-suttacentral-agama-translation-chinese-阿含经",
+        "query": "suttacentral agama translation chinese 阿含经",
+        "normalizedQuery": "suttacentral agama translation chinese 阿含经",
+        "score": 37,
+        "status": "watch",
+        "autoEligible": false,
+        "action": "refresh-existing-page",
+        "hot": false,
+        "rising": false,
+        "riskFlags": [],
+        "matchedTopics": [
+          {
+            "id": "agama",
+            "label": "阿含經",
+            "url": "https://sutta.io/agama/",
+            "terms": [
+              "阿含"
+            ]
+          }
+        ],
+        "matchedTerms": [
+          "阿含"
+        ],
+        "targetUrl": "https://sutta.io/agama/",
+        "signals": {
+          "sources": [
+            "bing-webmaster"
+          ],
+          "external": [
+            {
+              "source": "bing-webmaster",
+              "engine": "bing",
+              "kind": "site-rising",
+              "newInSource": false,
+              "impressions": 1,
+              "previousImpressions": 1,
+              "impressionDelta": 0,
+              "impressionGrowth": 0,
+              "traffic": null,
+              "publishedAt": "2026-08-21T00:00:00.000Z",
+              "url": "https://sutta.io/"
+            }
+          ],
+          "gsc": null
+        },
+        "why": [
+          "對應既有頁面「阿含經」"
+        ],
+        "previousExternalCount": 1,
+        "patch": {
+          "mode": "human-review-only",
+          "safeFiles": [],
+          "protectedFiles": [
+            "data/**",
+            "scripts/**",
+            "site/**"
+          ],
+          "instructions": "只產生審核 brief，不自動修改站台正文。"
+        }
+      }
+    ]
+  },
+  "geo": {
+    "site": "sutta.io",
+    "sampleUrl": "https://sutta.io/topics/anapanasati/",
+    "checks": {
+      "ai": {
+        "s": "✅"
+      },
+      "sitemap": {
+        "s": "✅"
+      },
+      "llms": {
+        "s": "✅"
+      },
+      "llmsFull": {
+        "s": "✅"
+      },
+      "org": {
+        "s": "✅"
+      },
+      "sameAs": {
+        "s": "✅"
+      },
+      "content": {
+        "s": "✅"
+      },
+      "faq": {
+        "s": "✅"
+      },
+      "cite": {
+        "s": "✅"
+      },
+      "expect": {
+        "s": "—"
+      },
+      "targetQ": {
+        "s": "✅"
+      }
+    },
+    "gaps": [],
+    "warns": [],
+    "ok": true
+  },
+  "bingIndex": {
+    "siteUrl": "https://sutta.io/",
+    "backlinkPages": 0,
+    "latest": {
+      "date": "2026-12-17",
+      "inIndex": 2056,
+      "crawled2xx": 6389,
+      "impressions": null,
+      "clicks": null
+    },
+    "verdict": {
+      "ok": false,
+      "reasons": [
+        {
+          "code": "shrinking",
+          "text": "索引存量自 2026-12-03 的 2,392 降到 2026-12-17 的 2,056（-14.0%，13 個日間隔裡 13 天下降）。⚠️ 同期全窗 137 天仍是 +31.7%——別拿全窗當沒事"
+        }
+      ],
+      "deltaPct": -14.05,
+      "fullRangePct": 31.71,
+      "imprSum": 659,
+      "days": 14,
+      "totalDays": 137
+    },
+    "series": [
+      {
+        "date": "2026-07-30",
+        "inIndex": 1561,
+        "crawled2xx": 3986,
+        "impressions": 8,
+        "clicks": 0
+      },
+      {
+        "date": "2026-07-31",
+        "inIndex": 1673,
+        "crawled2xx": 4316,
+        "impressions": 5,
+        "clicks": 0
+      },
+      {
+        "date": "2026-08-01",
+        "inIndex": 1787,
+        "crawled2xx": 4588,
+        "impressions": 3,
+        "clicks": 0
+      },
+      {
+        "date": "2026-08-02",
+        "inIndex": 1936,
+        "crawled2xx": 4938,
+        "impressions": 5,
+        "clicks": 0
+      },
+      {
+        "date": "2026-08-03",
+        "inIndex": 2072,
+        "crawled2xx": 5287,
+        "impressions": 4,
+        "clicks": 0
+      },
+      {
+        "date": "2026-08-04",
+        "inIndex": 2200,
+        "crawled2xx": 5614,
+        "impressions": 5,
+        "clicks": 0
+      },
+      {
+        "date": "2026-08-05",
+        "inIndex": 2391,
+        "crawled2xx": 6121,
+        "impressions": 4,
+        "clicks": 0
+      },
+      {
+        "date": "2026-08-06",
+        "inIndex": 2491,
+        "crawled2xx": 6374,
+        "impressions": 8,
+        "clicks": 0
+      },
+      {
+        "date": "2026-08-07",
+        "inIndex": 2491,
+        "crawled2xx": 6374,
+        "impressions": 7,
+        "clicks": 0
+      },
+      {
+        "date": "2026-08-08",
+        "inIndex": 2606,
+        "crawled2xx": 6663,
+        "impressions": 7,
+        "clicks": 2
+      },
+      {
+        "date": "2026-08-09",
+        "inIndex": 2740,
+        "crawled2xx": 6994,
+        "impressions": 10,
+        "clicks": 0
+      },
+      {
+        "date": "2026-08-10",
+        "inIndex": 2898,
+        "crawled2xx": 7357,
+        "impressions": 11,
+        "clicks": 0
+      },
+      {
+        "date": "2026-08-11",
+        "inIndex": 3013,
+        "crawled2xx": 7678,
+        "impressions": 11,
+        "clicks": 0
+      },
+      {
+        "date": "2026-08-12",
+        "inIndex": 3127,
+        "crawled2xx": 7970,
+        "impressions": 23,
+        "clicks": 0
+      },
+      {
+        "date": "2026-08-13",
+        "inIndex": 3227,
+        "crawled2xx": 8199,
+        "impressions": 11,
+        "clicks": 1
+      },
+      {
+        "date": "2026-08-14",
+        "inIndex": 3240,
+        "crawled2xx": 8230,
+        "impressions": 10,
+        "clicks": 2
+      },
+      {
+        "date": "2026-08-15",
+        "inIndex": 3250,
+        "crawled2xx": 8264,
+        "impressions": 19,
+        "clicks": 0
+      },
+      {
+        "date": "2026-08-16",
+        "inIndex": 3258,
+        "crawled2xx": 8293,
+        "impressions": 16,
+        "clicks": 1
+      },
+      {
+        "date": "2026-08-17",
+        "inIndex": 3268,
+        "crawled2xx": 8321,
+        "impressions": 43,
+        "clicks": 3
+      },
+      {
+        "date": "2026-08-18",
+        "inIndex": 3277,
+        "crawled2xx": 8343,
+        "impressions": 14,
+        "clicks": 0
+      },
+      {
+        "date": "2026-08-19",
+        "inIndex": 3285,
+        "crawled2xx": 8364,
+        "impressions": 14,
+        "clicks": 1
+      },
+      {
+        "date": "2026-08-20",
+        "inIndex": 3289,
+        "crawled2xx": 8381,
+        "impressions": 14,
+        "clicks": 2
+      },
+      {
+        "date": "2026-08-22",
+        "inIndex": 3312,
+        "crawled2xx": 8457,
+        "impressions": 2,
+        "clicks": 0
+      },
+      {
+        "date": "2026-08-23",
+        "inIndex": 3320,
+        "crawled2xx": 8420,
+        "impressions": 6,
+        "clicks": 0
+      },
+      {
+        "date": "2026-08-24",
+        "inIndex": 3317,
+        "crawled2xx": 8249,
+        "impressions": 17,
+        "clicks": 0
+      },
+      {
+        "date": "2026-08-25",
+        "inIndex": 3305,
+        "crawled2xx": 8064,
+        "impressions": 13,
+        "clicks": 0
+      },
+      {
+        "date": "2026-08-26",
+        "inIndex": 3281,
+        "crawled2xx": 7850,
+        "impressions": 11,
+        "clicks": 2
+      },
+      {
+        "date": "2026-08-27",
+        "inIndex": 3262,
+        "crawled2xx": 7627,
+        "impressions": 18,
+        "clicks": 2
+      },
+      {
+        "date": "2026-08-28",
+        "inIndex": 3219,
+        "crawled2xx": 7330,
+        "impressions": 19,
+        "clicks": 1
+      },
+      {
+        "date": "2026-08-29",
+        "inIndex": 3219,
+        "crawled2xx": 7330,
+        "impressions": 16,
+        "clicks": 1
+      },
+      {
+        "date": "2026-08-30",
+        "inIndex": 3195,
+        "crawled2xx": 7138,
+        "impressions": 21,
+        "clicks": 0
+      },
+      {
+        "date": "2026-08-31",
+        "inIndex": 3157,
+        "crawled2xx": 6904,
+        "impressions": 22,
+        "clicks": 0
+      },
+      {
+        "date": "2026-09-01",
+        "inIndex": 3127,
+        "crawled2xx": 6707,
+        "impressions": 15,
+        "clicks": 1
+      },
+      {
+        "date": "2026-09-02",
+        "inIndex": 3097,
+        "crawled2xx": 6529,
+        "impressions": 25,
+        "clicks": 1
+      },
+      {
+        "date": "2026-09-03",
+        "inIndex": 3072,
+        "crawled2xx": 6368,
+        "impressions": 20,
+        "clicks": 0
+      },
+      {
+        "date": "2026-09-04",
+        "inIndex": 3052,
+        "crawled2xx": 6172,
+        "impressions": 30,
+        "clicks": 2
+      },
+      {
+        "date": "2026-09-05",
+        "inIndex": 3042,
+        "crawled2xx": 5904,
+        "impressions": 10,
+        "clicks": 0
+      },
+      {
+        "date": "2026-09-06",
+        "inIndex": 3042,
+        "crawled2xx": 5904,
+        "impressions": 19,
+        "clicks": 2
+      },
+      {
+        "date": "2026-09-07",
+        "inIndex": 3044,
+        "crawled2xx": 5757,
+        "impressions": 25,
+        "clicks": 1
+      },
+      {
+        "date": "2026-09-08",
+        "inIndex": 3093,
+        "crawled2xx": 5704,
+        "impressions": 28,
+        "clicks": 1
+      },
+      {
+        "date": "2026-09-09",
+        "inIndex": 3098,
+        "crawled2xx": 5583,
+        "impressions": 34,
+        "clicks": 1
+      },
+      {
+        "date": "2026-09-10",
+        "inIndex": 3085,
+        "crawled2xx": 5384,
+        "impressions": 39,
+        "clicks": 0
+      },
+      {
+        "date": "2026-09-11",
+        "inIndex": 3086,
+        "crawled2xx": 5280,
+        "impressions": 29,
+        "clicks": 3
+      },
+      {
+        "date": "2026-09-12",
+        "inIndex": 3054,
+        "crawled2xx": 5126,
+        "impressions": 29,
+        "clicks": 1
+      },
+      {
+        "date": "2026-09-13",
+        "inIndex": 3026,
+        "crawled2xx": 4914,
+        "impressions": 60,
+        "clicks": 2
+      },
+      {
+        "date": "2026-09-14",
+        "inIndex": 2985,
+        "crawled2xx": 4106,
+        "impressions": 60,
+        "clicks": 2
+      },
+      {
+        "date": "2026-09-15",
+        "inIndex": 3006,
+        "crawled2xx": 4044,
+        "impressions": 54,
+        "clicks": 4
+      },
+      {
+        "date": "2026-09-16",
+        "inIndex": 3006,
+        "crawled2xx": 4044,
+        "impressions": 51,
+        "clicks": 3
+      },
+      {
+        "date": "2026-09-17",
+        "inIndex": 2985,
+        "crawled2xx": 4106,
+        "impressions": 73,
+        "clicks": 0
+      },
+      {
+        "date": "2026-09-18",
+        "inIndex": 3006,
+        "crawled2xx": 4044,
+        "impressions": 46,
+        "clicks": 0
+      },
+      {
+        "date": "2026-09-19",
+        "inIndex": 3006,
+        "crawled2xx": 4044,
+        "impressions": 49,
+        "clicks": 2
+      },
+      {
+        "date": "2026-09-20",
+        "inIndex": 3006,
+        "crawled2xx": 4044,
+        "impressions": 34,
+        "clicks": 2
+      },
+      {
+        "date": "2026-09-21",
+        "inIndex": 3006,
+        "crawled2xx": 4044,
+        "impressions": 30,
+        "clicks": 2
+      },
+      {
+        "date": "2026-09-22",
+        "inIndex": 3126,
+        "crawled2xx": 4294,
+        "impressions": 55,
+        "clicks": 2
+      },
+      {
+        "date": "2026-09-23",
+        "inIndex": 3171,
+        "crawled2xx": 4374,
+        "impressions": 36,
+        "clicks": 1
+      },
+      {
+        "date": "2026-09-24",
+        "inIndex": 3211,
+        "crawled2xx": 4464,
+        "impressions": 32,
+        "clicks": 2
+      },
+      {
+        "date": "2026-09-25",
+        "inIndex": 3260,
+        "crawled2xx": 4622,
+        "impressions": 36,
+        "clicks": 2
+      },
+      {
+        "date": "2026-09-26",
+        "inIndex": 3260,
+        "crawled2xx": 4622,
+        "impressions": 24,
+        "clicks": 1
+      },
+      {
+        "date": "2026-09-27",
+        "inIndex": 3278,
+        "crawled2xx": 4684,
+        "impressions": 38,
+        "clicks": 2
+      },
+      {
+        "date": "2026-09-28",
+        "inIndex": 3289,
+        "crawled2xx": 4709,
+        "impressions": 43,
+        "clicks": 2
+      },
+      {
+        "date": "2026-09-29",
+        "inIndex": 3282,
+        "crawled2xx": 4722,
+        "impressions": 65,
+        "clicks": 3
+      },
+      {
+        "date": "2026-09-30",
+        "inIndex": 3268,
+        "crawled2xx": 4729,
+        "impressions": 54,
+        "clicks": 3
+      },
+      {
+        "date": "2026-10-01",
+        "inIndex": 3257,
+        "crawled2xx": 4746,
+        "impressions": 60,
+        "clicks": 1
+      },
+      {
+        "date": "2026-10-02",
+        "inIndex": 3259,
+        "crawled2xx": 4779,
+        "impressions": 51,
+        "clicks": 2
+      },
+      {
+        "date": "2026-10-03",
+        "inIndex": 3259,
+        "crawled2xx": 4801,
+        "impressions": 47,
+        "clicks": 4
+      },
+      {
+        "date": "2026-10-04",
+        "inIndex": 3268,
+        "crawled2xx": 4844,
+        "impressions": 40,
+        "clicks": 2
+      },
+      {
+        "date": "2026-10-05",
+        "inIndex": 3268,
+        "crawled2xx": 4844,
+        "impressions": 55,
+        "clicks": 1
+      },
+      {
+        "date": "2026-10-06",
+        "inIndex": 3260,
+        "crawled2xx": 4832,
+        "impressions": 53,
+        "clicks": 4
+      },
+      {
+        "date": "2026-10-07",
+        "inIndex": 3240,
+        "crawled2xx": 4828,
+        "impressions": 77,
+        "clicks": 2
+      },
+      {
+        "date": "2026-10-08",
+        "inIndex": 3232,
+        "crawled2xx": 4830,
+        "impressions": 55,
+        "clicks": 2
+      },
+      {
+        "date": "2026-10-09",
+        "inIndex": 3225,
+        "crawled2xx": 4835,
+        "impressions": 60,
+        "clicks": 3
+      },
+      {
+        "date": "2026-10-10",
+        "inIndex": 3230,
+        "crawled2xx": 4851,
+        "impressions": 44,
+        "clicks": 2
+      },
+      {
+        "date": "2026-10-11",
+        "inIndex": 3236,
+        "crawled2xx": 4901,
+        "impressions": 54,
+        "clicks": 4
+      },
+      {
+        "date": "2026-10-12",
+        "inIndex": 3230,
+        "crawled2xx": 4851,
+        "impressions": 57,
+        "clicks": 4
+      },
+      {
+        "date": "2026-10-13",
+        "inIndex": 3230,
+        "crawled2xx": 4851,
+        "impressions": 78,
+        "clicks": 6
+      },
+      {
+        "date": "2026-10-14",
+        "inIndex": 3236,
+        "crawled2xx": 4901,
+        "impressions": 62,
+        "clicks": 3
+      },
+      {
+        "date": "2026-10-15",
+        "inIndex": 3245,
+        "crawled2xx": 4945,
+        "impressions": 61,
+        "clicks": 4
+      },
+      {
+        "date": "2026-10-16",
+        "inIndex": 3245,
+        "crawled2xx": 4945,
+        "impressions": 55,
+        "clicks": 4
+      },
+      {
+        "date": "2026-10-17",
+        "inIndex": 3255,
+        "crawled2xx": 5001,
+        "impressions": 62,
+        "clicks": 1
+      },
+      {
+        "date": "2026-10-18",
+        "inIndex": 3255,
+        "crawled2xx": 5001,
+        "impressions": 74,
+        "clicks": 1
+      },
+      {
+        "date": "2026-10-19",
+        "inIndex": 3265,
+        "crawled2xx": 5040,
+        "impressions": 61,
+        "clicks": 0
+      },
+      {
+        "date": "2026-10-20",
+        "inIndex": 3279,
+        "crawled2xx": 5067,
+        "impressions": 72,
+        "clicks": 4
+      },
+      {
+        "date": "2026-10-21",
+        "inIndex": 3283,
+        "crawled2xx": 5087,
+        "impressions": 72,
+        "clicks": 4
+      },
+      {
+        "date": "2026-10-22",
+        "inIndex": 3301,
+        "crawled2xx": 5154,
+        "impressions": 72,
+        "clicks": 3
+      },
+      {
+        "date": "2026-10-23",
+        "inIndex": 3301,
+        "crawled2xx": 5154,
+        "impressions": 61,
+        "clicks": 6
+      },
+      {
+        "date": "2026-10-24",
+        "inIndex": 3319,
+        "crawled2xx": 5237,
+        "impressions": 80,
+        "clicks": 4
+      },
+      {
+        "date": "2026-10-25",
+        "inIndex": 3312,
+        "crawled2xx": 5249,
+        "impressions": 52,
+        "clicks": 1
+      },
+      {
+        "date": "2026-10-28",
+        "inIndex": 3322,
+        "crawled2xx": 5355,
+        "impressions": 63,
+        "clicks": 6
+      },
+      {
+        "date": "2026-10-29",
+        "inIndex": 3329,
+        "crawled2xx": 5405,
+        "impressions": 51,
+        "clicks": 1
+      },
+      {
+        "date": "2026-10-30",
+        "inIndex": 3350,
+        "crawled2xx": 5469,
+        "impressions": 80,
+        "clicks": 1
+      },
+      {
+        "date": "2026-10-31",
+        "inIndex": 3377,
+        "crawled2xx": 5539,
+        "impressions": 58,
+        "clicks": 2
+      },
+      {
+        "date": "2026-11-01",
+        "inIndex": 3386,
+        "crawled2xx": 5616,
+        "impressions": 48,
+        "clicks": 3
+      },
+      {
+        "date": "2026-11-02",
+        "inIndex": 3386,
+        "crawled2xx": 5616,
+        "impressions": 56,
+        "clicks": 2
+      },
+      {
+        "date": "2026-11-03",
+        "inIndex": 3339,
+        "crawled2xx": 5741,
+        "impressions": 61,
+        "clicks": 2
+      },
+      {
+        "date": "2026-11-04",
+        "inIndex": 3150,
+        "crawled2xx": 6136,
+        "impressions": 59,
+        "clicks": 1
+      },
+      {
+        "date": "2026-11-05",
+        "inIndex": 3150,
+        "crawled2xx": 6136,
+        "impressions": 43,
+        "clicks": 3
+      },
+      {
+        "date": "2026-11-06",
+        "inIndex": 3105,
+        "crawled2xx": 6218,
+        "impressions": 53,
+        "clicks": 0
+      },
+      {
+        "date": "2026-11-07",
+        "inIndex": 3105,
+        "crawled2xx": 6218,
+        "impressions": 53,
+        "clicks": 2
+      },
+      {
+        "date": "2026-11-08",
+        "inIndex": 3105,
+        "crawled2xx": 6218,
+        "impressions": 69,
+        "clicks": 4
+      },
+      {
+        "date": "2026-11-09",
+        "inIndex": 3105,
+        "crawled2xx": 6218,
+        "impressions": 53,
+        "clicks": 4
+      },
+      {
+        "date": "2026-11-10",
+        "inIndex": 3022,
+        "crawled2xx": 6320,
+        "impressions": 69,
+        "clicks": 7
+      },
+      {
+        "date": "2026-11-11",
+        "inIndex": 3021,
+        "crawled2xx": 6319,
+        "impressions": 64,
+        "clicks": 2
+      },
+      {
+        "date": "2026-11-12",
+        "inIndex": 2996,
+        "crawled2xx": 6374,
+        "impressions": 84,
+        "clicks": 3
+      },
+      {
+        "date": "2026-11-13",
+        "inIndex": 2996,
+        "crawled2xx": 6374,
+        "impressions": 38,
+        "clicks": 1
+      },
+      {
+        "date": "2026-11-14",
+        "inIndex": 2975,
+        "crawled2xx": 6402,
+        "impressions": 46,
+        "clicks": 4
+      },
+      {
+        "date": "2026-11-15",
+        "inIndex": 2926,
+        "crawled2xx": 6440,
+        "impressions": 44,
+        "clicks": 2
+      },
+      {
+        "date": "2026-11-16",
+        "inIndex": 2877,
+        "crawled2xx": 6466,
+        "impressions": 77,
+        "clicks": 5
+      },
+      {
+        "date": "2026-11-17",
+        "inIndex": 2877,
+        "crawled2xx": 6466,
+        "impressions": 73,
+        "clicks": 3
+      },
+      {
+        "date": "2026-11-18",
+        "inIndex": 2843,
+        "crawled2xx": 6498,
+        "impressions": 73,
+        "clicks": 8
+      },
+      {
+        "date": "2026-11-19",
+        "inIndex": 2843,
+        "crawled2xx": 6498,
+        "impressions": 67,
+        "clicks": 7
+      },
+      {
+        "date": "2026-11-20",
+        "inIndex": 2807,
+        "crawled2xx": 6519,
+        "impressions": 50,
+        "clicks": 4
+      },
+      {
+        "date": "2026-11-21",
+        "inIndex": 2771,
+        "crawled2xx": 6590,
+        "impressions": 71,
+        "clicks": 2
+      },
+      {
+        "date": "2026-11-22",
+        "inIndex": 2746,
+        "crawled2xx": 6663,
+        "impressions": 79,
+        "clicks": 3
+      },
+      {
+        "date": "2026-11-23",
+        "inIndex": 2725,
+        "crawled2xx": 6747,
+        "impressions": 71,
+        "clicks": 2
+      },
+      {
+        "date": "2026-11-24",
+        "inIndex": 2690,
+        "crawled2xx": 6827,
+        "impressions": 98,
+        "clicks": 5
+      },
+      {
+        "date": "2026-11-25",
+        "inIndex": 2652,
+        "crawled2xx": 6919,
+        "impressions": 84,
+        "clicks": 2
+      },
+      {
+        "date": "2026-11-26",
+        "inIndex": 2600,
+        "crawled2xx": 6997,
+        "impressions": 37,
+        "clicks": 2
+      },
+      {
+        "date": "2026-11-27",
+        "inIndex": 2563,
+        "crawled2xx": 7099,
+        "impressions": 33,
+        "clicks": 0
+      },
+      {
+        "date": "2026-11-28",
+        "inIndex": 2533,
+        "crawled2xx": 7167,
+        "impressions": 44,
+        "clicks": 1
+      },
+      {
+        "date": "2026-11-29",
+        "inIndex": 2509,
+        "crawled2xx": 7233,
+        "impressions": 52,
+        "clicks": 1
+      },
+      {
+        "date": "2026-11-30",
+        "inIndex": 2457,
+        "crawled2xx": 7287,
+        "impressions": 39,
+        "clicks": 2
+      },
+      {
+        "date": "2026-12-01",
+        "inIndex": 2424,
+        "crawled2xx": 7326,
+        "impressions": 47,
+        "clicks": 3
+      },
+      {
+        "date": "2026-12-02",
+        "inIndex": 2424,
+        "crawled2xx": 7326,
+        "impressions": 49,
+        "clicks": 0
+      },
+      {
+        "date": "2026-12-03",
+        "inIndex": 2392,
+        "crawled2xx": 7337,
+        "impressions": 42,
+        "clicks": 1
+      },
+      {
+        "date": "2026-12-05",
+        "inIndex": 2360,
+        "crawled2xx": 7372,
+        "impressions": 44,
+        "clicks": 1
+      },
+      {
+        "date": "2026-12-06",
+        "inIndex": 2350,
+        "crawled2xx": 7344,
+        "impressions": 51,
+        "clicks": 3
+      },
+      {
+        "date": "2026-12-07",
+        "inIndex": 2335,
+        "crawled2xx": 7316,
+        "impressions": 55,
+        "clicks": 6
+      },
+      {
+        "date": "2026-12-08",
+        "inIndex": 2319,
+        "crawled2xx": 7277,
+        "impressions": 56,
+        "clicks": 1
+      },
+      {
+        "date": "2026-12-09",
+        "inIndex": 2307,
+        "crawled2xx": 7262,
+        "impressions": 42,
+        "clicks": 4
+      },
+      {
+        "date": "2026-12-10",
+        "inIndex": 2280,
+        "crawled2xx": 7194,
+        "impressions": 57,
+        "clicks": 1
+      },
+      {
+        "date": "2026-12-11",
+        "inIndex": 2256,
+        "crawled2xx": 7130,
+        "impressions": 57,
+        "clicks": 4
+      },
+      {
+        "date": "2026-12-12",
+        "inIndex": 2240,
+        "crawled2xx": 7039,
+        "impressions": 33,
+        "clicks": 1
+      },
+      {
+        "date": "2026-12-13",
+        "inIndex": 2222,
+        "crawled2xx": 6926,
+        "impressions": 59,
+        "clicks": 3
+      },
+      {
+        "date": "2026-12-14",
+        "inIndex": 2192,
+        "crawled2xx": 6822,
+        "impressions": 66,
+        "clicks": 4
+      },
+      {
+        "date": "2026-12-15",
+        "inIndex": 2144,
+        "crawled2xx": 6674,
+        "impressions": 42,
+        "clicks": 1
+      },
+      {
+        "date": "2026-12-16",
+        "inIndex": 2097,
+        "crawled2xx": 6546,
+        "impressions": 55,
+        "clicks": 4
+      },
+      {
+        "date": "2026-12-17",
+        "inIndex": 2056,
+        "crawled2xx": 6389,
+        "impressions": null,
+        "clicks": null
+      }
+    ]
+  },
+  "rankingUpdate": {
+    "ongoing": [
+      {
+        "name": "January 2027 core update",
+        "begin": "2026-12-16T18:00:00+00:00",
+        "end": null,
+        "products": [
+          "Ranking"
+        ]
+      }
+    ],
+    "recent": [
+      {
+        "name": "December 2026 spam update",
+        "begin": "2026-12-08T08:29:00+00:00",
+        "end": "2026-12-09T12:45:00+00:00",
+        "products": [
+          "Ranking"
+        ]
+      },
+      {
+        "name": "December 2026 core update",
+        "begin": "2026-11-24T15:02:00+00:00",
+        "end": "2026-12-18T10:10:00+00:00",
+        "products": [
+          "Ranking"
+        ]
+      }
+    ],
+    "checkedAt": "2026-12-18T12:00:27.118Z"
+  }
+}
