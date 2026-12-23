@@ -128,6 +128,11 @@ export const GET: APIRoute = async () => {
     push(`提問：${plain(z.question)}`);
     push('');
     push(plain(z.definition), '');
+    if (z.overview) {
+      for (const pt of z.overview.points) push(`- ${plain(pt.term)}：${plain(pt.text)}`);
+      push('');
+      if (z.overview.note) push(plain(z.overview.note), '');
+    }
     for (const sec of z.sections) {
       push(`### ${plain(sec.heading)}`, '');
       for (const p of sec.paragraphs) push(plain(p), '');

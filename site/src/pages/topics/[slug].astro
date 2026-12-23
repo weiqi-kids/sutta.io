@@ -30,6 +30,8 @@ const sectionsResolved = L.sections.map((sec) => ({
   resolvedQuotes: (sec.quotes ?? []).map(resolveTopicQuote),
 }));
 
+const overviewSources = (L.overview?.sources ?? []).map(resolveTopicQuote);
+
 const relatedSuttas = (L.related_suttas ?? [])
   .map((id) => {
     const s = getSutta(id);
@@ -177,6 +179,23 @@ const topicSchema = definedTermSchema ? [articleSchema, faqSchema, definedTermSc
         {/* 概覽：金句卡＋分享＋一句直答＋讀原經 */}
         <section class="tpanel is-active" data-panel="ov" role="tabpanel">
           <p class="lede">{lede}</p>
+          {L.overview && (
+            <Fragment>
+              {L.overview.points.map((pt) => (
+                <p class="explain"><strong>{pt.term}</strong>：{pt.text}</p>
+              ))}
+              {L.overview.note && <p class="explain">{L.overview.note}</p>}
+              <p class="quote-src">
+                出處：
+                {overviewSources.map((q, i) => (
+                  <Fragment>
+                    {i > 0 && '、'}
+                    <a href={url(`/read/${q.sutta}${q.href_fragment}`)}>《{q.sutta_title_zh}》（{q.sutta.toUpperCase()}）</a>
+                  </Fragment>
+                ))}
+              </p>
+            </Fragment>
+          )}
           {primaryRead && (
             <a class="read-cta" href={url(`/read/${primaryRead.id}`)}>讀原經全文《{primaryRead.label}》 →</a>
           )}

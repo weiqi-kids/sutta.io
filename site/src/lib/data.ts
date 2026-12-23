@@ -249,6 +249,8 @@ export interface TopicLocale {
   seo_description: string;
   question: string;
   definition: string;
+  /** 概覽分頁的直接解釋（可選）：逐項說明＋一句補充；sources 於 build 期解析，查無 segment 即失敗 */
+  overview?: { points: { term: string; text: string }[]; note?: string; sources: TopicQuoteRef[] };
   sections: TopicSection[];
   mahayana_note?: string;
   faq: { q: string; a: string }[];

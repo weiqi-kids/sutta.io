@@ -46,6 +46,15 @@ for (const f of fs.readdirSync(DIR).filter((x) => x.endsWith('.json'))) {
       if (!L[k] || typeof L[k] !== 'string') err(f, `${loc}.${k} 缺或非字串`);
     }
     if (!Array.isArray(L.sections) || L.sections.length === 0) err(f, `${loc}.sections 空`);
+    if (L.overview) {
+      const { points, sources } = L.overview;
+      if (!Array.isArray(points) || !points.length || points.some((p) => !p.term || !p.text))
+        err(f, `${loc}.overview.points 空或缺 term/text`);
+      if (!Array.isArray(sources) || !sources.length) err(f, `${loc}.overview 缺 sources`);
+      for (const q of sources ?? [])
+        for (const sid of q.segment_ids ?? [])
+          if (!segExists(q.sutta, sid)) err(f, `${loc}.overview 出處 segment 不存在：${q.sutta} ${sid}`);
+    }
     if (!Array.isArray(L.faq) || L.faq.length === 0) err(f, `${loc}.faq 空`);
     for (const [i, sec] of (L.sections ?? []).entries()) {
       if (!sec.heading) err(f, `${loc}.sections[${i}] 缺 heading`);
