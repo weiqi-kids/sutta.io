@@ -66,7 +66,8 @@ if (PERSON.has(topic.slug)) {
 }
 /** 標題在冒號後才換行，避免斷在詞中間；只加換行機會，字不變。 */
 const phrases = (h: string) => h.split(/(?<=：)/);
-const shortTab = (h: string) => h.split(/[：（(]/)[0].trim();
+/** 目錄短標：冒號前的部分；「（一）」這類序號留著，否則同名的段落分不出來。 */
+const shortTab = (h: string) => h.split('：')[0].replace(/[（(](?![一二三四五六七八九十]+[）)]).*$/, '').trim();
 
 // 主題對應的巴利詞：確定是同一個詞才連到字典。同鍵不代表同詞（sati 的詞條是比丘名 sāti），
 // 所以要符合其一：詞條原形就寫在主題標題裡、有人物詞條、詞條已有校稿過的用法摘要、或人物主題的詞條確為人名。
@@ -177,7 +178,7 @@ const topicSchema = definedTermSchema ? [articleSchema, faqSchema, definedTermSc
       )}
       <div class="frame t-head-grid">
         <div class="t-name">
-          <h1 class:list={[{ short: headline.length <= 4 }]}>{headline.split(/(?<=[，？])/).map((x) => <span>{x}</span>)}</h1>
+          <h1 class:list={[{ short: headline.length <= 4 }]}>{headline.split(/(?<=[，、？])/).map((x) => <span>{x}</span>)}</h1>
           {entry && <a class="t-term" href={url(`/lexicon/${topic.slug}`)} lang="pi">{entry.lemma}</a>}
           {plates?.layout === 'banner' && <figure class="t-cap"><Plate image={plates.head} /></figure>}
         </div>
