@@ -8,7 +8,7 @@ import ImageCredits from '../../components/ImageCredits.astro';
 import { topicPlates } from '../../content-data/heritage.zh-Hant';
 import { getStrings } from '../../i18n';
 const t = getStrings(Astro.currentLocale);
-import { listTopics, getTopic, resolveTopicQuote, getSutta, suttaSeoTitle, getEntityLinkUrls, getLexicon } from '../../lib/data';
+import { listTopics, getTopic, resolveTopicQuote, getSutta, suttaSeoTitle, getEntityLinkUrls, getLexicon, getEntity, getUsage } from '../../lib/data';
 import { QUESTION_CATEGORIES } from '../../lib/questionMap';
 
 export function getStaticPaths() {
@@ -68,8 +68,15 @@ if (PERSON.has(topic.slug)) {
 const phrases = (h: string) => h.split(/(?<=：)/);
 const shortTab = (h: string) => h.split(/[：（(]/)[0].trim();
 
-// 主題對應的巴利詞：有同鍵詞條才顯示，連到字典。
-const entry = getLexicon()[topic.slug] ?? null;
+// 主題對應的巴利詞：確定是同一個詞才連到字典。同鍵不代表同詞（sati 的詞條是比丘名 sāti），
+// 所以要符合其一：詞條原形就寫在主題標題裡、有人物詞條、詞條已有校稿過的用法摘要、或人物主題的詞條確為人名。
+const lexEntry = getLexicon()[topic.slug] ?? null;
+const termInTitle = L.title.match(/（([^）]+)）/)?.[1];
+const entry =
+  lexEntry && (lexEntry.lemma === termInTitle ||
+    getEntity(topic.slug) ||
+    getUsage(topic.slug) ||
+    (PERSON.has(topic.slug) && lexEntry.gloss?.startsWith('name of'))) ? lexEntry : null;
 const plates = topicPlates[topic.slug] ?? null;
 const toc = [
   ...sectionsResolved.map((sec, i) => ({ id: `s${i}`, label: shortTab(sec.heading) })),
@@ -154,17 +161,25 @@ const topicSchema = definedTermSchema ? [articleSchema, faqSchema, definedTermSc
   wide={true}
 >
   <article class="topic">
-    <header class:list={['t-head', plates && 'has-plate']}>
+    <header class:list={['t-head', plates && `has-${plates.layout}`]}>
       {plates && (
         <figure class="t-plate">
-          <img src={plates.head.src} width={plates.head.width} height={plates.head.height} alt={plates.head.alt} fetchpriority="high" />
+          <img
+            src={plates.head.src}
+            width={plates.head.width}
+            height={plates.head.height}
+            alt={plates.head.alt}
+            style={plates.head.focus && `--focus: ${plates.head.focus}`}
+            fetchpriority="high"
+          />
+          {plates.layout === 'figure' && <Plate image={plates.head} />}
         </figure>
       )}
       <div class="frame t-head-grid">
         <div class="t-name">
-          <h1 class:list={[{ short: headline.length <= 4 }]}>{headline}</h1>
+          <h1 class:list={[{ short: headline.length <= 4 }]}>{headline.split(/(?<=[，？])/).map((x) => <span>{x}</span>)}</h1>
           {entry && <a class="t-term" href={url(`/lexicon/${topic.slug}`)} lang="pi">{entry.lemma}</a>}
-          {plates && <figure class="t-cap"><Plate image={plates.head} /></figure>}
+          {plates?.layout === 'banner' && <figure class="t-cap"><Plate image={plates.head} /></figure>}
         </div>
         <div class="t-answer">
           <p class="lede">{lede}</p>
@@ -320,7 +335,17 @@ const topicSchema = definedTermSchema ? [articleSchema, faqSchema, definedTermSc
   .t-plate img {
     height: 104px;
     object-fit: cover;
-    object-position: 0 0;
+    object-position: var(--focus, 0 0);
+  }
+  .has-figure .t-plate {
+    background: none;
+  }
+  .has-figure .t-plate img {
+    height: 200px;
+  }
+  .has-figure .t-plate :global(.plate-cap) {
+    padding: 6px 20px 0;
+    line-height: 1.5;
   }
   .t-head-grid {
     padding-block: var(--space-3) var(--space-6);
@@ -335,6 +360,9 @@ const topicSchema = definedTermSchema ? [articleSchema, faqSchema, definedTermSc
     font-size: var(--text-xl);
     line-height: 1.3;
     text-wrap: balance;
+  }
+  h1 span {
+    display: inline-block;
   }
   h1.short {
     font-size: var(--text-3xl);
@@ -558,7 +586,43 @@ const topicSchema = definedTermSchema ? [articleSchema, faqSchema, definedTermSc
     .t-plate img {
       height: auto;
       aspect-ratio: 1510 / 470;
-      object-position: 0 0;
+    }
+    /* 造像：不裁成橫幅，整件放在右欄；左欄是標題、直答、讀原經 */
+    .has-figure {
+      display: grid;
+      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+      grid-template-rows: auto auto 1fr;
+      column-gap: var(--space-16);
+      max-width: 1360px;
+      margin-inline: auto;
+      padding: var(--space-8) 40px var(--space-16);
+    }
+    .has-figure .t-head-grid,
+    .has-figure .t-name {
+      display: contents;
+    }
+    .has-figure h1 {
+      grid-area: 1 / 1;
+      font-size: clamp(2.25rem, 1.2rem + 2.6vw, 3.75rem);
+    }
+    .has-figure .t-term {
+      grid-area: 2 / 1;
+      justify-self: start;
+    }
+    .has-figure .t-answer {
+      grid-area: 3 / 1;
+      margin-top: var(--space-4);
+    }
+    .has-figure .t-plate {
+      grid-area: 1 / 2 / span 3;
+      align-self: start;
+    }
+    .has-figure .t-plate :global(.plate-cap) {
+      padding: var(--space-3) 0 0;
+    }
+    .has-figure .t-plate img {
+      height: auto;
+      aspect-ratio: auto;
     }
     .t-head-grid {
       display: grid;

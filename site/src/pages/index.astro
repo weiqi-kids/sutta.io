@@ -32,7 +32,7 @@ const lex = getLexicon();
 const SPECIMEN = 'satipatthana';
 const specimen = lex[SPECIMEN];
 const specimenZh = glossary.find((g) => g.key === SPECIMEN)?.zh;
-// 只列詞條原形與要詞完全相同的：折疊鍵會撞字（sati 詞條目前是比丘名 sāti、vedana 是形容詞），連過去會是別的詞。
+// 只列有正確字典詞條的要詞（詞條原形與要詞完全相同，規則見 lib/glossaryLink.ts）。
 const terms = glossary.filter((g) => g.key !== SPECIMEN && lex[g.key]?.lemma === g.pali).slice(0, 6);
 const { leafBook, leafSingle, slab, agamaScroll, jetavana } = heritage;
 ---

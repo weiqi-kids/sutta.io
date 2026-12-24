@@ -4,6 +4,7 @@
 // data/lexicon*.json、src/content-data、src/i18n），不另行撰寫任何教義敘述——與頁面同源，零漂移。
 // 規模控制：經文逐字資料庫上萬段落，全文不塞入本檔；經文只給索引與網址，正文請走 /read/{經號}。
 import type { APIRoute } from 'astro';
+import { glossaryPath, lexiconKeyPath } from '../lib/glossaryLink';
 import {
   listTopics,
   resolveTopicQuote,
@@ -163,7 +164,8 @@ export const GET: APIRoute = async () => {
       rel.push(`相關主題：${z.related_topics.map((s) => url(`/topics/${s}/`)).join('、')}`);
     }
     if (z.related_lexicon?.length) {
-      rel.push(`相關詞條：${z.related_lexicon.map((k) => url(`/lexicon/${k}/`)).join('、')}`);
+      const paths = z.related_lexicon.map(lexiconKeyPath).filter((x): x is string => Boolean(x));
+      if (paths.length) rel.push(`相關詞條：${paths.map((x) => url(x)).join('、')}`);
     }
     if (rel.length) push(...rel, '');
     push('---', '');
@@ -197,7 +199,8 @@ export const GET: APIRoute = async () => {
   for (const g of glossary) {
     const bits = [`- ${g.pali}｜${g.zh}`];
     if (g.en) bits.push(`（DPD：${plain(g.en)}）`);
-    push(bits.join('') + `　${url(`/lexicon/${g.key}/`)}`);
+    const path = glossaryPath(g);
+    push(bits.join('') + (path ? `　${url(path)}` : ''));
     if (g.note) push(`  註：${plain(g.note)}`);
   }
   push('');

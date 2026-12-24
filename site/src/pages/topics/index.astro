@@ -5,6 +5,11 @@ import { getStrings } from '../../i18n';
 const t = getStrings(Astro.currentLocale);
 import { listTopics } from '../../lib/data';
 import { groupTopics } from '../../lib/questionMap';
+import Plate from '../../components/Plate.astro';
+import ImageCredits from '../../components/ImageCredits.astro';
+import { heritage } from '../../content-data/heritage.zh-Hant';
+
+const plate = heritage.jetavanaKuti;
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const url = (p: string) => `${base}${p.endsWith('/') ? p : `${p}/`}` || '/';
@@ -33,104 +38,184 @@ const itemListSchema = {
 };
 ---
 
-<Base title={title} description={description} crumbs={crumbs} extraSchema={itemListSchema}>
-  <h1>主題研經</h1>
-  <p class="intro">
-    不必先懂經號或巴利字——<strong>從你想問的問題開始</strong>。每一題都用原典本身回答：一句話定義，再引巴利原文與白話對照，每段引文都可點入全文逐字檢驗。
-  </p>
+<Base title={title} description={description} crumbs={crumbs} extraSchema={itemListSchema} wide={true}>
+  <figure class="q-plate">
+    <img src={plate.src} width={plate.width} height={plate.height} alt={plate.alt} fetchpriority="high" />
+  </figure>
+  <div class="frame q-head">
+    <h1>主題研經</h1>
+    <p class="intro">
+      不必先懂經號或巴利字——<strong>從你想問的問題開始</strong>。每一題都用原典本身回答：一句話定義，再引巴利原文與白話對照，每段引文都可點入全文逐字檢驗。
+    </p>
+    <figure class="q-cap"><Plate image={plate} /></figure>
+  </div>
 
-  {
-    groups.map((g) => (
-      <section class="qgroup" aria-labelledby={`g-${g.id}`}>
-        <h2 id={`g-${g.id}`} class="qgroup-h">{g.zh}</h2>
-        <ul class="qlist">
-          {g.items.map((tp) => (
-            <li>
-              <a href={url(`/topics/${tp.slug}`)}>
-                <span class="q">{tp.zh.question}</span>
-                <span class="def">{tp.zh.definition}</span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </section>
-    ))
-  }
+  <div class="frame q-groups">
+    {
+      [...groups.map((g) => ({ id: g.id, zh: g.zh, items: g.items })), ...(leftover.length > 0 ? [{ id: 'more', zh: '更多主題', items: leftover }] : [])].map((g) => (
+        <section class="qgroup" aria-labelledby={`g-${g.id}`}>
+          <h2 id={`g-${g.id}`} class="qgroup-h">{g.zh}</h2>
+          <ul class="qlist">
+            {g.items.map((tp) => (
+              <li>
+                <a href={url(`/topics/${tp.slug}`)}>
+                  <span class="q">{tp.zh.question}</span>
+                  <span class="def">{tp.zh.definition}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))
+    }
 
-  {
-    leftover.length > 0 && (
-      <section class="qgroup" aria-labelledby="g-more">
-        <h2 id="g-more" class="qgroup-h">更多主題</h2>
-        <ul class="qlist">
-          {leftover.map((tp) => (
-            <li>
-              <a href={url(`/topics/${tp.slug}`)}>
-                <span class="q">{tp.zh.question}</span>
-                <span class="def">{tp.zh.definition}</span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </section>
-    )
-  }
+    {allItems.length === 0 && <p class="calm-note">主題頁製作中，即將上線。</p>}
 
-  {allItems.length === 0 && <p class="calm-note">主題頁製作中，即將上線。</p>}
-
-  <p class="foot calm-note">
-    想知道每則解答背後的資料來源與引用方式，見<a href={url('/about-sources')}>資料來源與引用</a>。
-  </p>
+    <p class="foot calm-note">
+      想知道每則解答背後的資料來源與引用方式，見<a href={url('/about-sources')}>資料來源與引用</a>。
+    </p>
+    <ImageCredits images={[plate]} />
+  </div>
 </Base>
 
 <style>
+  h1,
+  h2 {
+    margin: 0;
+    font-family: var(--font-display);
+    font-weight: 400;
+  }
+  figure {
+    margin: 0;
+  }
+  .q-plate img {
+    display: block;
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    object-position: 40% 45%;
+  }
+  .q-head {
+    padding-block: var(--space-4) var(--space-6);
+  }
+  h1 {
+    font-size: var(--text-2xl);
+    line-height: 1.2;
+  }
   .intro {
-    margin-bottom: var(--space-6);
-    line-height: var(--lh-zh);
-    color: var(--ink-soft);
+    margin: var(--space-3) 0 var(--space-3);
+    font-size: var(--text-base);
+    line-height: 1.75;
   }
   .qgroup {
-    margin-bottom: var(--space-6);
+    border-top: 1px solid var(--ink);
+    padding: var(--space-4) 0 var(--space-8);
   }
   .qgroup-h {
-    font-size: var(--text-base);
-    padding-bottom: var(--space-2);
-    margin-bottom: var(--space-2);
-    border-bottom: 1px solid var(--rule);
+    font-size: var(--text-lg);
+    line-height: 1.35;
+    color: var(--thread);
   }
   .qlist {
     list-style: none;
-    padding: 0;
     margin: 0;
+    padding: 0;
   }
-  .qlist li {
-    border-bottom: 1px solid var(--rule);
+  .qlist li + li {
+    border-top: 1px solid var(--rule);
   }
   .qlist a {
     display: block;
-    padding: var(--space-3) var(--space-1);
+    padding: var(--space-3) 0;
     text-decoration: none;
-  }
-  .qlist a:hover .q {
-    color: var(--thread);
   }
   .q {
     display: block;
     font-family: var(--font-zh);
     font-size: var(--text-base);
     font-weight: 600;
-    color: var(--ink);
-    margin-bottom: var(--space-1);
+    line-height: 1.5;
+    text-wrap: pretty;
   }
+  .qlist a:hover .q {
+    color: var(--thread);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 5px;
+  }
+  /* 定義全文都在原始 HTML；清單上只露出前幾行，點進主題頁看完整 */
   .def {
-    display: block;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
+    margin-top: var(--space-1);
     font-size: var(--text-sm);
+    line-height: 1.7;
     color: var(--ink-soft);
-    line-height: var(--lh-zh);
   }
   .foot {
-    margin-top: var(--space-8);
+    margin: 0;
     padding-top: var(--space-4);
-    border-top: 1px solid var(--rule);
-    line-height: var(--lh-zh);
+    border-top: 1px solid var(--ink);
+    font-size: var(--text-sm);
+    line-height: 1.7;
+  }
+  @media (min-width: 768px) {
+    .q-plate img {
+      height: auto;
+      aspect-ratio: 1800 / 560;
+    }
+    .q-head {
+      display: grid;
+      grid-template-columns: 5fr 8fr;
+      column-gap: var(--space-12);
+      padding-block: var(--space-8) var(--space-12);
+    }
+    h1 {
+      font-size: var(--text-display);
+      line-height: 1.1;
+      white-space: nowrap;
+    }
+    .intro {
+      grid-area: 1 / 2 / span 2;
+      margin: var(--space-2) 0 0;
+      font-size: var(--text-lg);
+      line-height: 1.7;
+    }
+    .q-cap {
+      margin-top: var(--space-6);
+      max-width: 24em;
+    }
+    .q-groups {
+      padding-bottom: var(--space-12);
+    }
+    .qgroup {
+      display: grid;
+      grid-template-columns: 5fr 8fr;
+      column-gap: var(--space-12);
+      padding: var(--space-6) 0 var(--space-12);
+    }
+    .qgroup-h {
+      position: sticky;
+      top: 88px;
+      align-self: start;
+      font-size: var(--text-title);
+      line-height: 1.25;
+    }
+    .qlist li:first-child a {
+      padding-top: var(--space-1);
+    }
+    .qlist a {
+      padding: var(--space-4) 0;
+    }
+    .q {
+      font-size: var(--text-lg);
+    }
+    .def {
+      -webkit-line-clamp: 3;
+      line-clamp: 3;
+    }
   }
 </style>
