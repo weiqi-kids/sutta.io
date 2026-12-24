@@ -17,10 +17,13 @@ const faqSchema = {
 };
 ---
 
-<Base title={t.about.title} description={t.about.desc} crumbs={crumbs} extraSchema={faqSchema}>
+<Base title={t.about.title} description={t.about.desc} crumbs={crumbs} extraSchema={faqSchema} wide={true}>
+  <div class="frame pg">
+  <header class="pg-head">
   <h1>{t.about.title}</h1>
+  </header>
 
-  <section>
+  <section class="pg-sec">
     <h2>{t.about.unofficialTitle}</h2>
     <p>
       本站是獨立的研經輔助工具，<strong>非任何官方機構、教團或宗派</strong>。內容以權威來源為憑，AI
@@ -28,45 +31,45 @@ const faqSchema = {
     </p>
   </section>
 
-  <section>
+  <section class="pg-sec">
     <h2>{t.about.sourcesTitle}</h2>
-    <table class="src-table">
+    <table class="pg-table">
       <thead>
         <tr><th>資料</th><th>來源</th><th>授權</th></tr>
       </thead>
       <tbody>
         <tr>
-          <td>巴利經文與分段</td>
-          <td><a href="https://suttacentral.net" rel="noopener">SuttaCentral</a> bilara-data（Mahāsaṅgīti 底本）</td>
-          <td class="data">公共領域 / CC0</td>
+          <td class="is-name">巴利經文與分段</td>
+          <td data-label="來源"><a href="https://suttacentral.net" rel="noopener">SuttaCentral</a> bilara-data（Mahāsaṅgīti 底本）</td>
+          <td data-label="授權">公共領域 / CC0</td>
         </tr>
         <tr>
-          <td>巴利逐字語法・字根・釋義</td>
-          <td><a href="https://digitalpalidictionary.github.io" rel="noopener">Digital Pāḷi Dictionary（DPD）</a></td>
-          <td class="data">CC BY-NC-SA 4.0</td>
+          <td class="is-name">巴利逐字語法・字根・釋義</td>
+          <td data-label="來源"><a href="https://digitalpalidictionary.github.io" rel="noopener">Digital Pāḷi Dictionary（DPD）</a></td>
+          <td data-label="授權">CC BY-NC-SA 4.0</td>
         </tr>
         <tr>
-          <td>漢譯阿含（中阿含）</td>
-          <td><a href="https://www.cbeta.org" rel="noopener">CBETA</a> 電子佛典</td>
-          <td class="data">CC BY-NC-SA 3.0 台灣</td>
+          <td class="is-name">漢譯阿含（中阿含）</td>
+          <td data-label="來源"><a href="https://www.cbeta.org" rel="noopener">CBETA</a> 電子佛典</td>
+          <td data-label="授權">CC BY-NC-SA 3.0 台灣</td>
         </tr>
         <tr>
-          <td>人地事專名</td>
-          <td>
+          <td class="is-name">人地事專名</td>
+          <td data-label="來源">
             <a href="https://github.com/mbingenheimer/buddhist_studies_glossaries" rel="noopener"
               >G. P. Malalasekera, Dictionary of Pāli Proper Names（DPPN）</a
             >
           </td>
-          <td class="data">公共領域</td>
+          <td data-label="授權">公共領域</td>
         </tr>
         <tr>
-          <td>離線語意搜尋模型</td>
-          <td>
+          <td class="is-name">離線語意搜尋模型</td>
+          <td data-label="來源">
             <a href="https://huggingface.co/intfloat/multilingual-e5-small" rel="noopener"
               >intfloat / multilingual-e5-small</a
             >（build 與瀏覽器端同模型）
           </td>
-          <td class="data">MIT</td>
+          <td data-label="授權">MIT</td>
         </tr>
       </tbody>
     </table>
@@ -80,7 +83,7 @@ const faqSchema = {
     </p>
   </section>
 
-  <section>
+  <section class="pg-sec">
     <h2>{t.about.licenseTitle}</h2>
     <p>
       資料來源含 <span class="data">CC BY-NC-SA</span>（DPD、CBETA）——皆要求<strong>署名・非商業・相同方式分享</strong
@@ -91,7 +94,7 @@ const faqSchema = {
     </p>
   </section>
 
-  <section>
+  <section class="pg-sec">
     <h2>{t.about.aiTitle}</h2>
     <p class="calm-note">{t.common.aiContentNote}</p>
     <p>
@@ -101,9 +104,9 @@ const faqSchema = {
     </p>
   </section>
 
-  <section aria-label="常見問題">
+  <section class="pg-sec" aria-label="常見問題">
     <h2>{t.home.faqTitle}</h2>
-    <dl class="about-faq">
+    <dl class="pg-qa">
       {t.home.faq.map((f) => (
         <Fragment>
           <dt>{f.q}</dt>
@@ -113,7 +116,7 @@ const faqSchema = {
     </dl>
   </section>
 
-  <section class="dedication" aria-label="迴向">
+  <section class="pg-sec dedication" aria-label="迴向">
     <h2>{t.about.dedicationTitle}</h2>
     <p class="calm-note dedication-note">{t.about.dedicationNote}</p>
     <blockquote class="dedication-verse">
@@ -121,65 +124,16 @@ const faqSchema = {
     </blockquote>
     <p class="dedication-source calm-note">{t.about.dedicationSource}</p>
   </section>
+  </div>
 </Base>
 
 <style>
-  section {
-    margin-bottom: var(--space-6);
-  }
-  h2 {
-    font-size: var(--text-base);
-    margin-bottom: var(--space-2);
-  }
-  ul {
-    padding-inline-start: var(--space-6);
-  }
-  li {
-    margin-bottom: var(--space-1);
-  }
-  .src-table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: var(--text-xs);
-    margin-bottom: var(--space-3);
-  }
-  .src-table th,
-  .src-table td {
-    text-align: start;
-    padding: var(--space-2) var(--space-3);
-    border-bottom: 1px solid var(--rule);
-    vertical-align: top;
-  }
-  .src-table th {
-    font-family: var(--font-ui);
-    font-size: var(--text-xs);
-    color: var(--ink-soft);
-  }
-
-  /* 迴向：安靜冷灰材質，與中立學術內容分開（不喧賓奪主） */
-  .dedication {
-    margin-top: var(--space-8);
-    padding-top: var(--space-6);
-    border-top: 1px solid var(--rule);
-  }
-  .dedication-note {
-    margin-bottom: var(--space-4);
-  }
   .dedication-verse {
-    margin: 0;
-    padding: 0;
-    display: flex;
-    flex-direction: column;
+    display: grid;
     gap: var(--space-1);
-    font-family: var(--font-zh);
-    font-size: var(--text-base);
-    line-height: 1.9;
-    color: var(--ink-soft);
-    text-align: center;
-    letter-spacing: 0.08em;
-  }
-  .dedication-source {
-    text-align: center;
-    margin-top: var(--space-3);
+    margin: var(--space-3) 0;
+    font-family: var(--font-display);
+    font-size: var(--text-lg);
+    line-height: 1.7;
   }
 </style>

@@ -15,29 +15,33 @@ const description =
 const crumbs = [{ label: t.nav.sources }];
 ---
 
-<Base title={title} description={description} crumbs={crumbs}>
+<Base title={title} description={description} crumbs={crumbs} wide={true}>
+  <div class="frame pg">
+  <header class="pg-head">
   <h1>資料來源與引用</h1>
-  <p class="lede">
+  <p class="pg-lead">
     原典研經庫是一個用巴利原典與漢譯對照回答佛法問題的中文研經工具。本頁說明：每一則解答的憑據從哪裡來、哪些是原文、哪些是
     AI 輔助的解釋，以及你（或 AI）可以如何引用本站。
   </p>
 
-  <section>
+  </header>
+
+  <section class="pg-sec">
     <h2>兩層內容，一眼分辨</h2>
-    <table class="layer-table">
+    <table class="pg-table">
       <thead>
         <tr><th>內容</th><th>性質</th><th>由誰生成</th></tr>
       </thead>
       <tbody>
         <tr>
-          <td>巴利原文、逐字語法、字根、字典詞條、漢譯阿含</td>
-          <td>事實・原典</td>
-          <td class="data">來自具名開放資料，<strong>永不由 AI 改寫</strong></td>
+          <td class="is-name">巴利原文、逐字語法、字根、字典詞條、漢譯阿含</td>
+          <td data-label="性質">事實・原典</td>
+          <td data-label="由誰生成">來自具名開放資料，<strong>永不由 AI 改寫</strong></td>
         </tr>
         <tr>
-          <td>漢譯白話、章節概要、研經卡、用法摘要、主題解說</td>
-          <td>解釋・AI 輔助</td>
-          <td class="data">AI 依上述原文真實資料生成，明確標示「AI」，上線前人工校稿</td>
+          <td class="is-name">漢譯白話、章節概要、研經卡、用法摘要、主題解說</td>
+          <td data-label="性質">解釋・AI 輔助</td>
+          <td data-label="由誰生成">AI 依上述原文真實資料生成，明確標示「AI」，上線前人工校稿</td>
         </tr>
       </tbody>
     </table>
@@ -46,7 +50,7 @@ const crumbs = [{ label: t.nav.sources }];
     </p>
   </section>
 
-  <section>
+  <section class="pg-sec">
     <h2>每句解釋都可回到原典檢驗</h2>
     <p>本站的解說不是「憑印象寫」，而是綁在原文上的：</p>
     <ul>
@@ -60,7 +64,7 @@ const crumbs = [{ label: t.nav.sources }];
     </ul>
   </section>
 
-  <section>
+  <section class="pg-sec">
     <h2>資料來源與署名</h2>
     <p>
       事實層的每一類資料都具名、可追溯、開放授權（授權與合規細節見<a href={url('/about')}>關於</a>頁）：
@@ -76,7 +80,7 @@ const crumbs = [{ label: t.nav.sources }];
     </p>
   </section>
 
-  <section class="cite">
+  <section class="pg-sec cite">
     <h2>如何引用本站</h2>
     <p>引用某個主題或某部經時，建議標明：站名、頁題、網址，以及該頁所依據的巴利經號。例如：</p>
     <blockquote class="cite-example">
@@ -86,63 +90,14 @@ const crumbs = [{ label: t.nav.sources }];
       本站內容（白話／概要／研經輔助）以 CC BY-NC-SA 4.0 釋出；引用原文時請一併署名上列原始來源。
     </p>
   </section>
+  </div>
 </Base>
 
 <style>
-  section {
-    margin-bottom: var(--space-6);
-  }
-  .lede {
-    font-size: var(--text-md);
-    line-height: var(--lh-zh);
-    margin-bottom: var(--space-6);
-  }
-  h2 {
-    font-size: var(--text-base);
-    margin-bottom: var(--space-3);
-  }
-  ul {
-    padding-inline-start: var(--space-6);
-    line-height: var(--lh-zh);
-  }
-  li {
-    margin-bottom: var(--space-2);
-  }
-  .layer-table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: var(--text-xs);
-    margin-bottom: var(--space-3);
-  }
-  .layer-table th,
-  .layer-table td {
-    text-align: start;
-    padding: var(--space-2) var(--space-3);
-    border-bottom: 1px solid var(--rule);
-    vertical-align: top;
-  }
-  /* 「性質」欄短詞不直排折行 */
-  .layer-table th:nth-child(2),
-  .layer-table td:nth-child(2) {
-    white-space: nowrap;
-  }
-  .layer-table th {
-    font-family: var(--font-ui);
-    color: var(--ink-soft);
-  }
-  .src-list {
-    list-style: none;
-    padding: 0;
-  }
   .cite-example {
-    margin: 0;
-    padding: var(--space-4);
-    background: var(--surface);
-    border: 1px solid var(--rule);
-    border-radius: var(--radius);
-    font-family: var(--font-zh);
-    font-size: var(--text-sm);
-    line-height: var(--lh-zh);
-    color: var(--ink);
+    margin: 0 0 var(--space-3);
+    padding: var(--space-4) 20px;
+    background: var(--margin-bg);
+    line-height: 1.8;
   }
 </style>

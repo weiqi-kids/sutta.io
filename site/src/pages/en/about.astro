@@ -7,10 +7,13 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const url = (p: string) => { const [q, h] = p.split('#'); const s = q.endsWith('/') ? q : `${q}/`; return `${base}/en${s}${h ? `#${h}` : ''}` || '/en'; };
 ---
 
-<Base title={t.about.title} description={t.about.desc} crumbs={crumbs}>
+<Base title={t.about.title} description={t.about.desc} crumbs={crumbs} wide={true}>
+  <div class="frame pg">
+  <header class="pg-head">
   <h1>{t.about.title}</h1>
+  </header>
 
-  <section>
+  <section class="pg-sec">
     <h2>{t.about.unofficialTitle}</h2>
     <p>
       Looking for an AI tool to study the Pāli Canon? This site pairs the Pāli Canon with AI: the Pāli text,
@@ -20,45 +23,45 @@ const url = (p: string) => { const [q, h] = p.split('#'); const s = q.endsWith('
     </p>
   </section>
 
-  <section>
+  <section class="pg-sec">
     <h2>{t.about.sourcesTitle}</h2>
-    <table class="src-table">
+    <table class="pg-table">
       <thead>
         <tr><th>Data</th><th>Source</th><th>License</th></tr>
       </thead>
       <tbody>
         <tr>
-          <td>Pāli text & segmentation</td>
-          <td><a href="https://suttacentral.net" rel="noopener">SuttaCentral</a> bilara-data (Mahāsaṅgīti edition)</td>
-          <td class="data">Public domain / CC0</td>
+          <td class="is-name">Pāli text & segmentation</td>
+          <td data-label="Source"><a href="https://suttacentral.net" rel="noopener">SuttaCentral</a> bilara-data (Mahāsaṅgīti edition)</td>
+          <td data-label="License">Public domain / CC0</td>
         </tr>
         <tr>
-          <td>Pāli grammar · roots · glosses</td>
-          <td><a href="https://digitalpalidictionary.github.io" rel="noopener">Digital Pāḷi Dictionary (DPD)</a></td>
-          <td class="data">CC BY-NC-SA 4.0</td>
+          <td class="is-name">Pāli grammar · roots · glosses</td>
+          <td data-label="Source"><a href="https://digitalpalidictionary.github.io" rel="noopener">Digital Pāḷi Dictionary (DPD)</a></td>
+          <td data-label="License">CC BY-NC-SA 4.0</td>
         </tr>
         <tr>
-          <td>Chinese Āgama (Madhyama)</td>
-          <td><a href="https://www.cbeta.org" rel="noopener">CBETA</a></td>
-          <td class="data">CC BY-NC-SA 3.0 TW</td>
+          <td class="is-name">Chinese Āgama (Madhyama)</td>
+          <td data-label="Source"><a href="https://www.cbeta.org" rel="noopener">CBETA</a></td>
+          <td data-label="License">CC BY-NC-SA 3.0 TW</td>
         </tr>
         <tr>
-          <td>Proper names</td>
-          <td>
+          <td class="is-name">Proper names</td>
+          <td data-label="Source">
             <a href="https://github.com/mbingenheimer/buddhist_studies_glossaries" rel="noopener"
               >G. P. Malalasekera, Dictionary of Pāli Proper Names (DPPN)</a
             >
           </td>
-          <td class="data">Public domain</td>
+          <td data-label="License">Public domain</td>
         </tr>
         <tr>
-          <td>Offline semantic model</td>
-          <td>
+          <td class="is-name">Offline semantic model</td>
+          <td data-label="Source">
             <a href="https://huggingface.co/intfloat/multilingual-e5-small" rel="noopener"
               >intfloat / multilingual-e5-small</a
             > (same model at build and in-browser)
           </td>
-          <td class="data">MIT</td>
+          <td data-label="License">MIT</td>
         </tr>
       </tbody>
     </table>
@@ -73,7 +76,7 @@ const url = (p: string) => { const [q, h] = p.split('#'); const s = q.endsWith('
     </p>
   </section>
 
-  <section>
+  <section class="pg-sec">
     <h2>{t.about.licenseTitle}</h2>
     <p>
       Sources include <span class="data">CC BY-NC-SA</span> material (DPD, CBETA), which require
@@ -83,7 +86,7 @@ const url = (p: string) => { const [q, h] = p.split('#'); const s = q.endsWith('
     </p>
   </section>
 
-  <section>
+  <section class="pg-sec">
     <h2>{t.about.aiTitle}</h2>
     <p class="calm-note">{t.common.aiContentNote}</p>
     <p>
@@ -94,7 +97,7 @@ const url = (p: string) => { const [q, h] = p.split('#'); const s = q.endsWith('
     </p>
   </section>
 
-  <section class="dedication" aria-label="dedication of merit">
+  <section class="pg-sec dedication" aria-label="dedication of merit">
     <h2>{t.about.dedicationTitle}</h2>
     <p class="calm-note dedication-note">{t.about.dedicationNote}</p>
     <blockquote class="dedication-verse">
@@ -102,16 +105,16 @@ const url = (p: string) => { const [q, h] = p.split('#'); const s = q.endsWith('
     </blockquote>
     <p class="dedication-source calm-note">{t.about.dedicationSource}</p>
   </section>
+  </div>
 </Base>
 
 <style>
-  section { margin-bottom: var(--space-6); }
-  h2 { font-size: var(--text-base); margin-bottom: var(--space-2); }
-  .src-table { width: 100%; border-collapse: collapse; font-size: var(--text-xs); margin-bottom: var(--space-3); }
-  .src-table th, .src-table td { text-align: start; padding: var(--space-2) var(--space-3); border-bottom: 1px solid var(--rule); vertical-align: top; }
-  .src-table th { font-family: var(--font-ui); font-size: var(--text-xs); color: var(--ink-soft); }
-  .dedication { margin-top: var(--space-8); padding-top: var(--space-6); border-top: 1px solid var(--rule); }
-  .dedication-note { margin-bottom: var(--space-4); }
-  .dedication-verse { margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-1); font-family: var(--font-zh); font-size: var(--text-base); line-height: 1.9; color: var(--ink-soft); text-align: center; letter-spacing: 0.04em; }
-  .dedication-source { text-align: center; margin-top: var(--space-3); }
+  .dedication-verse {
+    display: grid;
+    gap: var(--space-1);
+    margin: var(--space-3) 0;
+    font-family: var(--font-display);
+    font-size: var(--text-lg);
+    line-height: 1.7;
+  }
 </style>

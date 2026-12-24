@@ -11,9 +11,13 @@ const anyPreview = suttas.some((s) => s.isPreview);
 const crumbs = [{ label: t.nav.browse }];
 ---
 
-<Base title={t.browse.title} description={t.browse.desc} crumbs={crumbs} preview={anyPreview}>
+<Base title={t.browse.title} description={t.browse.desc} crumbs={crumbs} preview={anyPreview} wide={true}>
+  <div class="frame pg">
+  <header class="pg-head">
   <h1>{t.browse.title}・{t.browse.collectionMN}</h1>
-  <table class="browse-table">
+  </header>
+  <div class="pg-sec is-full">
+  <table class="pg-table is-suttas">
     <thead>
       <tr>
         <th>{t.browse.colNo}</th>
@@ -27,45 +31,20 @@ const crumbs = [{ label: t.nav.browse }];
       {
         suttas.map((s) => (
           <tr>
-            <td class="data">{s.id}</td>
+            <td class="is-no">{s.id}</td>
             <td>
               <a href={url(`/read/${s.id}`)} lang="pi">
                 {s.title_pali}
               </a>
             </td>
-            <td>{s.title_zh}</td>
-            <td>{s.hasParallel ? t.browse.hasParallel : t.browse.noParallel}</td>
-            <td class="calm-note">{s.reviewed ? t.browse.reviewed : t.browse.draft}</td>
+            <td class="is-name">{s.title_zh}</td>
+            <td data-label={t.browse.colParallel}>{s.hasParallel ? t.browse.hasParallel : t.browse.noParallel}</td>
+            <td class="is-status">{s.reviewed ? t.browse.reviewed : t.browse.draft}</td>
           </tr>
         ))
       }
     </tbody>
   </table>
+  </div>
+  </div>
 </Base>
-
-<style>
-  .browse-table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-top: var(--space-4);
-    font-size: var(--text-sm);
-  }
-  .browse-table th,
-  .browse-table td {
-    text-align: start;
-    padding: var(--space-2) var(--space-3);
-    border-bottom: 1px solid var(--rule);
-  }
-  .browse-table th {
-    font-family: var(--font-ui);
-    font-size: var(--text-xs);
-    color: var(--ink-soft);
-    font-weight: 600;
-  }
-  .browse-table a {
-    text-decoration: none;
-  }
-  .browse-table a:hover {
-    color: var(--thread);
-  }
-</style>

@@ -1,261 +1,474 @@
-/* study.css — 研經頁三欄版面與材質（DESIGN §4/§5/§6、COMPONENT_STATES） */
+/* study.css — 經文閱讀頁（2026-12 改版：逐句對位、一種開關管所有寬度）
+   巴利在貝葉色底上（正典），白話在頁面底上（AI，欄首標示）。不放圖。 */
 
-.study-page {
-  --col-gap: var(--space-4);
-}
-
-/* ---- 頁首（chrome 退場，sticky 於站頭下方） ---- */
-.study-header {
-  background: var(--surface);
-  border-bottom: 1px solid var(--rule);
-  position: sticky;
-  top: 56px;
-  z-index: 20;
-}
-.study-header-row {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: var(--space-3) var(--space-6);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-4);
-  flex-wrap: wrap;
+/* ---- 經名與概要 ---- */
+.study-head {
+  padding-block: var(--space-4) var(--space-6);
 }
 .study-title {
   display: flex;
-  align-items: center;
-  gap: var(--space-3);
-}
-.study-title-text {
-  display: flex;
   flex-direction: column;
   margin: 0;
-  font: inherit;
-  letter-spacing: inherit;
-}
-.title-pali {
-  font-family: var(--font-pali);
-  font-size: var(--text-base);
-  color: var(--ink);
+  font-family: var(--font-display);
+  font-weight: 400;
 }
 .title-zh {
-  font-family: var(--font-ui);
-  font-size: var(--text-xs);
+  font-size: var(--text-2xl);
+  line-height: 1.25;
+}
+.title-col {
+  display: block;
+  font-size: var(--text-sm);
+  line-height: 1.6;
   color: var(--ink-soft);
 }
-.nav-arrow {
-  text-decoration: none;
-  color: var(--ink-soft);
-  font-size: var(--text-base);
-  padding: 0 var(--space-2);
+/* 原始碼順序是巴利名在前；畫面上中文名在上 */
+.title-pali {
+  order: 1;
+  margin-top: var(--space-1);
+  font-size: var(--text-md);
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  color: var(--thread);
 }
-.nav-arrow[aria-disabled='true'] {
-  opacity: 0.3;
-  pointer-events: none;
+.study-intro {
+  margin-top: var(--space-4);
+  border-bottom: 1px solid var(--ink);
 }
-.study-controls {
+.fold {
+  border-top: 1px solid var(--ink);
+}
+.fold-btn {
   display: flex;
-  gap: var(--space-2);
-}
-.ctrl {
-  font-family: var(--font-ui);
-  font-size: var(--text-xs);
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 48px;
+  padding: 0;
   background: transparent;
-  border: 1px solid var(--rule);
-  border-radius: var(--radius);
-  color: var(--ink-soft);
-  padding: var(--space-1) var(--space-3);
+  border: 0;
+  color: var(--ink);
+  font-family: var(--font-zh);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  text-align: start;
   cursor: pointer;
 }
-.ctrl.is-on {
-  border-color: var(--thread);
-  color: var(--ink);
+.fold-btn::after {
+  content: '';
+  width: 9px;
+  height: 9px;
+  margin-right: 4px;
+  border: solid var(--ink);
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-2px) rotate(45deg);
 }
-
-/* ---- 欄版面 ---- */
-.cols {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: var(--space-4) var(--space-6) var(--space-8);
+.fold.is-open > .fold-btn::after {
+  transform: translateY(2px) rotate(225deg);
 }
-.cols-three {
-  display: grid;
-  grid-template-columns: 40% 35% 25%;
-  gap: var(--col-gap);
-  align-items: start;
+.fold-body {
+  display: none;
+  margin: 0;
+  padding-bottom: var(--space-4);
+  font-size: var(--text-base);
+  line-height: 1.85;
 }
-.cols-two {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--col-gap);
-  position: relative;
-}
-.cols-tab {
+.fold.is-open > .fold-body {
   display: block;
 }
-.col-head {
-  font-family: var(--font-ui);
+
+/* ---- 工具列：上下部經、要看哪幾層 ---- */
+.study-bar {
+  position: sticky;
+  top: 56px;
+  z-index: 20;
+  background: var(--surface);
+  border-block: 1px solid var(--rule);
+}
+.study-bar-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.layers {
+  display: flex;
+  gap: var(--space-4);
+}
+.layer {
+  min-height: 48px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-block: 2px solid transparent;
+  color: var(--ink-soft);
+  font-family: var(--font-zh);
+  font-size: var(--text-sm);
+  cursor: pointer;
+}
+.layer[aria-pressed='true'] {
+  border-bottom-color: var(--thread);
+  color: var(--ink);
+  font-weight: 600;
+}
+@media (hover: hover) {
+  .layer:hover {
+    color: var(--thread);
+  }
+}
+.nav-arrow {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 48px;
+}
+.nav-arrow::before {
+  content: '';
+  width: 10px;
+  height: 10px;
+  border: solid var(--ink);
+  border-width: 0 0 1.5px 1.5px;
+  transform: rotate(45deg);
+}
+.nav-arrow.is-prev {
+  margin-left: -14px;
+}
+.nav-arrow.is-next {
+  margin-right: -14px;
+}
+.nav-arrow.is-next::before {
+  transform: rotate(225deg);
+}
+.nav-arrow[aria-disabled='true'] {
+  visibility: hidden;
+}
+
+/* ---- 經文 ---- */
+.study-text {
+  padding-block: 0 var(--space-12);
+}
+.seg-heads {
+  padding: var(--space-4) 0 var(--space-2);
+}
+.seg-head {
+  margin: 0;
+  font-family: var(--font-zh);
   font-size: var(--text-xs);
   font-weight: 600;
+  line-height: 1.6;
   color: var(--ink-soft);
-  margin: 0 0 var(--space-3);
-  padding-bottom: var(--space-1);
-  border-bottom: 1px solid var(--rule);
 }
-
-/* ---- 對齊列 + 焦點之線（signature；DESIGN §5） ---- */
 .seg-row {
   position: relative;
-  padding: var(--space-2) var(--space-3);
-  border-inline-start: 2px solid transparent;
-  border-radius: 0 var(--radius) var(--radius) 0;
-  transition: background var(--motion-bind), border-color var(--motion-bind);
+  scroll-margin-top: 130px;
 }
-.seg-row.is-highlighted {
-  border-inline-start-color: var(--thread);
-  background: color-mix(in srgb, var(--thread) 7%, transparent);
-}
-
-/* ---- 欄 A 巴利（純 L1，墨、主字級） ---- */
-.col-pali .pali-line {
-  font-family: var(--font-pali);
-  font-size: var(--size-pali);
-  line-height: var(--lh-pali);
-  color: var(--ink);
+.seg-row p {
   margin: 0;
-  max-width: var(--measure-pali);
+}
+.seg-pali {
+  font-family: var(--font-pali);
+  font-size: var(--text-md);
+  line-height: 1.5;
+  color: var(--ink);
 }
 .pali-token {
-  cursor: pointer;
-  border-radius: 2px;
-  padding: 1px 0;
-  /* 觸控目標 ≥ tap-min（DESIGN §8） */
   display: inline-block;
+  max-width: 100%;
+  margin-inline-end: 0.28em;
   min-height: var(--tap-min);
   line-height: var(--tap-min);
-}
-.pali-token + .pali-token {
-  margin-inline-start: 0.28em;
+  overflow-wrap: anywhere;
+  cursor: pointer;
 }
 .pali-token:hover {
   text-decoration: underline;
   text-decoration-color: var(--thread);
-  text-underline-offset: 3px;
+  text-underline-offset: 4px;
 }
 .pali-token.is-selected {
-  background: color-mix(in srgb, var(--thread) 16%, transparent);
+  background: var(--paper);
   box-shadow: inset 0 -2px 0 var(--thread);
 }
-.pali-token.is-grounded {
-  background: color-mix(in srgb, var(--thread) 10%, transparent);
-}
-
-/* ---- 欄 B：白話（L2 冷灰）/ 阿含（L1 暖墨）材質相反（STUDY_PAGE §5c） ---- */
-.gloss {
-  padding: var(--space-2) var(--space-3);
-  border-radius: 0 var(--radius) var(--radius) 0;
-}
-.gloss .gloss-text {
-  margin-inline-start: var(--space-2);
-}
-
-/* ---- 段落級跨經連結（此段亦見於…；可驗證公式段） ---- */
-.xref-note {
-  margin: var(--space-1) 0 0 var(--space-3);
-  padding-inline-start: var(--space-2);
-  border-inline-start: 1px solid var(--rule);
-  font-family: var(--font-ui);
-  font-size: var(--text-2xs);
-  line-height: 1.5;
-}
-.xref-note .xref-label {
-  font-size: var(--text-2xs);
-}
-.xref-note .xref-span {
-  color: var(--ink-soft);
-}
-.xref-note .xref-link {
+.seg-gloss {
   font-family: var(--font-zh);
+  font-size: var(--text-base);
+  line-height: 1.85;
+  color: var(--ink);
+}
+.seg-gloss .draft-mark {
+  margin-inline: 0 var(--space-2);
+}
+.xref-note {
+  margin: var(--space-1) 0 var(--space-2);
+  font-size: var(--text-xs);
+  line-height: 1.7;
   color: var(--ink-soft);
-  text-decoration: none;
-  border-bottom: 1px dotted var(--rule);
 }
-.xref-note .xref-link:hover {
+.xref-note a {
+  color: inherit;
+  text-decoration-color: currentColor;
+  text-decoration-thickness: 1px;
+}
+.xref-note a:hover {
   color: var(--thread);
-  border-bottom-color: var(--thread);
 }
-.agama-block {
-  margin-top: var(--space-4);
-  border-top: 1px dashed var(--rule);
-  padding-top: var(--space-3);
+.gloss-off .seg-gloss,
+.gloss-off .head-gloss {
+  display: none;
 }
-.agama-passage {
-  padding: var(--space-2) var(--space-3);
-  border-inline-start: 2px solid transparent;
-  margin-bottom: var(--space-2);
+
+/* 窄版：一句白話接一句。巴利預設收起，點一句就看那一句的原文；開了巴利層則原文在上、白話在下 */
+@media (max-width: 899px) {
+  .seg-row {
+    padding-block: 6px;
+  }
+  .seg-row.is-break {
+    margin-top: var(--space-6);
+  }
+  .pali-auto .head-pali,
+  .pali-off .head-pali,
+  .pali-auto .seg-row:not(.is-active, .no-gloss) .seg-pali,
+  .pali-off .seg-row:not(.is-active, .no-gloss) .seg-pali {
+    display: none;
+  }
+  .seg-heads {
+    display: flex;
+    gap: var(--space-4);
+  }
+  .seg-pali {
+    margin-inline: -20px;
+    padding: var(--space-1) 20px;
+    background: var(--leaf);
+  }
+  .pali-on .seg-row + .seg-row {
+    margin-top: var(--space-3);
+  }
+  .pali-on .seg-row.is-break {
+    margin-top: var(--space-8);
+  }
+  .pali-on .seg-row {
+    padding-block: 0;
+  }
+  .pali-on .seg-gloss,
+  .is-active .seg-gloss {
+    padding-top: var(--space-2);
+  }
+  .seg-row.is-active .seg-pali {
+    box-shadow: inset 4px 0 0 var(--thread);
+  }
 }
-.agama-passage.is-highlighted {
-  border-inline-start-color: var(--thread);
-  background: color-mix(in srgb, var(--thread) 6%, transparent);
+@media (min-width: 768px) and (max-width: 899px) {
+  .seg-pali {
+    margin-inline: -40px;
+    padding-inline: 40px;
+  }
 }
-.agama-tag {
-  display: block;
-  font-size: var(--size-label);
-  margin-bottom: var(--space-1);
+
+/* 寬版：左巴利、右白話，逐句同一列；巴利欄是一整片貝葉色 */
+@media (min-width: 900px) {
+  .study-head {
+    display: grid;
+    grid-template-columns: 5fr 7fr;
+    column-gap: var(--space-12);
+    align-items: start;
+    padding-block: var(--space-8) var(--space-12);
+  }
+  .title-zh {
+    font-size: var(--text-title);
+    line-height: 1.25;
+  }
+  .is-short .title-zh {
+    font-size: clamp(3rem, 2rem + 3vw, 5.25rem);
+    line-height: 1.15;
+  }
+  .title-col {
+    font-size: var(--text-base);
+  }
+  .title-pali {
+    margin-top: var(--space-3);
+    font-size: var(--text-lg);
+  }
+  .study-intro {
+    margin-top: var(--space-2);
+  }
+  .fold:not(.is-related) > .fold-btn {
+    cursor: default;
+    pointer-events: none;
+  }
+  .fold:not(.is-related) > .fold-btn::after {
+    display: none;
+  }
+  .fold:not(.is-related) > .fold-body {
+    display: block;
+  }
+  .study-bar-row {
+    justify-content: flex-start;
+    gap: var(--space-8);
+  }
+  .layers {
+    order: 1;
+    gap: var(--space-8);
+    margin-left: auto;
+  }
+  .nav-arrow.is-next {
+    margin: 0;
+  }
+  .seg-heads,
+  .seg-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: var(--space-8);
+  }
+  .seg-heads {
+    padding-top: var(--space-6);
+  }
+  .seg-pali {
+    padding: 7px var(--space-8) 7px var(--space-6);
+    background: var(--leaf);
+  }
+  .seg-head.head-pali {
+    padding-left: var(--space-6);
+  }
+  .seg-gloss {
+    padding-block: 7px;
+    max-width: 34em;
+  }
+  .seg-row.is-break .seg-pali {
+    padding-top: 34px;
+  }
+  .seg-row.is-break .seg-gloss {
+    padding-top: 34px;
+  }
+  .seg-row:hover .seg-pali {
+    box-shadow: inset 4px 0 0 color-mix(in oklch, var(--thread) 45%, transparent);
+  }
+  .seg-row.is-active .seg-pali {
+    box-shadow: inset 4px 0 0 var(--thread);
+  }
+  /* 只留一層時置中成單欄，行寬不超過好讀的長度 */
+  .pali-off .seg-pali,
+  .pali-off .head-pali {
+    display: none;
+  }
+  .pali-off .seg-row,
+  .pali-off .seg-heads,
+  .gloss-off .seg-row,
+  .gloss-off .seg-heads {
+    grid-template-columns: minmax(0, 44rem);
+    justify-content: center;
+  }
+  .pali-off .no-gloss .seg-pali {
+    display: block;
+  }
+}
+
+/* ---- 阿含對照、研經卡（版面走 global.css 的 .pg-sec） ---- */
+.agama-block,
+.study-cards {
+  scroll-margin-top: 105px;
+}
+.agama-tag,
+.agama-src {
+  margin: 0 0 var(--space-3);
+  font-size: var(--text-sm);
+  color: var(--ink-soft);
 }
 .agama-text {
-  /* 阿含是 L1 正典：暖墨、襯線、無徽章 */
-  font-family: var(--font-zh);
-  color: var(--ink);
-  margin: 0;
-  line-height: var(--lh-zh);
+  margin: 0 0 var(--space-6);
+  padding: var(--space-6) 20px;
+  background: var(--leaf);
+  line-height: 1.95;
   white-space: pre-line; /* 保留 CBETA 段落換行 */
 }
-.no-agama {
-  font-style: normal;
+.agama-text,
+.study-card p {
+  font-size: var(--text-base);
 }
-.no-agama-hint {
-  font-size: var(--text-sm);
+.study-card {
+  padding: var(--space-4) 0;
 }
-.col-empty {
-  padding: var(--space-3);
+.study-card + .study-card {
+  border-top: 1px solid var(--rule);
+}
+.study-card h3 {
+  margin: 0 0 var(--space-2);
+  font-size: var(--text-base);
+  line-height: 1.6;
+}
+.study-card p {
+  margin: 0;
+  line-height: 1.85;
+}
+.study-card .card-sources {
+  margin-top: var(--space-2);
+  font-size: var(--text-xs);
+  color: var(--ink-soft);
+  overflow-wrap: anywhere;
+}
+@media (min-width: 900px) {
+  .agama-text {
+    padding: var(--space-8);
+  }
+  .study-card {
+    padding: 0 0 var(--space-6);
+  }
+  .study-card + .study-card {
+    padding-top: var(--space-6);
+  }
 }
 
-/* ---- 欄 C：研經卡（純 L2） ---- */
-.study-card {
-  padding: var(--space-3) var(--space-4);
-  border-radius: var(--radius);
-  margin-bottom: var(--space-3);
+/* ---- 相關（背景、阿含、人地事） ---- */
+.related-body {
+  display: grid;
+  gap: var(--space-4) var(--space-8);
+  padding-bottom: var(--space-6);
+  font-size: var(--text-sm);
+  line-height: 1.7;
 }
-.card-head {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-  margin-bottom: var(--space-2);
-}
-.card-title {
-  font-family: var(--font-ui);
-  font-size: var(--text-xs);
-  font-weight: 600;
-  color: var(--ink);
-}
-.card-content {
+.related-block p {
   margin: 0;
-  color: var(--ink);
-  line-height: var(--lh-zh);
 }
-.card-sources {
-  margin-top: var(--space-2);
-  font-size: var(--text-2xs);
+.related-block .calm-note {
+  font-family: var(--font-zh);
+  font-size: var(--text-sm);
+}
+.related-h {
+  margin: 0 0 var(--space-1);
+  font-size: var(--text-sm);
+}
+.prov-tag {
+  margin-inline-start: var(--space-2);
+  font-size: var(--text-xs);
+  font-weight: 400;
+  color: var(--ink-soft);
+}
+.related-grid {
+  display: grid;
+  grid-template-columns: 3em 1fr;
+  gap: var(--space-1) var(--space-3);
+  margin: 0;
+}
+.related-grid dt {
+  color: var(--ink-soft);
+}
+.related-grid dd {
+  margin: 0;
+}
+.related-entities {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+@media (min-width: 640px) {
+  .related-body {
+    grid-template-columns: 1fr 1fr;
+  }
 }
 
 /* ---- DPD popover（portal 浮層；DESIGN §6 快速淡入） ---- */
 .dpd-popover {
   position: absolute;
   background: var(--surface);
-  border: 1px solid var(--rule);
-  border-radius: var(--radius);
+  border: 1px solid var(--ink);
   box-shadow: var(--shadow-lift);
   padding: var(--space-3);
   z-index: 100;
@@ -305,6 +518,8 @@
   font-size: var(--text-2xs);
 }
 .dpd-value {
+  min-width: 0;
+  overflow-wrap: anywhere;
   color: var(--ink);
 }
 .dpd-notfound {
@@ -317,6 +532,7 @@
   padding-top: var(--space-2);
 }
 .dpd-cand-toggle {
+  min-height: 36px;
   background: transparent;
   border: none;
   color: var(--ink-soft);
@@ -335,174 +551,12 @@
   padding: 2px 0;
 }
 
-/* ---- 相關交叉引用區（SITE_IA §6，可摺疊） ---- */
-.related-panel {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 0 var(--space-6);
-}
-.related-toggle {
-  background: transparent;
-  border: none;
-  border-bottom: 1px solid var(--rule);
-  width: 100%;
-  text-align: start;
-  font-family: var(--font-ui);
-  font-size: var(--text-xs);
-  color: var(--ink-soft);
-  padding: var(--space-2) 0;
-  cursor: pointer;
-}
-.related-body {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: var(--space-4);
-  padding: var(--space-3) 0 var(--space-4);
-}
-.related-block {
-  font-size: var(--text-xs);
-}
-.related-h {
-  font-family: var(--font-ui);
-  font-size: var(--text-xs);
-  font-weight: 600;
-  color: var(--ink);
-  margin: 0 0 var(--space-2);
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-}
-.prov-tag {
-  font-size: var(--size-label);
-  font-weight: 400;
-}
-.prov-tag.prov-canonical {
-  color: var(--ink-soft);
-}
-.related-grid {
-  display: grid;
-  grid-template-columns: 52px 1fr;
-  gap: var(--space-1) var(--space-2);
-  margin: 0;
-}
-.related-grid dt {
-  font-family: var(--font-ui);
-  font-size: var(--text-2xs);
-  color: var(--ink-soft);
-}
-.related-grid dd {
-  margin: 0;
-  color: var(--ink);
-}
-.related-derived {
-  margin: var(--space-2) 0 0;
-  font-size: var(--text-2xs);
-}
-.related-entities {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-.related-entities a {
-  font-family: var(--font-pali);
-}
-.related-sc {
-  font-family: var(--font-ui);
-  font-size: var(--text-xs);
-}
-/* 本經談到的主題（反向鏈：經文層→概念層） */
-.related-topics {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-.related-topics li {
-  margin-bottom: var(--space-1);
-}
-.related-topics a {
-  font-family: var(--font-zh);
-  text-decoration: none;
-}
-.related-topics a:hover {
-  color: var(--thread);
-}
-
-/* ---- 手機頁籤 / 平板抽屜 ---- */
-.study-tabs {
-  display: flex;
-  gap: 0;
-  border-bottom: 1px solid var(--rule);
-  position: sticky;
-  top: 104px;
-  background: var(--paper);
-  z-index: 10;
-}
-.tab {
-  flex: 1;
-  background: transparent;
-  border: none;
-  border-bottom: 2px solid transparent;
-  padding: var(--space-3);
-  font-family: var(--font-ui);
-  color: var(--ink-soft);
-  cursor: pointer;
-}
-.tab.is-active {
-  color: var(--ink);
-  border-bottom-color: var(--thread);
-}
-.drawer-toggle {
-  position: fixed;
-  right: var(--space-4);
-  bottom: var(--space-4);
-  background: var(--surface);
-  border: 1px solid var(--rule);
-  border-radius: var(--radius);
-  padding: var(--space-2) var(--space-4);
-  font-family: var(--font-ui);
-  cursor: pointer;
-  z-index: 30;
-}
-.drawer {
-  position: fixed;
-  top: 0;
-  right: 0;
-  bottom: 0;
-  width: min(360px, 85vw);
-  background: var(--paper);
-  border-inline-start: 1px solid var(--rule);
-  box-shadow: var(--shadow-drawer);
-  padding: var(--space-6) var(--space-4);
-  overflow-y: auto;
-  z-index: 40;
-}
-.drawer-close {
-  position: absolute;
-  top: var(--space-3);
-  right: var(--space-3);
-  background: transparent;
-  border: none;
-  font-size: var(--text-base);
-  color: var(--ink-soft);
-  cursor: pointer;
-}
-
-@media (max-width: 1023px) {
-  .cols-two {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-@media (max-width: 639px) {
-  .col-pali .pali-line {
-    font-size: var(--text-base);
-  }
-}
-
 /* ---- L3 對話側欄（V2，僅設 PUBLIC_L3_API 時出現） ---- */
 .chat-fab {
   position: fixed;
-  right: var(--space-4);
+  right: 20px;
   bottom: var(--space-4);
+  min-height: 44px;
   background: var(--surface);
   border: 1px solid var(--margin);
   border-radius: var(--radius);
@@ -541,6 +595,8 @@
 .chat-close {
   background: transparent;
   border: none;
+  min-width: 44px;
+  min-height: 44px;
   font-size: var(--text-sm);
   color: var(--ink-soft);
   cursor: pointer;
@@ -584,6 +640,7 @@
 }
 .chat-input {
   flex: 1;
+  min-width: 0;
   padding: var(--space-2) var(--space-3);
   border: 1px solid var(--rule);
   border-radius: var(--radius);
@@ -592,11 +649,14 @@
   font-size: var(--text-sm);
 }
 .chat-send {
+  flex: none;
   background: var(--thread);
   color: var(--on-thread);
   border: none;
   border-radius: var(--radius);
   padding: 0 var(--space-4);
+  min-height: 44px;
+  font-size: var(--text-xs);
   font-family: var(--font-ui);
   cursor: pointer;
 }
@@ -606,9 +666,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .seg-row,
   .dpd-popover {
-    transition: none;
     animation: none;
   }
 }

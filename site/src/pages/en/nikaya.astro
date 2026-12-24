@@ -38,16 +38,21 @@ const faqSchema = {
 };
 ---
 
-<Base title={title} description={description} crumbs={crumbs} extraSchema={faqSchema}>
+<Base title={title} description={description} crumbs={crumbs} extraSchema={faqSchema} wide={true}>
+  <div class="frame pg">
+  <header class="pg-head">
   <h1>Nikāya guide</h1>
-  <p class="definition">
+  <p class="pg-lead">
     <strong>Nikāya</strong> means “collection”. The Pāli Sutta Piṭaka is arranged into
     <strong>five Nikāyas</strong> — the Dīgha, Majjhima, Saṃyutta, Aṅguttara and Khuddaka —
     which, together with the Chinese Āgamas, preserve the earliest strata of Buddhist texts.
   </p>
 
+  </header>
+
+  <section class="pg-sec is-full">
   <h2>The five Nikāyas</h2>
-  <table class="nikaya-table">
+  <table class="pg-table">
     <thead>
       <tr>
         <th>Nikāya</th>
@@ -58,40 +63,43 @@ const faqSchema = {
     </thead>
     <tbody>
       <tr>
-        <td lang="pi">Dīgha Nikāya</td>
-        <td>34 suttas</td>
-        <td>Dīrgha Āgama (T1, Dharmaguptaka)</td>
-        <td>Long discourses, incl. the Mahāparinibbāna Sutta</td>
+        <td lang="pi" class="is-name">Dīgha Nikāya</td>
+        <td data-label="Scope">34 suttas</td>
+        <td data-label="Chinese parallel">Dīrgha Āgama (T1, Dharmaguptaka)</td>
+        <td data-label="Character">Long discourses, incl. the Mahāparinibbāna Sutta</td>
       </tr>
       <tr>
-        <td lang="pi">Majjhima Nikāya</td>
-        <td>152 suttas</td>
-        <td>Madhyama Āgama (T26, Sarvāstivāda)</td>
-        <td>Middle-length discourses; the densest in doctrine and practice</td>
+        <td lang="pi" class="is-name">Majjhima Nikāya</td>
+        <td data-label="Scope">152 suttas</td>
+        <td data-label="Chinese parallel">Madhyama Āgama (T26, Sarvāstivāda)</td>
+        <td data-label="Character">Middle-length discourses; the densest in doctrine and practice</td>
       </tr>
       <tr>
-        <td lang="pi">Saṃyutta Nikāya</td>
-        <td>thousands (counts vary)</td>
-        <td>Saṃyukta Āgama (T99, Sarvāstivāda)</td>
-        <td>Short suttas grouped by theme (aggregates, sense bases, dependent origination…)</td>
+        <td lang="pi" class="is-name">Saṃyutta Nikāya</td>
+        <td data-label="Scope">thousands (counts vary)</td>
+        <td data-label="Chinese parallel">Saṃyukta Āgama (T99, Sarvāstivāda)</td>
+        <td data-label="Character">Short suttas grouped by theme (aggregates, sense bases, dependent origination…)</td>
       </tr>
       <tr>
-        <td lang="pi">Aṅguttara Nikāya</td>
-        <td>thousands (counts vary)</td>
-        <td>Ekottarika Āgama (T125, school affiliation debated)</td>
-        <td>Short suttas arranged by numerical sets (ones to elevens)</td>
+        <td lang="pi" class="is-name">Aṅguttara Nikāya</td>
+        <td data-label="Scope">thousands (counts vary)</td>
+        <td data-label="Chinese parallel">Ekottarika Āgama (T125, school affiliation debated)</td>
+        <td data-label="Character">Short suttas arranged by numerical sets (ones to elevens)</td>
       </tr>
       <tr>
-        <td lang="pi">Khuddaka Nikāya</td>
-        <td>15 books (more in the Burmese edition)</td>
-        <td>No collection-level parallel; individual works (e.g. Dhammapada) have Chinese versions</td>
-        <td>Miscellany incl. Dhammapada, Sutta Nipāta, Jātaka; widely varying age</td>
+        <td lang="pi" class="is-name">Khuddaka Nikāya</td>
+        <td data-label="Scope">15 books (more in the Burmese edition)</td>
+        <td data-label="Chinese parallel">No collection-level parallel; individual works (e.g. Dhammapada) have Chinese versions</td>
+        <td data-label="Character">Miscellany incl. Dhammapada, Sutta Nipāta, Jātaka; widely varying age</td>
       </tr>
     </tbody>
   </table>
 
+  </section>
+
+  <section class="pg-sec">
   <h2>Reading them online</h2>
-  <ul class="translations">
+  <ul>
     <li>
       <a href="https://suttacentral.net/" target="_blank" rel="noopener">SuttaCentral</a> — the
       standard reference for Pāli texts, parallels and translations in many languages.
@@ -110,8 +118,11 @@ const faqSchema = {
     </li>
   </ul>
 
+  </section>
+
+  <section class="pg-sec">
   <h2>FAQ</h2>
-  <dl class="faq">
+  <dl class="pg-qa">
     {
       faq.map((f) => (
         <Fragment>
@@ -121,52 +132,6 @@ const faqSchema = {
       ))
     }
   </dl>
+  </section>
+  </div>
 </Base>
-
-<style>
-  .definition {
-    font-size: var(--text-md);
-    margin-bottom: var(--space-4);
-  }
-  h2 {
-    font-size: var(--text-base);
-    margin: var(--space-6) 0 var(--space-3);
-    padding-bottom: var(--space-1);
-    border-bottom: 1px solid var(--rule);
-  }
-  .nikaya-table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: var(--text-sm);
-  }
-  .nikaya-table th,
-  .nikaya-table td {
-    text-align: start;
-    padding: var(--space-2) var(--space-3);
-    border-bottom: 1px solid var(--rule);
-    vertical-align: top;
-  }
-  /* Nikāya 名保持單行（Dīgha Nikāya 不折兩行） */
-  .nikaya-table th:first-child,
-  .nikaya-table td:first-child {
-    white-space: nowrap;
-  }
-  .nikaya-table th {
-    font-family: var(--font-ui);
-    font-size: var(--text-xs);
-    color: var(--ink-soft);
-    font-weight: 600;
-  }
-  .translations li {
-    margin-bottom: var(--space-3);
-    line-height: 1.8;
-  }
-  .faq dt {
-    font-weight: 600;
-    margin-top: var(--space-4);
-  }
-  .faq dd {
-    margin: var(--space-2) 0 0;
-    color: var(--ink-soft);
-  }
-</style>

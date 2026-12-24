@@ -17,19 +17,22 @@ const segText = (sutta: string, seg: string) => {
 };
 ---
 
-<Base title={t.search.title} description={t.search.desc} crumbs={crumbs} wide={false}>
-  <h1>{t.search.title}</h1>
+<Base title={t.search.title} description={t.search.desc} crumbs={crumbs} wide={true}>
+  <div class="frame pg">
+  <header class="pg-head">
+    <h1 class="is-short">{t.search.title}</h1>
   <SearchPage client:load baseUrl={base} l3Api={l3Api} lang={Astro.currentLocale} />
+  </header>
 
   {
     curated.length > 0 && (
-      <section class="curated">
+      <section class="pg-sec">
         <h2>
           {t.search.curatedTitle} <span class="ai-badge">{t.study.aiBadge}</span>
         </h2>
         {curated.map((c) =>
           c.data.questions.map((q) => (
-            <details class="curated-q l2">
+            <details class="curated-q">
               <summary>{q.q}</summary>
               <ul class="curated-results">
                 {q.ranked.map((r) => (
@@ -49,55 +52,69 @@ const segText = (sutta: string, seg: string) => {
       </section>
     )
   }
+  </div>
 </Base>
 
 <style>
-  .curated {
-    margin-top: var(--space-8);
-    padding-top: var(--space-4);
+  .curated-q {
     border-top: 1px solid var(--rule);
   }
-  .curated h2 {
-    font-size: var(--text-sm);
-    display: flex;
-    align-items: center;
-    gap: var(--space-2);
-  }
-  .curated-q {
-    border-radius: var(--radius);
-    padding: var(--space-2) var(--space-3);
-    margin-bottom: var(--space-2);
-  }
   .curated-q summary {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: var(--space-4);
+    align-items: center;
+    min-height: 52px;
+    padding: 6px 0;
+    line-height: 1.5;
+    font-weight: 600;
+    list-style: none;
     cursor: pointer;
-    font-family: var(--font-ui);
-    color: var(--ink);
+  }
+  .curated-q summary::-webkit-details-marker {
+    display: none;
+  }
+  .curated-q summary::after {
+    content: '';
+    width: 9px;
+    height: 9px;
+    margin-right: 4px;
+    border: solid var(--ink);
+    border-width: 0 1.5px 1.5px 0;
+    transform: translateY(-2px) rotate(45deg);
+  }
+  .curated-q[open] summary::after {
+    transform: translateY(2px) rotate(225deg);
   }
   .curated-results {
     list-style: none;
-    padding: var(--space-2) 0 0;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-2);
+    margin: 0 0 var(--space-4);
+    padding: var(--space-2) 20px;
+    background: var(--margin-bg);
+  }
+  .curated-results li + li {
+    border-top: 1px solid var(--rule);
   }
   .curated-results a {
-    text-decoration: none;
     display: block;
+    padding: var(--space-3) 0;
+    line-height: 1.7;
+    text-decoration: none;
+  }
+  .curated-results a:hover .cr-reason {
+    color: var(--thread);
+    text-decoration: underline;
+    text-underline-offset: 5px;
   }
   .cr-seg {
-    color: var(--ink-soft);
-    font-size: var(--text-2xs);
     margin-inline-end: var(--space-2);
-  }
-  .cr-reason {
-    color: var(--ink);
+    font-size: var(--text-xs);
+    color: var(--ink-soft);
   }
   .cr-text {
     display: block;
-    margin-top: 2px;
   }
   .curated-note {
-    margin-top: var(--space-3);
+    padding-top: var(--space-3);
   }
 </style>

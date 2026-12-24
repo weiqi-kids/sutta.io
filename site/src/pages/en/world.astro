@@ -14,13 +14,16 @@ const provLabel: Record<Provenance, string> = {
 };
 ---
 
-<Base title={t.world.title} description={t.world.desc} crumbs={crumbs}>
+<Base title={t.world.title} description={t.world.desc} crumbs={crumbs} wide={true}>
+  <div class="frame pg">
+  <header class="pg-head">
   <h1>{t.world.title}</h1>
-  <p class="intro calm-note">{t.world.intro}</p>
+  <p class="pg-lead">{t.world.intro}</p>
+  </header>
 
   {
     sections.map((sec) => (
-      <section class="world-section">
+      <section class="pg-sec world-section">
         <h2>{sec.title}</h2>
         <ul class="facts">
           {sec.facts.map((f) => (
@@ -41,7 +44,7 @@ const provLabel: Record<Provenance, string> = {
     ))
   }
 
-  <section class="world-section chronology">
+  <section class="pg-sec world-section chronology">
     <h2>{t.world.chronologyTitle}</h2>
     <p class="calm-note">{t.world.chronologyNote}</p>
     <ul class="facts">
@@ -57,72 +60,36 @@ const provLabel: Record<Provenance, string> = {
     </ul>
   </section>
 
-  <section class="world-section bibliography">
+  <section class="pg-sec world-section bibliography">
     <h2>參考文獻</h2>
     <p class="calm-note">本頁學界陳述之具名來源（持續增補）。</p>
     <ul class="biblio-list">
       {bibliography.map((b) => <li>{b}</li>)}
     </ul>
   </section>
+  </div>
 </Base>
 
 <style>
-  .intro {
-    margin-bottom: var(--space-6);
-  }
-  .world-section {
-    margin-bottom: var(--space-6);
-  }
-  h2 {
-    font-size: var(--text-base);
-    margin-bottom: var(--space-3);
-    padding-bottom: var(--space-1);
-    border-bottom: 1px solid var(--rule);
-  }
-  .facts {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-3);
-  }
   .fact {
-    display: flex;
-    flex-direction: column;
+    display: grid;
     gap: var(--space-1);
-    padding-inline-start: var(--space-3);
-    border-inline-start: 2px solid var(--rule);
-  }
-  .fact.prov-scholarly {
-    border-inline-start-color: var(--prov-scholarly);
-  }
-  .fact.prov-canonical {
-    border-inline-start-color: var(--prov-canonical);
   }
   .prov-badge {
-    font-family: var(--font-ui);
-    font-size: var(--size-label);
-  }
-  .disputed {
-    color: var(--prov-scholarly);
+    font-size: var(--text-xs);
   }
   .fact-content {
     color: var(--ink);
-  }
-  .fact-note {
-    font-size: var(--text-sm);
+    line-height: 1.8;
   }
   .fact-cite {
-    font-size: var(--text-xs);
     color: var(--prov-scholarly);
   }
-  .biblio-list {
-    padding-inline-start: var(--space-6);
-    font-size: var(--text-xs);
-    color: var(--ink-soft);
-  }
   .biblio-list li {
-    margin-bottom: var(--space-1);
+    font-size: var(--text-sm);
+    line-height: 1.7;
+  }
+  .world-continue {
+    margin-bottom: var(--space-6);
   }
 </style>

@@ -3,6 +3,9 @@
 // 內容性質：站方整理的資訊頁（同 world.astro 定位）；譯本敘述僅陳述出版事實、具名連結原站，不評優劣。
 import Base from '../layouts/Base.astro';
 import { getStrings } from '../i18n';
+import Plate from '../components/Plate.astro';
+import ImageCredits from '../components/ImageCredits.astro';
+import { heritage } from '../content-data/heritage.zh-Hant';
 const t = getStrings(Astro.currentLocale);
 import { listSuttas, getSutta, suttaIsComplete } from '../lib/data';
 
@@ -45,18 +48,28 @@ const faqSchema = {
     acceptedAnswer: { '@type': 'Answer', text: f.a },
   })),
 };
+const plate = heritage.niddesa;
 ---
 
-<Base title={title} description={description} crumbs={crumbs} extraSchema={faqSchema}>
+<Base title={title} description={description} crumbs={crumbs} extraSchema={faqSchema} wide={true}>
+  <figure class="pg-plate">
+    <img src={plate.src} width={plate.width} height={plate.height} alt={plate.alt} fetchpriority="high" />
+    <Plate image={plate} class="frame" />
+  </figure>
+  <div class="frame pg">
+  <header class="pg-head">
   <h1>尼柯耶中文導覽</h1>
-  <p class="definition">
+  <p class="pg-lead">
     <strong>尼柯耶（Nikāya）</strong>，意為「集、部類」，是巴利三藏經藏的分部單位。
     上座部佛教（南傳佛教，民間也稱小乘佛教）將佛陀的經教編為<strong>五部尼柯耶</strong>：長部、中部、相應部、增支部、小部——
     它們與漢譯《阿含經》系出同源，是現存最早期的佛典之一。
   </p>
 
+  </header>
+
+  <section class="pg-sec is-full">
   <h2>五部尼柯耶一覽</h2>
-  <table class="nikaya-table">
+  <table class="pg-table">
     <thead>
       <tr>
         <th>部名</th>
@@ -68,39 +81,39 @@ const faqSchema = {
     </thead>
     <tbody>
       <tr>
-        <td>長部</td>
-        <td lang="pi">Dīgha Nikāya</td>
-        <td>34 經</td>
-        <td>《長阿含經》（T1，法藏部誦本）</td>
-        <td>篇幅最長的經，含《大般涅槃經》等重要長篇</td>
+        <td class="is-name">長部</td>
+        <td lang="pi" data-label="巴利名">Dīgha Nikāya</td>
+        <td data-label="規模">34 經</td>
+        <td data-label="對應漢譯阿含">《長阿含經》（T1，法藏部誦本）</td>
+        <td data-label="內容特色">篇幅最長的經，含《大般涅槃經》等重要長篇</td>
       </tr>
       <tr>
-        <td>中部</td>
-        <td lang="pi">Majjhima Nikāya</td>
-        <td>152 經</td>
-        <td>《中阿含經》（T26，說一切有部誦本）</td>
-        <td>中等篇幅，教理與修行方法最集中，如《<a href={url('/read/mn10')}>念處經</a>》《入出息念經》</td>
+        <td class="is-name">中部</td>
+        <td lang="pi" data-label="巴利名">Majjhima Nikāya</td>
+        <td data-label="規模">152 經</td>
+        <td data-label="對應漢譯阿含">《中阿含經》（T26，說一切有部誦本）</td>
+        <td data-label="內容特色">中等篇幅，教理與修行方法最集中，如《<a href={url('/read/mn10')}>念處經</a>》《入出息念經》</td>
       </tr>
       <tr>
-        <td>相應部</td>
-        <td lang="pi">Saṃyutta Nikāya</td>
-        <td>數千經（依計法而異）</td>
-        <td>《雜阿含經》（T99，說一切有部誦本）</td>
-        <td>依主題（蘊、處、緣起、道品…）分類的短經集</td>
+        <td class="is-name">相應部</td>
+        <td lang="pi" data-label="巴利名">Saṃyutta Nikāya</td>
+        <td data-label="規模">數千經（依計法而異）</td>
+        <td data-label="對應漢譯阿含">《雜阿含經》（T99，說一切有部誦本）</td>
+        <td data-label="內容特色">依主題（蘊、處、緣起、道品…）分類的短經集</td>
       </tr>
       <tr>
-        <td>增支部</td>
-        <td lang="pi">Aṅguttara Nikāya</td>
-        <td>數千經（依計法而異）</td>
-        <td>《增一阿含經》（T125，部派歸屬學界無定論）</td>
-        <td>依法數（一法、二法…十一法）編排的短經集</td>
+        <td class="is-name">增支部</td>
+        <td lang="pi" data-label="巴利名">Aṅguttara Nikāya</td>
+        <td data-label="規模">數千經（依計法而異）</td>
+        <td data-label="對應漢譯阿含">《增一阿含經》（T125，部派歸屬學界無定論）</td>
+        <td data-label="內容特色">依法數（一法、二法…十一法）編排的短經集</td>
       </tr>
       <tr>
-        <td>小部</td>
-        <td lang="pi">Khuddaka Nikāya</td>
-        <td>15 部（緬甸版本較多）</td>
-        <td>無整部對應；《法句經》等有個別漢譯</td>
-        <td>含《法句經》《經集》《本生》等雜纂，成立年代跨度大</td>
+        <td class="is-name">小部</td>
+        <td lang="pi" data-label="巴利名">Khuddaka Nikāya</td>
+        <td data-label="規模">15 部（緬甸版本較多）</td>
+        <td data-label="對應漢譯阿含">無整部對應；《法句經》等有個別漢譯</td>
+        <td data-label="內容特色">含《法句經》《經集》《本生》等雜纂，成立年代跨度大</td>
       </tr>
     </tbody>
   </table>
@@ -108,8 +121,11 @@ const faqSchema = {
     相應部與增支部的經數因古今計算方式不同而有出入，故不列單一數字；增支部對應之增一阿含的部派歸屬，學界說法並陳、尚無定論。
   </p>
 
+  </section>
+
+  <section class="pg-sec">
   <h2>中文譯本現況與線上閱讀</h2>
-  <ul class="translations">
+  <ul>
     <li>
       <strong>元亨寺《漢譯南傳大藏經》</strong>——最早的整套中譯（高雄元亨寺出版），自日譯《南傳大藏經》轉譯而非直接譯自巴利。
       可於 <a href="https://cbetaonline.dila.edu.tw/" target="_blank" rel="noopener">CBETA 線上閱讀</a>（N 冊）。
@@ -133,8 +149,11 @@ const faqSchema = {
     </li>
   </ul>
 
+  </section>
+
+  <section class="pg-sec">
   <h2>常見問題</h2>
-  <dl class="faq">
+  <dl class="pg-qa">
     {
       faq.map((f) => (
         <Fragment>
@@ -148,52 +167,7 @@ const faqSchema = {
   <p class="calm-note">
     本頁為站方整理的導覽資訊；各譯本描述僅陳述出版形式與入口，不評比優劣。若有錯漏，歡迎透過頁尾「回報勘誤」指正。
   </p>
+  </section>
+  <ImageCredits images={[plate]} />
+  </div>
 </Base>
-
-<style>
-  .definition {
-    font-size: var(--text-md);
-    margin-bottom: var(--space-4);
-  }
-  h2 {
-    font-size: var(--text-base);
-    margin: var(--space-6) 0 var(--space-3);
-    padding-bottom: var(--space-1);
-    border-bottom: 1px solid var(--rule);
-  }
-  .nikaya-table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: var(--text-sm);
-  }
-  .nikaya-table th,
-  .nikaya-table td {
-    text-align: start;
-    padding: var(--space-2) var(--space-3);
-    border-bottom: 1px solid var(--rule);
-    vertical-align: top;
-  }
-  /* 「部名」欄短詞不直排折行 */
-  .nikaya-table th:first-child,
-  .nikaya-table td:first-child {
-    white-space: nowrap;
-  }
-  .nikaya-table th {
-    font-family: var(--font-ui);
-    font-size: var(--text-xs);
-    color: var(--ink-soft);
-    font-weight: 600;
-  }
-  .translations li {
-    margin-bottom: var(--space-3);
-    line-height: 1.8;
-  }
-  .faq dt {
-    font-weight: 600;
-    margin-top: var(--space-4);
-  }
-  .faq dd {
-    margin: var(--space-2) 0 0;
-    color: var(--ink-soft);
-  }
-</style>

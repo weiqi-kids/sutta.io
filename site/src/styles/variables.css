@@ -74,6 +74,7 @@
   --font-display: "GenWanMin2 TW", "Gentium Plus", "Noto Serif TC", serif; /* 標題用，自架子集見 global.css */
   --font-pali:  "Gentium Plus", serif;
   --font-zh:    "Pali Inline", "Noto Serif TC", "Source Han Serif TC", "Noto Serif CJK TC", serif;
+  --font-en:    "Gentium Plus", "Noto Serif TC", serif; /* 英文段落：標點與變音都由 Gentium 出，不混中文全形標點 */
   --font-ui:    "Noto Sans TC", "Inter", sans-serif;
   --font-data:  "IBM Plex Mono", monospace;
 

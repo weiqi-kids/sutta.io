@@ -13,30 +13,34 @@ const description =
 const crumbs = [{ label: t.nav.sources }];
 ---
 
-<Base title={title} description={description} crumbs={crumbs}>
+<Base title={title} description={description} crumbs={crumbs} wide={true}>
+  <div class="frame pg">
+  <header class="pg-head">
   <h1>Sources & citation</h1>
-  <p class="lede">
+  <p class="pg-lead">
     This is an independent study tool that answers questions about Buddhism from the Pāli canon with
     parallel Chinese Āgama. This page explains where each answer's evidence comes from, which parts are
     source text and which are AI-assisted interpretation, and how you (or an AI) may cite the site.
   </p>
 
-  <section>
+  </header>
+
+  <section class="pg-sec">
     <h2>Two layers, told apart at a glance</h2>
-    <table class="layer-table">
+    <table class="pg-table">
       <thead>
         <tr><th>Content</th><th>Nature</th><th>Produced by</th></tr>
       </thead>
       <tbody>
         <tr>
-          <td>Pāli text, word-by-word grammar, roots, dictionary entries, Chinese Āgama</td>
-          <td>Fact · canonical</td>
-          <td class="data">From named open data, <strong>never rewritten by AI</strong></td>
+          <td class="is-name">Pāli text, word-by-word grammar, roots, dictionary entries, Chinese Āgama</td>
+          <td data-label="Nature">Fact · canonical</td>
+          <td data-label="Produced by">From named open data, <strong>never rewritten by AI</strong></td>
         </tr>
         <tr>
-          <td>Plain-language rendering, chapter summaries, study cards, usage notes, topic explanations</td>
-          <td>Interpretation · AI-assisted</td>
-          <td class="data">AI-generated from the real source data above, marked “AI”, human-reviewed before publication</td>
+          <td class="is-name">Plain-language rendering, chapter summaries, study cards, usage notes, topic explanations</td>
+          <td data-label="Nature">Interpretation · AI-assisted</td>
+          <td data-label="Produced by">AI-generated from the real source data above, marked “AI”, human-reviewed before publication</td>
         </tr>
       </tbody>
     </table>
@@ -47,7 +51,7 @@ const crumbs = [{ label: t.nav.sources }];
     </p>
   </section>
 
-  <section>
+  <section class="pg-sec">
     <h2>Every explanation traces back to the text</h2>
     <p>The commentary here is not written from impression — it is tied to the text:</p>
     <ul>
@@ -57,7 +61,7 @@ const crumbs = [{ label: t.nav.sources }];
     </ul>
   </section>
 
-  <section>
+  <section class="pg-sec">
     <h2>Sources & attribution</h2>
     <p>Every category of factual data is named, traceable and openly licensed (license and compliance details on the <a href={url('/about')}>About</a> page):</p>
     <ul class="src-list">
@@ -72,7 +76,7 @@ const crumbs = [{ label: t.nav.sources }];
     </p>
   </section>
 
-  <section class="cite">
+  <section class="pg-sec cite">
     <h2>How to cite</h2>
     <p>When citing a topic or a sutta, name the site, the page title, the URL, and the Pāli reference the page rests on. For example:</p>
     <blockquote class="cite-example">
@@ -84,57 +88,14 @@ const crumbs = [{ label: t.nav.sources }];
       the source text, please also attribute the original sources listed above.
     </p>
   </section>
+  </div>
 </Base>
 
 <style>
-  section {
-    margin-bottom: var(--space-6);
-  }
-  .lede {
-    font-size: var(--text-md);
-    line-height: 1.6;
-    margin-bottom: var(--space-6);
-  }
-  h2 {
-    font-size: var(--text-base);
-    margin-bottom: var(--space-3);
-  }
-  ul {
-    padding-inline-start: var(--space-6);
-    line-height: 1.6;
-  }
-  li {
-    margin-bottom: var(--space-2);
-  }
-  .layer-table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: var(--text-xs);
-    margin-bottom: var(--space-3);
-  }
-  .layer-table th,
-  .layer-table td {
-    text-align: start;
-    padding: var(--space-2) var(--space-3);
-    border-bottom: 1px solid var(--rule);
-    vertical-align: top;
-  }
-  .layer-table th {
-    font-family: var(--font-ui);
-    color: var(--ink-soft);
-  }
-  .src-list {
-    list-style: none;
-    padding: 0;
-  }
   .cite-example {
-    margin: 0;
-    padding: var(--space-4);
-    background: var(--surface);
-    border: 1px solid var(--rule);
-    border-radius: var(--radius);
-    font-size: var(--text-sm);
-    line-height: 1.6;
-    color: var(--ink);
+    margin: 0 0 var(--space-3);
+    padding: var(--space-4) 20px;
+    background: var(--margin-bg);
+    line-height: 1.8;
   }
 </style>

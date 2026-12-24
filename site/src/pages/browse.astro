@@ -1,6 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import { getStrings } from '../i18n';
+import Plate from '../components/Plate.astro';
+import ImageCredits from '../components/ImageCredits.astro';
+import { heritage } from '../content-data/heritage.zh-Hant';
 const t = getStrings(Astro.currentLocale);
 import { listSuttas } from '../lib/data';
 
@@ -9,9 +12,16 @@ const url = (p: string) => `${base}${p.endsWith('/') ? p : `${p}/`}` || '/';
 const suttas = listSuttas();
 const anyPreview = suttas.some((s) => s.isPreview);
 const crumbs = [{ label: t.nav.browse }];
+const plate = heritage.shrines;
 ---
 
-<Base title={t.browse.title} description={t.browse.desc} crumbs={crumbs} preview={anyPreview}>
+<Base title={t.browse.title} description={t.browse.desc} crumbs={crumbs} preview={anyPreview} wide={true}>
+  <figure class="pg-plate">
+    <img src={plate.src} width={plate.width} height={plate.height} alt={plate.alt} fetchpriority="high" />
+    <Plate image={plate} class="frame" />
+  </figure>
+  <div class="frame pg">
+  <header class="pg-head">
   <h1>{t.browse.title}・{t.browse.collectionMN}</h1>
   <nav class="collection-views" aria-label="經藏視圖">
     <a href={url('/nikaya')}>
@@ -23,7 +33,9 @@ const crumbs = [{ label: t.nav.browse }];
       <span class="cv-sub calm-note">中阿含 ↔ 中部 對照，直達漢譯原文</span>
     </a>
   </nav>
-  <table class="browse-table">
+  </header>
+  <div class="pg-sec is-full">
+  <table class="pg-table is-suttas">
     <thead>
       <tr>
         <th>{t.browse.colNo}</th>
@@ -37,73 +49,60 @@ const crumbs = [{ label: t.nav.browse }];
       {
         suttas.map((s) => (
           <tr>
-            <td class="data">{s.id}</td>
+            <td class="is-no">{s.id}</td>
             <td>
               <a href={url(`/read/${s.id}`)} lang="pi">
                 {s.title_pali}
               </a>
             </td>
-            <td>{s.title_zh}</td>
-            <td>{s.hasParallel ? t.browse.hasParallel : t.browse.noParallel}</td>
-            <td class="calm-note">{s.reviewed ? t.browse.reviewed : t.browse.draft}</td>
+            <td class="is-name">{s.title_zh}</td>
+            <td data-label={t.browse.colParallel}>{s.hasParallel ? t.browse.hasParallel : t.browse.noParallel}</td>
+            <td class="is-status">{s.reviewed ? t.browse.reviewed : t.browse.draft}</td>
           </tr>
         ))
       }
     </tbody>
   </table>
+  </div>
+  <ImageCredits images={[plate]} />
+  </div>
 </Base>
 
 <style>
   .collection-views {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-3);
+    display: grid;
     margin-top: var(--space-4);
   }
   .collection-views a {
-    flex: 1 1 240px;
     display: block;
-    padding: var(--space-3) var(--space-4);
-    border: 1px solid var(--rule);
-    border-radius: var(--radius);
-    background: var(--surface);
+    padding: var(--space-3) 0;
+    border-top: 1px solid var(--rule);
+    font-family: var(--font-zh);
     text-decoration: none;
-  }
-  .collection-views a:hover {
-    border-color: var(--thread);
   }
   .cv-label {
     display: block;
+    font-size: var(--text-base);
     font-weight: 600;
-    color: var(--ink);
-    margin-bottom: var(--space-1);
+    line-height: 1.5;
+  }
+  .collection-views a:hover .cv-label {
+    color: var(--thread);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 5px;
   }
   .cv-sub {
     display: block;
-    font-size: var(--text-sm);
   }
-  .browse-table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-top: var(--space-6);
-    font-size: var(--text-sm);
-  }
-  .browse-table th,
-  .browse-table td {
-    text-align: start;
-    padding: var(--space-2) var(--space-3);
-    border-bottom: 1px solid var(--rule);
-  }
-  .browse-table th {
-    font-family: var(--font-ui);
-    font-size: var(--text-xs);
-    color: var(--ink-soft);
-    font-weight: 600;
-  }
-  .browse-table a {
-    text-decoration: none;
-  }
-  .browse-table a:hover {
-    color: var(--thread);
+  @media (min-width: 900px) {
+    .collection-views {
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-8);
+      margin-top: var(--space-2);
+    }
+    .collection-views a {
+      border-top-color: var(--ink);
+    }
   }
 </style>

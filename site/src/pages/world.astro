@@ -1,6 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import { getStrings } from '../i18n';
+import Plate from '../components/Plate.astro';
+import ImageCredits from '../components/ImageCredits.astro';
+import { heritage } from '../content-data/heritage.zh-Hant';
 const t = getStrings(Astro.currentLocale);
 import { sections, chronologyPositions, bibliography } from '../content-data/world.zh-Hant';
 import type { Provenance } from '@tipitaka/contracts';
@@ -12,15 +15,23 @@ const provLabel: Record<Provenance, string> = {
   scholarly: t.world.provScholarly,
   ai: t.world.provAi,
 };
+const plate = heritage.jetavana;
 ---
 
-<Base title={t.world.title} description={t.world.desc} crumbs={crumbs}>
+<Base title={t.world.title} description={t.world.desc} crumbs={crumbs} wide={true}>
+  <div class="frame pg">
+  <header class="pg-head has-figure">
   <h1>{t.world.title}</h1>
-  <p class="intro calm-note">{t.world.intro}</p>
+  <p class="pg-lead">{t.world.intro}</p>
+    <figure class="w-fig">
+      <img src={plate.src} width={plate.width} height={plate.height} alt={plate.alt} fetchpriority="high" />
+      <Plate image={plate} />
+    </figure>
+  </header>
 
   {
     sections.map((sec) => (
-      <section class="world-section">
+      <section class="pg-sec world-section">
         <h2>{sec.title}</h2>
         <ul class="facts">
           {sec.facts.map((f) => (
@@ -41,7 +52,7 @@ const provLabel: Record<Provenance, string> = {
     ))
   }
 
-  <section class="world-section chronology">
+  <section class="pg-sec world-section chronology">
     <h2>{t.world.chronologyTitle}</h2>
     <p class="calm-note">{t.world.chronologyNote}</p>
     <ul class="facts">
@@ -57,7 +68,7 @@ const provLabel: Record<Provenance, string> = {
     </ul>
   </section>
 
-  <section class="world-section bibliography">
+  <section class="pg-sec world-section bibliography">
     <h2>參考文獻</h2>
     <p class="calm-note">本頁學界陳述之具名來源（持續增補）。</p>
     <p class="world-continue calm-note">
@@ -67,65 +78,59 @@ const provLabel: Record<Provenance, string> = {
       {bibliography.map((b) => <li>{b}</li>)}
     </ul>
   </section>
+  <ImageCredits images={[plate]} />
+  </div>
 </Base>
 
 <style>
-  .intro {
-    margin-bottom: var(--space-6);
-  }
-  .world-section {
-    margin-bottom: var(--space-6);
-  }
-  h2 {
-    font-size: var(--text-base);
-    margin-bottom: var(--space-3);
-    padding-bottom: var(--space-1);
-    border-bottom: 1px solid var(--rule);
-  }
-  .facts {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-3);
-  }
   .fact {
-    display: flex;
-    flex-direction: column;
+    display: grid;
     gap: var(--space-1);
-    padding-inline-start: var(--space-3);
-    border-inline-start: 2px solid var(--rule);
-  }
-  .fact.prov-scholarly {
-    border-inline-start-color: var(--prov-scholarly);
-  }
-  .fact.prov-canonical {
-    border-inline-start-color: var(--prov-canonical);
   }
   .prov-badge {
-    font-family: var(--font-ui);
-    font-size: var(--size-label);
-  }
-  .disputed {
-    color: var(--prov-scholarly);
+    font-size: var(--text-xs);
   }
   .fact-content {
     color: var(--ink);
-  }
-  .fact-note {
-    font-size: var(--text-sm);
+    line-height: 1.8;
   }
   .fact-cite {
-    font-size: var(--text-xs);
     color: var(--prov-scholarly);
   }
-  .biblio-list {
-    padding-inline-start: var(--space-6);
-    font-size: var(--text-xs);
-    color: var(--ink-soft);
-  }
   .biblio-list li {
-    margin-bottom: var(--space-1);
+    font-size: var(--text-sm);
+    line-height: 1.7;
+  }
+  .world-continue {
+    margin-bottom: var(--space-6);
+  }
+  @media (min-width: 900px) {
+    .pg-head.has-figure {
+      grid-template-columns: 7fr 5fr;
+      align-items: center;
+    }
+    .pg-head.has-figure > * {
+      grid-column: 1;
+    }
+    .pg-head.has-figure > h1 {
+      grid-row: auto;
+      font-size: clamp(3rem, 2rem + 3vw, 5.25rem);
+      line-height: 1.15;
+    }
+    .pg-head.has-figure > .w-fig {
+      grid-area: 1 / 2 / span 4;
+    }
+  }
+  .w-fig {
+    margin: var(--space-4) 0 0;
+  }
+  .w-fig :global(.plate-cap) {
+    padding-top: var(--space-3);
+  }
+  .w-fig img {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: var(--black);
   }
 </style>

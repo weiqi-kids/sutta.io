@@ -240,175 +240,235 @@ const provLabel: Record<Provenance, string> = {
 </Base>
 
 <style>
+  /* 詞條頁只換樣式、不動標記。外層 .container／.measure 由 Base 產生，這裡放寬成館藏版面的 1360 */
+  :global(.container:has(> .measure > .lex)) {
+    max-width: 1360px;
+    padding-inline: 20px;
+  }
+  :global(.measure:has(> .lex)) {
+    max-width: none;
+  }
   .lex-head {
     display: flex;
+    flex-wrap: wrap;
     align-items: baseline;
-    gap: var(--space-3);
-    border-bottom: 1px solid var(--rule);
-    padding-bottom: var(--space-2);
+    gap: 0 var(--space-6);
   }
   .lex-head h1 {
-    font-family: var(--font-pali);
     margin: 0;
+    font-family: var(--font-pali);
+    font-size: clamp(2.5rem, 1rem + 7vw, 7rem);
+    font-weight: 400;
+    line-height: 1.15;
+    overflow-wrap: anywhere;
   }
+  .lex-kind,
   .lex-root {
+    font-family: var(--font-zh);
+    font-size: var(--text-base);
     color: var(--ink-soft);
   }
-  .lex-meaning {
-    font-family: var(--font-zh);
+  .lex-root {
+    font-family: var(--font-pali);
     font-size: var(--text-lg);
-    color: var(--ink);
-    margin: var(--space-3) 0 0;
+  }
+  .lex-meaning {
+    margin: var(--space-2) 0 0;
+    font-size: var(--text-lg);
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--thread);
   }
   .lex-section {
-    margin: var(--space-6) 0;
+    margin-top: var(--space-6);
+    padding-top: var(--space-4);
+    border-top: 1px solid var(--ink);
+    overflow-wrap: anywhere;
   }
   .lex-section h2 {
+    margin: 0 0 var(--space-3);
+    font-family: var(--font-display);
+    font-size: var(--text-lg);
+    font-weight: 400;
+    line-height: 1.35;
+  }
+  .lex-section p {
+    margin: 0 0 var(--space-3);
+  }
+  .lex-section .calm-note {
+    font-family: var(--font-zh);
     font-size: var(--text-sm);
-    margin-bottom: var(--space-2);
+    line-height: 1.7;
+  }
+  .lex-section .calm-note .data {
+    font-family: inherit;
+    font-size: inherit;
+  }
+  .lex-section ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
   }
   .lex-grid {
     display: grid;
-    grid-template-columns: 90px 1fr;
-    gap: var(--space-1) var(--space-3);
-    margin: 0;
+    grid-template-columns: 3em minmax(0, 1fr);
+    gap: var(--space-2) var(--space-4);
+    margin: 0 0 var(--space-3);
+    line-height: 1.7;
   }
   .lex-grid dt {
-    font-family: var(--font-ui);
-    font-size: var(--text-xs);
     color: var(--ink-soft);
   }
   .lex-grid dd {
     margin: 0;
   }
-  .lex-forms {
+  .lex-grid dd:lang(en),
+  .lex-grid dd:lang(pi) {
     font-family: var(--font-pali);
-    font-size: var(--text-base);
-    line-height: 1.8;
+    font-size: var(--text-md);
+    line-height: 1.5;
   }
-  .lex-occ {
-    list-style: none;
-    padding: 0;
-    margin: 0;
+  .lex-forms {
+    font-size: var(--text-md);
+    line-height: 1.7;
+  }
+  /* 用法摘要是 AI 整理：冷灰底，與正典區分 */
+  .usage-l2 {
+    padding: var(--space-4) 20px;
+    border-left: 0;
+    font-size: var(--text-base);
+    line-height: 1.85;
+    color: var(--ink);
+  }
+  .usage-senses li {
+    padding: var(--space-3) 0 var(--space-1);
+    border-top: 1px solid var(--rule);
+  }
+  .usage-srcs {
     display: flex;
     flex-wrap: wrap;
-    gap: var(--space-2);
+    gap: 0 var(--space-4);
+  }
+  .usage-srcs a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+  }
+  /* 在經文裡：貝葉色底，巴利與白話對位 */
+  .lex-section .lex-passage {
+    padding: var(--space-6) 20px var(--space-3);
+    background: var(--leaf);
+  }
+  .lex-section .lex-passage + .lex-passage {
+    margin-top: var(--space-3);
+  }
+  .lex-passage .lp-pali {
+    margin: 0;
+    font-size: var(--text-md);
+    line-height: 1.6;
+  }
+  .lex-passage .lp-zh {
+    margin: var(--space-2) 0 0;
+    line-height: 1.8;
+  }
+  .lp-read {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: var(--text-sm);
+  }
+  .lp-read:hover {
+    color: var(--thread);
+  }
+  .lex-occ {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(6.6em, 1fr));
+    font-size: var(--text-xs);
   }
   .lex-occ a {
-    text-decoration: none;
+    display: flex;
+    align-items: center;
+    min-height: 40px;
+    border-bottom: 1px solid var(--rule);
     color: var(--ink-soft);
-    border: 1px solid var(--rule);
-    border-radius: var(--radius);
-    padding: 2px 6px;
-    font-size: var(--text-2xs);
+    text-decoration: none;
   }
   .lex-occ a:hover {
     border-color: var(--thread);
-    color: var(--ink);
-  }
-  .lex-passages {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-4);
-  }
-  .lex-passage {
-    border-left: 3px solid var(--thread);
-    padding: var(--space-2) 0 var(--space-2) var(--space-4);
-  }
-  .lp-pali {
-    font-family: var(--font-pali);
-    font-size: var(--size-pali);
-    line-height: 1.55;
-    color: var(--ink);
-    margin: 0 0 var(--space-2);
-  }
-  .lp-zh {
-    font-family: var(--font-zh);
-    font-size: var(--size-zh);
-    line-height: 1.7;
-    color: var(--ink);
-    margin: 0 0 var(--space-2);
-  }
-  .lp-read {
-    font-family: var(--font-ui);
-    font-size: var(--size-label);
     color: var(--thread);
-    text-decoration: none;
   }
-  .lp-read:hover { text-decoration: underline; text-underline-offset: 3px; }
-  .usage-l2 {
-    padding: var(--space-3);
-    border-radius: var(--radius);
-  }
-  .usage-summary {
-    margin: 0 0 var(--space-2);
-    color: var(--ink);
-  }
-  .usage-senses {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-2);
-  }
-  .usage-gloss {
-    color: var(--ink);
-  }
-  .usage-srcs {
-    margin-inline-start: var(--space-2);
-    display: inline-flex;
-    gap: var(--space-2);
-  }
-  .lex-kind {
-    font-size: var(--text-xs);
-  }
-  .entity-facts {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-3);
-  }
+  /* 專名：每條標出處等級 */
   .entity-facts .fact {
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    justify-items: start;
     gap: var(--space-1);
-    padding-inline-start: var(--space-3);
-    border-inline-start: 2px solid var(--rule);
+    padding: var(--space-3) 0;
+    border-top: 1px solid var(--rule);
+    line-height: 1.8;
   }
-  .entity-facts .fact.prov-scholarly {
-    border-inline-start-color: var(--prov-scholarly);
-  }
-  .entity-facts .fact.prov-canonical {
-    border-inline-start-color: var(--prov-canonical);
-  }
-  .entity-facts .fact.prov-commentarial {
-    border-inline-start-color: var(--prov-commentarial);
+  .entity-facts .fact:first-child {
+    padding-top: 0;
+    border-top: 0;
   }
   .prov-badge {
-    font-family: var(--font-ui);
-    font-size: var(--size-label);
+    font-size: var(--text-xs);
+    line-height: 1.6;
   }
   .fact-content {
     color: var(--ink);
   }
-  .fact-src {
-    font-size: var(--text-2xs);
-    width: fit-content;
-  }
-  .fact-note {
-    font-size: var(--text-sm);
+  /* DPPN 是英文條目 */
+  .prov-commentarial .fact-content {
+    font-family: var(--font-en);
   }
   .entity-sub {
-    font-size: var(--text-xs);
     margin: var(--space-4) 0 var(--space-2);
+    font-size: var(--text-base);
   }
-  .entity-src {
-    margin-top: var(--space-3);
+  @media (min-width: 768px) {
+    :global(.container:has(> .measure > .lex)) {
+      padding-inline: 40px;
+    }
+  }
+  @media (min-width: 900px) {
+    .lex-section {
+      display: grid;
+      grid-template-columns: 5fr 8fr;
+      column-gap: var(--space-12);
+      margin-top: var(--space-8);
+      padding-top: var(--space-6);
+    }
+    .lex-section > * {
+      grid-column: 2;
+      min-width: 0;
+    }
+    .lex-section > h2 {
+      position: sticky;
+      top: 88px;
+      grid-column: 1;
+      grid-row: 1 / span 20;
+      align-self: start;
+      font-size: var(--text-title);
+      line-height: 1.3;
+    }
+    .usage-l2 {
+      padding: var(--space-6) var(--space-8);
+    }
+    .lex-section .lex-passage {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      column-gap: var(--space-6);
+      padding: var(--space-6) var(--space-6) var(--space-3);
+    }
+    .lex-passage .lp-zh {
+      margin: 0;
+      padding-left: var(--space-6);
+      border-left: 2px solid var(--thread);
+    }
+    .lp-read {
+      grid-column: 1 / -1;
+      justify-self: start;
+      margin-top: var(--space-2);
+    }
   }
 </style>

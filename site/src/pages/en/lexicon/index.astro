@@ -20,10 +20,13 @@ const url = (p: string) => `${base}${p.endsWith('/') ? p : `${p}/`}` || '/';
 const crumbs = [{ label: t.nav.lexicon }];
 ---
 
-<Base title={t.lexicon.title} description={t.lexicon.desc} crumbs={crumbs}>
-  <h1>{t.lexicon.title}</h1>
+<Base title={t.lexicon.title} description={t.lexicon.desc} crumbs={crumbs} wide={true}>
+  <div class="frame pg">
+  <header class="pg-head">
+    <h1 class="is-short">{t.lexicon.title}</h1>
+  </header>
 
-  <section class="glossary">
+  <section class="pg-sec">
     <h2>教義要詞對照</h2>
     <p class="calm-note">核心要詞的本站標準譯法（防生成前後不一）；英文釋義與字根見各詞條（DPD）。</p>
     <ul class="gloss-list">
@@ -49,7 +52,8 @@ const crumbs = [{ label: t.nav.lexicon }];
     </ul>
   </section>
 
-  <h2 class="all-terms-h">全部原形</h2>
+  <section class="pg-sec is-full all-terms">
+  <h2>全部原形</h2>
   <p class="calm-note">{entries.length} 個原形。輸入巴利字（變音可省略）即時篩選。</p>
   <input id="lex-filter" class="lex-filter" placeholder="dhamma / sati …" lang="pi" autocomplete="off" />
   <ul class="lex-list" id="lex-list">
@@ -65,6 +69,8 @@ const crumbs = [{ label: t.nav.lexicon }];
       ))
     }
   </ul>
+  </section>
+  </div>
 </Base>
 
 <script is:inline>
@@ -80,103 +86,131 @@ const crumbs = [{ label: t.nav.lexicon }];
 </script>
 
 <style>
-  .glossary {
-    margin: var(--space-4) 0 var(--space-6);
-    padding-bottom: var(--space-4);
-    border-bottom: 1px solid var(--rule);
-  }
-  .glossary h2,
-  .all-terms-h {
-    font-size: var(--text-sm);
-    margin-bottom: var(--space-2);
-  }
   .gloss-list {
     list-style: none;
+    margin: 0;
     padding: 0;
-    margin: var(--space-3) 0 0;
-    display: grid;
-    gap: var(--space-2);
   }
   .gloss-list li {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: var(--space-2);
+    padding: var(--space-2) 0;
+    border-top: 1px solid var(--rule);
+  }
+  .gloss-list li:first-child {
+    border-top: 0;
   }
   .gloss-term {
-    text-decoration: none;
-    display: inline-flex;
+    display: flex;
     align-items: baseline;
-    gap: var(--space-2);
+    justify-content: space-between;
+    gap: var(--space-4);
+    text-decoration: none;
   }
   .gt-pali {
     font-family: var(--font-pali);
-    color: var(--thread);
-  }
-  .gt-pali.nolink {
-    color: var(--ink);
+    font-size: var(--text-lg);
+    line-height: 1.5;
   }
   .gt-zh {
-    color: var(--ink);
+    font-size: var(--text-base);
     font-weight: 600;
+    text-align: end;
+  }
+  a.gloss-term:hover {
+    color: var(--thread);
+  }
+  a.gloss-term:hover .gt-pali {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 5px;
   }
   .gt-en {
-    font-size: var(--text-2xs);
+    font-family: var(--font-zh);
   }
   .gt-note {
-    font-size: var(--text-2xs);
-    flex-basis: 100%;
+    display: block;
   }
+  /* 查字欄：一條底線，字放大 */
   .lex-filter {
     width: 100%;
-    font-size: var(--text-sm);
-    padding: var(--space-3);
-    border: 1px solid var(--rule);
-    border-radius: var(--radius);
-    background: var(--surface);
+    min-height: 60px;
+    margin: var(--space-2) 0 var(--space-4);
+    padding: var(--space-2) 0;
+    border: 0;
+    border-bottom: 2px solid var(--ink);
+    border-radius: 0;
+    background: transparent;
     color: var(--ink);
-    margin: var(--space-3) 0;
+    font-family: var(--font-pali);
+    font-size: var(--text-xl);
   }
-  .lex-filter:focus-visible {
-    border-color: var(--thread);
+  .lex-filter::placeholder {
+    color: var(--ink-soft);
   }
   .lex-list {
     list-style: none;
-    padding: 0;
     margin: 0;
-    columns: 2;
-    column-gap: var(--space-6);
+    padding: 0;
   }
   .lex-list li {
-    break-inside: avoid;
+    padding: 0;
+    border: 0;
   }
   .lex-list a {
-    display: flex;
+    display: grid;
+    grid-template-columns: minmax(5.5em, auto) minmax(0, 1fr) auto;
+    column-gap: var(--space-3);
     align-items: baseline;
-    gap: var(--space-2);
-    padding: var(--space-1) 0;
+    align-content: center;
+    min-height: 48px;
+    padding: 6px 0;
+    border-bottom: 1px solid var(--rule);
+    line-height: 1.45;
     text-decoration: none;
   }
   .ll-lemma {
-    min-width: 0;
     overflow-wrap: anywhere;
     font-family: var(--font-pali);
-    color: var(--ink);
+    font-size: var(--text-base);
+  }
+  .lex-list a:hover .ll-lemma {
+    color: var(--thread);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 5px;
   }
   .ll-gloss {
-    font-size: var(--text-2xs);
-    color: var(--ink-soft);
-    flex: 1;
     overflow: hidden;
+    font-family: var(--font-pali);
+    font-size: var(--text-xs);
+    color: var(--ink-soft);
     text-overflow: ellipsis;
     white-space: nowrap;
   }
-  .ll-n {
-    font-size: var(--text-2xs);
-  }
-  @media (max-width: 640px) {
+  @media (min-width: 900px) {
+    .gloss-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      column-gap: var(--space-8);
+    }
+    .gloss-list li:nth-child(2) {
+      border-top: 0;
+    }
+    .all-terms > .lex-filter {
+      font-size: var(--text-2xl);
+    }
+    .lex-list a {
+      grid-template-columns: minmax(0, 1fr) auto;
+      min-height: 60px;
+    }
+    .ll-gloss {
+      grid-area: 2 / 1 / auto / span 2;
+    }
     .lex-list {
-      columns: 1;
+      columns: 3;
+      column-gap: var(--space-8);
+    }
+    .lex-list li {
+      break-inside: avoid;
     }
   }
 </style>

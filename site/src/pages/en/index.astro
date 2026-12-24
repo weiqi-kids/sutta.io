@@ -16,10 +16,11 @@ const featured = suttas.find((s) => s.reviewed && !s.isPreview) ?? suttas[0];
 const askQuestions = pickTopics(listTopics(), HOME_FEATURED_QUESTIONS);
 ---
 
-<Base title={undefined}>
-  <section class="hero">
-    <h1 class="hero-title">{t.site.name}</h1>
-    <p class="hero-value">{t.home.valueLine}</p>
+<Base title={undefined} wide={true}>
+  <div class="frame pg">
+  <section class="pg-head">
+    <h1>{t.site.name}</h1>
+    <p class="pg-lead">{t.home.valueLine}</p>
     <p class="hero-tagline calm-note">{t.site.tagline}</p>
     <p class="unofficial calm-note">
       {t.site.unofficial}・<a href={url('/about')}>{t.nav.about}</a>
@@ -28,16 +29,16 @@ const askQuestions = pickTopics(listTopics(), HOME_FEATURED_QUESTIONS);
 
   {
     askQuestions.length > 0 && (
-      <section class="ask" aria-labelledby="ask-h">
-        <h2 id="ask-h" class="ask-h">{t.home.askTitle}</h2>
-        <ul class="ask-list">
+      <section class="pg-sec" aria-labelledby="ask-h">
+        <h2 id="ask-h">{t.home.askTitle}</h2>
+        <ul class="pg-lines">
           {askQuestions.map((tp) => (
             <li>
               <a href={url(`/topics/${tp.slug}`)}>{tp.en.question}</a>
             </li>
           ))}
         </ul>
-        <a class="ask-more" href={url('/topics')}>
+        <a class="cord-link" href={url('/topics')}>
           {t.home.askMore} →
         </a>
       </section>
@@ -57,7 +58,8 @@ const askQuestions = pickTopics(listTopics(), HOME_FEATURED_QUESTIONS);
     )
   }
 
-  <p class="tools-label calm-note">{t.home.toolsLabel}</p>
+  <section class="pg-sec">
+  <p class="tools-label">{t.home.toolsLabel}</p>
   <nav class="entries" aria-label="主要入口">
     <a class="entry" href={url('/browse')}>
       <span class="entry-label">{t.home.browseCollection}</span>
@@ -73,11 +75,12 @@ const askQuestions = pickTopics(listTopics(), HOME_FEATURED_QUESTIONS);
       <span class="entry-label">{t.home.worldEntry}</span>
     </a>
   </nav>
+  </section>
 
   {
     featured && (
-      <section class="featured">
-        <span class="featured-label calm-note">{t.home.featuredLabel}</span>
+      <section class="pg-sec">
+        <span class="featured-label">{t.home.featuredLabel}</span>
         <a class="featured-link" href={url(`/read/${featured.id}`)}>
           <span lang="pi" class="featured-pali">
             {featured.title_pali}
@@ -87,111 +90,64 @@ const askQuestions = pickTopics(listTopics(), HOME_FEATURED_QUESTIONS);
       </section>
     )
   }
+  </div>
 </Base>
 
 <style>
-  .hero {
-    margin: var(--space-8) 0 var(--space-6);
-  }
-  .hero-title {
-    font-size: var(--size-title);
-    margin: 0 0 var(--space-2);
-  }
-  .hero-value {
-    font-size: var(--text-md);
-    color: var(--ink);
-    line-height: 1.5;
-    margin: 0 0 var(--space-2);
-  }
-  .hero-tagline {
+  .tools-label,
+  .featured-label {
     margin: 0 0 var(--space-3);
-  }
-  .ask {
-    margin: var(--space-6) 0;
-  }
-  .ask-h {
-    font-size: var(--text-base);
-    margin: 0 0 var(--space-3);
-  }
-  .ask-list {
-    list-style: none;
-    padding: 0;
-    margin: 0 0 var(--space-3);
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: var(--space-2) var(--space-4);
-  }
-  .ask-list a {
-    display: block;
-    padding: var(--space-2) 0;
-    font-size: var(--text-sm);
-    color: var(--ink);
-    text-decoration: none;
-    border-bottom: 1px solid var(--rule);
-  }
-  .ask-list a:hover {
+    font-family: var(--font-display);
+    font-size: var(--text-lg);
+    line-height: 1.35;
     color: var(--thread);
-  }
-  .ask-more {
-    font-family: var(--font-ui);
-    font-size: var(--text-sm);
-    text-decoration: none;
-  }
-  .tools-label {
-    margin: var(--space-8) 0 var(--space-2);
-  }
-  .entries {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: var(--space-3);
-    margin: 0 0 var(--space-6);
-  }
-  .entry {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-1);
-    padding: var(--space-4);
-    background: var(--surface);
-    border: 1px solid var(--rule);
-    border-radius: var(--radius);
-    text-decoration: none;
-  }
-  .entry:hover {
-    border-color: var(--thread);
-  }
-  .entry-label {
-    font-family: var(--font-ui);
-    color: var(--ink);
-    font-size: var(--text-sm);
-  }
-  .featured {
-    margin-top: var(--space-8);
-    padding-top: var(--space-4);
-    border-top: 1px solid var(--rule);
   }
   .featured-label {
     display: block;
-    margin-bottom: var(--space-2);
+  }
+  .entry {
+    display: block;
+    padding: var(--space-3) 0;
+    border-top: 1px solid var(--rule);
+    line-height: 1.5;
+    text-decoration: none;
+  }
+  .entry-label {
+    font-size: var(--text-md);
+    font-weight: 600;
+  }
+  .entry-sub {
+    display: block;
+  }
+  .entry:hover .entry-label {
+    color: var(--thread);
+    text-decoration: underline;
+    text-underline-offset: 5px;
   }
   .featured-link {
-    display: flex;
-    align-items: baseline;
-    gap: var(--space-3);
     text-decoration: none;
   }
   .featured-pali {
-    font-size: var(--text-md);
-    color: var(--ink);
+    display: block;
+    font-size: var(--text-xl);
+    line-height: 1.4;
+    overflow-wrap: anywhere;
   }
-  .featured-zh {
-    color: var(--ink-soft);
+  .featured-link:hover {
+    color: var(--thread);
   }
-  @media (max-width: 640px) {
-    .entries {
-      grid-template-columns: 1fr;
+  @media (min-width: 900px) {
+    .pg-sec > .tools-label,
+    .pg-sec > .featured-label {
+      grid-column: 1;
+      grid-row: 1 / span 4;
+      font-size: var(--text-title);
+      line-height: 1.3;
     }
-    .ask-list {
-      grid-template-columns: 1fr;
+    .entries {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      column-gap: var(--space-8);
     }
   }
 </style>

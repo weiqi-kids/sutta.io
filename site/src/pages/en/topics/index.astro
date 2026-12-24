@@ -31,17 +31,20 @@ const itemListSchema = {
 };
 ---
 
-<Base title={title} description={description} crumbs={crumbs} extraSchema={itemListSchema}>
+<Base title={title} description={description} crumbs={crumbs} extraSchema={itemListSchema} wide={true}>
+  <div class="frame pg">
+  <header class="pg-head">
   <h1>Study by Topic</h1>
-  <p class="intro">
+  <p class="pg-lead">
     Start from the question you have. Each topic answers from the source texts themselves: a one-line
     definition, then Pāli with word-by-word rendering — every quote links into the full sutta.
   </p>
+  </header>
 
   {
     groups.map((g) => (
-      <section class="qgroup" aria-labelledby={`g-${g.id}`}>
-        <h2 id={`g-${g.id}`} class="qgroup-h">{g.en}</h2>
+      <section class="pg-sec" aria-labelledby={`g-${g.id}`}>
+        <h2 id={`g-${g.id}`}>{g.en}</h2>
         <ul class="qlist">
           {g.items.map((tp) => (
             <li>
@@ -58,8 +61,8 @@ const itemListSchema = {
 
   {
     leftover.length > 0 && (
-      <section class="qgroup" aria-labelledby="g-more">
-        <h2 id="g-more" class="qgroup-h">More topics</h2>
+      <section class="pg-sec" aria-labelledby="g-more">
+        <h2 id="g-more">More topics</h2>
         <ul class="qlist">
           {leftover.map((tp) => (
             <li>
@@ -73,16 +76,36 @@ const itemListSchema = {
       </section>
     )
   }
+  </div>
 </Base>
 
 <style>
-  .intro { margin-bottom: var(--space-6); line-height: var(--lh-zh); color: var(--ink-soft); }
-  .qgroup { margin-bottom: var(--space-6); }
-  .qgroup-h { font-size: var(--text-base); padding-bottom: var(--space-2); margin-bottom: var(--space-2); border-bottom: 1px solid var(--rule); }
-  .qlist { list-style: none; padding: 0; margin: 0; }
-  .qlist li { border-bottom: 1px solid var(--rule); }
-  .qlist a { display: block; padding: var(--space-3) var(--space-1); text-decoration: none; }
-  .qlist a:hover .q { color: var(--thread); }
-  .q { display: block; font-size: var(--text-base); font-weight: 600; color: var(--ink); margin-bottom: var(--space-1); }
-  .def { display: block; font-size: var(--text-sm); color: var(--ink-soft); line-height: var(--lh-zh); }
+  .qlist a {
+    display: block;
+    text-decoration: none;
+  }
+  .q {
+    display: block;
+    font-size: var(--text-md);
+    font-weight: 600;
+    line-height: 1.45;
+  }
+  .qlist a:hover .q {
+    color: var(--thread);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 5px;
+  }
+  /* 定義全文都在原始 HTML；清單上只露出前幾行 */
+  .def {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    overflow: hidden;
+    margin-top: var(--space-1);
+    font-size: var(--text-sm);
+    line-height: 1.65;
+    color: var(--ink-soft);
+  }
 </style>

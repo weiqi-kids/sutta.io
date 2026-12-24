@@ -2,6 +2,9 @@
 // agama.astro — 中阿含經白話對照總覽（SEO 目標詞「中阿含經白話」，SEO_KEYWORDS #2）
 import Base from '../layouts/Base.astro';
 import { getStrings } from '../i18n';
+import Plate from '../components/Plate.astro';
+import ImageCredits from '../components/ImageCredits.astro';
+import { heritage } from '../content-data/heritage.zh-Hant';
 const t = getStrings(Astro.currentLocale);
 import { listSuttas, getSutta, agamaRefOf, suttaIsComplete } from '../lib/data';
 import { agamaBySuttaId } from '../lib/agama';
@@ -56,11 +59,18 @@ const itemListSchema = {
     })),
   },
 };
+const plate = heritage.agamaScroll;
 ---
 
-<Base title={title} description={description} crumbs={crumbs} extraSchema={itemListSchema}>
-  <h1>中阿含經白話對照總覽</h1>
-  <p class="intro">
+<Base title={title} description={description} crumbs={crumbs} extraSchema={itemListSchema} wide={true}>
+  <figure class="pg-plate">
+    <img src={plate.src} width={plate.width} height={plate.height} alt={plate.alt} fetchpriority="high" />
+    <Plate image={plate} class="frame" />
+  </figure>
+  <div class="frame pg">
+  <header class="pg-head">
+  <h1>中阿含經<wbr />白話對照總覽</h1>
+  <p class="pg-lead">
     《中阿含經》（大正藏 T26，東晉僧伽提婆譯，說一切有部誦本）與巴利《中部尼柯耶》（Majjhima
     Nikāya）是同源異流的兩個古代傳本，多數經有段落級對應。本站以巴利原文為骨幹逐字解析，
     生成現代白話（AI 依真實語法生成、明確標示），並將中阿含原文段落並排對照——
@@ -75,8 +85,11 @@ const itemListSchema = {
     想照著經文一步步練，見<a href={url('/topics/satipatthana-practice')}>四念處的修行方法</a>。
   </p>
 
+  </header>
+
+  <section class="pg-sec is-full">
   <h2>已完成白話對照（{done.length} 部）</h2>
-  <table class="agama-table">
+  <table class="pg-table is-suttas">
     <thead>
       <tr>
         <th>中部</th>
@@ -89,13 +102,13 @@ const itemListSchema = {
       {
         done.map((r) => (
           <tr>
-            <td class="data">MN {r.n}</td>
+            <td class="is-no">MN {r.n}</td>
             <td>
               <a href={url(`/read/${r.id}`)} lang="pi">
                 {r.title_pali}
               </a>
             </td>
-            <td>
+            <td class="is-name">
               <a href={url(`/read/${r.id}`)}>{r.title_zh}</a>
             </td>
             <td>
@@ -120,13 +133,14 @@ const itemListSchema = {
       }
     </tbody>
   </table>
+  </section>
 
   {
     pending.length > 0 && (
-      <>
+      <section class="pg-sec">
         <h2>原文已備、白話製作中（{pending.length} 部）</h2>
         <p class="calm-note">以下各經已可閱讀巴利原文逐字解析與中阿含對照，白話陸續補齊。</p>
-        <p class="pending-list">
+        <p class="pg-lines">
           {pending.map((r, i) => (
             <Fragment>
               {i > 0 && '、'}
@@ -136,12 +150,13 @@ const itemListSchema = {
             </Fragment>
           ))}
         </p>
-      </>
+      </section>
     )
   }
 
+  <section class="pg-sec">
   <h2>常見問題</h2>
-  <dl class="faq">
+  <dl class="pg-qa">
     <dt>中阿含經和中部尼柯耶是什麼關係？</dt>
     <dd>
       兩者是同一批早期經典在不同部派的誦本：巴利《中部》屬上座部（152 經），漢譯《中阿含》屬說一切有部（222 經），
@@ -155,58 +170,7 @@ const itemListSchema = {
     <dt>可以免費使用嗎？</dt>
     <dd>可以。本站為非商業獨立研經工具，內容依 CC BY-NC-SA 4.0 開放。</dd>
   </dl>
+  </section>
+  <ImageCredits images={[plate]} />
+  </div>
 </Base>
-
-<style>
-  .intro {
-    margin-bottom: var(--space-3);
-  }
-  h2 {
-    font-size: var(--text-base);
-    margin: var(--space-6) 0 var(--space-3);
-    padding-bottom: var(--space-1);
-    border-bottom: 1px solid var(--rule);
-  }
-  .agama-table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: var(--text-sm);
-  }
-  .agama-table th,
-  .agama-table td {
-    text-align: start;
-    padding: var(--space-2) var(--space-3);
-    border-bottom: 1px solid var(--rule);
-  }
-  .agama-table th {
-    font-family: var(--font-ui);
-    font-size: var(--text-xs);
-    color: var(--ink-soft);
-    font-weight: 600;
-  }
-  .agama-table a {
-    text-decoration: none;
-  }
-  .agama-table a:hover {
-    color: var(--thread);
-  }
-  .pending-list {
-    font-size: var(--text-sm);
-    line-height: 1.9;
-  }
-  .pending-list a {
-    text-decoration: none;
-    color: var(--ink-soft);
-  }
-  .pending-list a:hover {
-    color: var(--thread);
-  }
-  .faq dt {
-    font-weight: 600;
-    margin-top: var(--space-4);
-  }
-  .faq dd {
-    margin: var(--space-2) 0 0;
-    color: var(--ink-soft);
-  }
-</style>

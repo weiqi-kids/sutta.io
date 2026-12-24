@@ -32,9 +32,9 @@ export default function RelatedPanel({ suttaId, context, hasAgama, entities, top
   if (!hasAnything) return null;
 
   return (
-    <section className="related-panel">
-      <button className="related-toggle" type="button" aria-expanded={open} onClick={() => setOpen((v) => !v)}>
-        {t.study.related} {open ? '▾' : '▸'}
+    <section className={open ? 'fold is-related is-open' : 'fold is-related'}>
+      <button className="fold-btn" type="button" aria-expanded={open} onClick={() => setOpen((v) => !v)}>
+        <span>{t.study.related}</span>
       </button>
       {open && (
         <div className="related-body">

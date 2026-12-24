@@ -57,14 +57,12 @@ const L = en
     flex-wrap: wrap;
     align-items: center;
     gap: var(--space-3) var(--space-4);
-    margin: var(--space-6) 0 var(--space-2);
-    padding: var(--space-4);
-    border: 1px solid var(--rule);
-    border-radius: var(--radius);
-    background: var(--surface);
+    margin: var(--space-4) 0 0;
+    padding: var(--space-3) 0;
+    border-top: 1px solid var(--rule);
   }
   .share-prompt {
-    font-family: var(--font-ui, sans-serif);
+    font-family: var(--font-zh);
     font-size: var(--text-sm, 1.125rem);
     color: var(--ink-soft);
     margin-right: auto;
@@ -80,7 +78,7 @@ const L = en
     background: var(--thread);
     color: var(--on-thread);
     min-height: 44px;
-    font-family: var(--font-ui, sans-serif);
+    font-family: var(--font-zh);
     font-size: var(--text-sm, 1.125rem);
     font-weight: 600;
     cursor: pointer;
@@ -89,7 +87,7 @@ const L = en
   .share-btn:hover { filter: brightness(1.08); }
   .share-btn:focus-visible { outline: 2px solid var(--thread); outline-offset: 2px; }
   .share-dl {
-    font-family: var(--font-ui, sans-serif);
+    font-family: var(--font-zh);
     font-size: var(--text-sm, 1.125rem);
     color: var(--ink-soft);
     text-decoration: underline;
@@ -98,7 +96,7 @@ const L = en
   .share-dl:hover { color: var(--ink); }
   .share-toast {
     flex-basis: 100%;
-    font-family: var(--font-ui, sans-serif);
+    font-family: var(--font-zh);
     font-size: var(--text-sm, 1.125rem);
     color: var(--thread);
   }
