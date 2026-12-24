@@ -4,8 +4,8 @@
   "description": "巴利原典逐字語法解析、漢譯阿含對照、AI 輔助研經",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#E9E0CC",
-  "theme_color": "#E9E0CC",
+  "background_color": "#F9F7F5",
+  "theme_color": "#F9F7F5",
   "icons": [
     {
       "src": "/icon-192.png",

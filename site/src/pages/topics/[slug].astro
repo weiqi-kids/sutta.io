@@ -1,11 +1,14 @@
 ---
-// topics/[slug].astro — 主題頁（分頁式：概覽＋各段落各一分頁＋常見問題，每頁約一視窗、不捲）。
+// topics/[slug].astro — 主題頁（2026-12 改版：直答與要點在最前，各段落可收合；電腦全部展開並附目錄，手機、平板先收合）。
 // 信任界線：解說＝L2（已校稿，只重排不改字）；引文＝L1（segment_id build 期解析，查無即失敗）。
 import Base from '../../layouts/Base.astro';
 import ShareButton from '../../components/ShareButton.astro';
+import Plate from '../../components/Plate.astro';
+import ImageCredits from '../../components/ImageCredits.astro';
+import { topicPlates } from '../../content-data/heritage.zh-Hant';
 import { getStrings } from '../../i18n';
 const t = getStrings(Astro.currentLocale);
-import { listTopics, getTopic, resolveTopicQuote, getSutta, suttaSeoTitle, getEntityLinkUrls } from '../../lib/data';
+import { listTopics, getTopic, resolveTopicQuote, getSutta, suttaSeoTitle, getEntityLinkUrls, getLexicon } from '../../lib/data';
 import { QUESTION_CATEGORIES } from '../../lib/questionMap';
 
 export function getStaticPaths() {
@@ -61,7 +64,18 @@ if (PERSON.has(topic.slug)) {
 } else {
   headline = L.title.replace(/（[^）]*）/g, '').split('：')[0].trim();
 }
+/** 標題在冒號後才換行，避免斷在詞中間；只加換行機會，字不變。 */
+const phrases = (h: string) => h.split(/(?<=：)/);
 const shortTab = (h: string) => h.split(/[：（(]/)[0].trim();
+
+// 主題對應的巴利詞：有同鍵詞條才顯示，連到字典。
+const entry = getLexicon()[topic.slug] ?? null;
+const plates = topicPlates[topic.slug] ?? null;
+const toc = [
+  ...sectionsResolved.map((sec, i) => ({ id: `s${i}`, label: shortTab(sec.heading) })),
+  ...(L.mahayana_note ? [{ id: 'mhy', label: '與大乘詮釋的關係' }] : []),
+  ...(L.faq.length > 0 ? [{ id: 'faq', label: '常見問題' }] : []),
+];
 
 const crumbs = [{ label: t.nav.topics, href: `${base}/topics` }, { label: headline }];
 
@@ -137,55 +151,35 @@ const topicSchema = definedTermSchema ? [articleSchema, faqSchema, definedTermSc
   crumbs={crumbs}
   extraSchema={topicSchema}
   ogImage={`https://sutta.io/og/topics/${topic.slug}.png`}
+  wide={true}
 >
-  <article class="topic-tabbed">
-    <h1>{headline}</h1>
-
-    {/* 金句卡＝常駐主角：永遠直接顯示於標題下、分頁上，切分頁不消失 */}
-    <figure class="qcard-fig">
-      <img
-        class="qcard"
-        src={`/og/topics/${topic.slug}.png`}
-        width="1200"
-        height="630"
-        alt={`金句：${lede}`}
-        loading="eager"
-      />
-    </figure>
-    <ShareButton
-      text={L.question}
-      url={`https://sutta.io/topics/${topic.slug}/`}
-      cardUrl={`https://sutta.io/og/topics/${topic.slug}.png`}
-      prompt="喜歡這句？"
-    />
-
-    <div class="ttabs" data-ttabs>
-      <div class="ttab-bar" role="tablist" aria-label={headline}>
-        <button class="ttab is-active" type="button" role="tab" aria-selected="true" data-tab="ov">概覽</button>
-        {sectionsResolved.map((sec, i) => (
-          <button class="ttab" type="button" role="tab" aria-selected="false" data-tab={`s${i}`}>
-            {shortTab(sec.heading)}
-          </button>
-        ))}
-        {L.mahayana_note && (
-          <button class="ttab" type="button" role="tab" aria-selected="false" data-tab="mhy">與大乘</button>
-        )}
-        {L.faq.length > 0 && (
-          <button class="ttab" type="button" role="tab" aria-selected="false" data-tab="faq">常見問題</button>
-        )}
-      </div>
-
-      <div class="ttab-panels">
-        {/* 概覽：金句卡＋分享＋一句直答＋讀原經 */}
-        <section class="tpanel is-active" data-panel="ov" role="tabpanel">
+  <article class="topic">
+    <header class:list={['t-head', plates && 'has-plate']}>
+      {plates && (
+        <figure class="t-plate">
+          <img src={plates.head.src} width={plates.head.width} height={plates.head.height} alt={plates.head.alt} fetchpriority="high" />
+        </figure>
+      )}
+      <div class="frame t-head-grid">
+        <div class="t-name">
+          <h1 class:list={[{ short: headline.length <= 4 }]}>{headline}</h1>
+          {entry && <a class="t-term" href={url(`/lexicon/${topic.slug}`)} lang="pi">{entry.lemma}</a>}
+          {plates && <figure class="t-cap"><Plate image={plates.head} /></figure>}
+        </div>
+        <div class="t-answer">
           <p class="lede">{lede}</p>
           {L.overview && (
             <Fragment>
-              {L.overview.points.map((pt) => (
-                <p class="explain"><strong>{pt.term}</strong>：{pt.text}</p>
-              ))}
-              {L.overview.note && <p class="explain">{L.overview.note}</p>}
-              <p class="quote-src">
+              <dl class="points">
+                {L.overview.points.map((pt) => (
+                  <div>
+                    <dt>{pt.term}</dt>
+                    <dd>{pt.text}</dd>
+                  </div>
+                ))}
+              </dl>
+              {L.overview.note && <p class="t-note">{L.overview.note}</p>}
+              <p class="src">
                 出處：
                 {overviewSources.map((q, i) => (
                   <Fragment>
@@ -197,253 +191,541 @@ const topicSchema = definedTermSchema ? [articleSchema, faqSchema, definedTermSc
             </Fragment>
           )}
           {primaryRead && (
-            <a class="read-cta" href={url(`/read/${primaryRead.id}`)}>讀原經全文《{primaryRead.label}》 →</a>
+            <a class="leaf-btn" href={url(`/read/${primaryRead.id}`)}>讀原經全文《{primaryRead.label}》</a>
           )}
-          {relatedTopics.length > 0 && (
-            <p class="rel-strip">
-              <span class="rel-label">相關：</span>
-              {relatedTopics.map((tp, i) => (
-                <>
-                  {i > 0 && '・'}
-                  <a href={url(`/topics/${tp.slug}`)}>{tp.label.replace(/（[^）]*）/g, '')}</a>
-                </>
-              ))}
-            </p>
-          )}
-        </section>
+        </div>
+      </div>
+    </header>
 
-        {/* 各段落各一分頁 */}
+    <div class="frame t-body">
+      <nav class="toc" aria-label="本頁目錄">
+        {toc.map((x) => <a href={`#${x.id}`}>{x.label}</a>)}
+      </nav>
+      <div class="secs" data-secs>
         {sectionsResolved.map((sec, i) => (
-          <section class="tpanel" data-panel={`s${i}`} role="tabpanel">
-            <h2>{sec.heading}</h2>
-            {sec.paragraphs.map((p) => (
-              <p class="explain">{p}</p>
-            ))}
-            {sec.resolvedQuotes.map((q) => (
-              <figure class="quote">
-                {q.lead && <figcaption class="quote-lead">{q.lead}</figcaption>}
-                {q.segments.map((seg) => (
-                  <div class="quote-seg">
-                    {seg.pali && <p class="quote-pali" lang="pi">{seg.pali}</p>}
-                    {seg.vernacular && <p class="quote-vern">{seg.vernacular}</p>}
-                  </div>
-                ))}
-                <figcaption class="quote-src">
-                  原文出處：
-                  <a href={url(`/read/${q.sutta}${q.href_fragment}`)}>
-                    《{q.sutta_title_zh}》（<span lang="pi">{q.sutta_title_pali}</span>，{q.sutta.toUpperCase()}）
-                  </a>
-                </figcaption>
-              </figure>
-            ))}
-          </section>
+          <details class="sec" id={`s${i}`} open>
+            <summary><h2>{phrases(sec.heading).map((x) => <span>{x}</span>)}</h2></summary>
+            <div class="sec-body">
+              {sec.paragraphs.map((p) => (
+                <p class="explain">{p}</p>
+              ))}
+              {sec.resolvedQuotes.map((q) => (
+                <figure class="quote">
+                  {q.lead && <figcaption class="quote-lead">{q.lead}</figcaption>}
+                  {q.segments.map((seg) => (
+                    <div class="quote-seg">
+                      {seg.pali && <p class="quote-pali" lang="pi">{seg.pali}</p>}
+                      {seg.vernacular && <p class="quote-vern">{seg.vernacular}</p>}
+                    </div>
+                  ))}
+                  <figcaption class="src">
+                    原文出處：
+                    <a href={url(`/read/${q.sutta}${q.href_fragment}`)}>
+                      《{q.sutta_title_zh}》（<span lang="pi">{q.sutta_title_pali}</span>，{q.sutta.toUpperCase()}）
+                    </a>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          </details>
         ))}
 
         {L.mahayana_note && (
-          <section class="tpanel" data-panel="mhy" role="tabpanel">
-            <h2>與大乘詮釋的關係</h2>
-            <p class="explain">{L.mahayana_note}</p>
-          </section>
+          <details class="sec" id="mhy" open>
+            <summary><h2>與大乘詮釋的關係</h2></summary>
+            <div class="sec-body"><p class="explain">{L.mahayana_note}</p></div>
+          </details>
         )}
 
         {L.faq.length > 0 && (
-          <section class="tpanel" data-panel="faq" role="tabpanel">
-            {L.faq.map((f) => (
-              <div class="faq-item">
-                <h3>{f.q}</h3>
-                <p>{f.a}</p>
-              </div>
-            ))}
-          </section>
+          <details class="sec" id="faq" open>
+            <summary><h2>常見問題</h2></summary>
+            <div class="sec-body faq">
+              {L.faq.map((f) => (
+                <div class="faq-item">
+                  <h3>{f.q}</h3>
+                  <p>{f.a}</p>
+                </div>
+              ))}
+            </div>
+          </details>
         )}
       </div>
+      {/* 手機、平板先收合各段；帶錨點進站時展開該段。放在段落後立刻執行，畫面不會跳 */}
+      <script is:inline>
+        (function () {
+          var ds = document.querySelectorAll('[data-secs] > details');
+          if (matchMedia('(max-width: 1099px)').matches) ds.forEach(function (d) { d.open = false; });
+          function openHash() {
+            var el = location.hash && document.getElementById(location.hash.slice(1));
+            if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
+          }
+          addEventListener('hashchange', openHash);
+          openHash();
+        })();
+      </script>
     </div>
+
+    <footer class:list={['t-foot', plates && 'has-plate']}>
+      {plates && (
+        <figure class="t-foot-fig">
+          <img src={plates.foot.src} width={plates.foot.width} height={plates.foot.height} alt={plates.foot.alt} loading="lazy" decoding="async" />
+          <Plate image={plates.foot} />
+        </figure>
+      )}
+      <div class="t-foot-text">
+        {relatedTopics.length > 0 && (
+          <Fragment>
+            <h2>相關主題</h2>
+            <ul>
+              {relatedTopics.map((tp) => (
+                <li><a class="cord-link" href={url(`/topics/${tp.slug}`)}>{tp.label.replace(/（[^）]*）/g, '')}</a></li>
+              ))}
+            </ul>
+          </Fragment>
+        )}
+        <ShareButton
+          text={L.question}
+          url={`https://sutta.io/topics/${topic.slug}/`}
+          cardUrl={`https://sutta.io/og/topics/${topic.slug}.png`}
+          prompt="喜歡這句？"
+        />
+        {plates && <ImageCredits images={[plates.head, plates.foot]} />}
+      </div>
+    </footer>
   </article>
 </Base>
 
-<script>
-  // 分頁：預設全部堆疊（無 JS 也可讀）；JS 開啟後切成一次一頁、不捲。
-  document.querySelectorAll<HTMLElement>('[data-ttabs]').forEach((box) => {
-    box.classList.add('js-tabs');
-    const tabs = Array.from(box.querySelectorAll<HTMLButtonElement>('.ttab'));
-    const panels = Array.from(box.querySelectorAll<HTMLElement>('.tpanel'));
-    const show = (key: string) => {
-      tabs.forEach((t) => {
-        const on = t.dataset.tab === key;
-        t.classList.toggle('is-active', on);
-        t.setAttribute('aria-selected', on ? 'true' : 'false');
-      });
-      panels.forEach((p) => p.classList.toggle('is-active', p.dataset.panel === key));
-      box.scrollIntoView({ block: 'nearest' });
-    };
-    tabs.forEach((t) => t.addEventListener('click', () => t.dataset.tab && show(t.dataset.tab)));
-  });
-</script>
-
 <style>
-  .topic-tabbed h1 {
-    font-size: var(--text-xl);
-    line-height: 1.3;
-    margin: var(--space-2) 0 var(--space-4);
-    color: var(--ink);
+  h1,
+  h2 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    margin: 0;
   }
-  /* 分頁標籤列（可橫向捲，標籤本身不換行） */
-  .ttab-bar {
-    display: flex;
-    gap: var(--space-1);
-    overflow-x: auto;
-    border-bottom: 1px solid var(--rule);
-    margin-bottom: var(--space-6);
-    scrollbar-width: thin;
+  figure {
+    margin: 0;
   }
-  .ttab {
-    flex: 0 0 auto;
-    background: transparent;
-    border: none;
-    border-bottom: 2px solid transparent;
-    font-family: var(--font-ui);
-    font-size: var(--text-sm);
-    color: var(--ink-soft);
-    padding: var(--space-2) var(--space-3);
-    cursor: pointer;
-    white-space: nowrap;
-  }
-  .ttab.is-active {
-    color: var(--ink);
-    border-bottom-color: var(--thread);
-  }
-  .ttab:hover {
-    color: var(--ink);
-  }
-  /* 無 JS：所有分頁堆疊可讀（優雅降級）。有 JS：一次只顯示一頁。 */
-  .js-tabs .tpanel {
-    display: none;
-  }
-  .js-tabs .tpanel.is-active {
-    display: block;
-  }
-  .tpanel + .tpanel {
-    margin-top: var(--space-8);
-  }
-  .js-tabs .tpanel + .tpanel {
-    margin-top: 0;
-  }
-  /* 概覽 */
-  .qcard-fig {
-    margin: 0 0 var(--space-3);
-  }
-  .qcard {
+  img {
     display: block;
     width: 100%;
-    max-width: 520px;
     height: auto;
-    border: 1px solid var(--rule);
-    border-radius: var(--radius);
+  }
+
+  /* ── 開頭：金葉貼滿上緣，主題名與直答在下 ── */
+  .t-plate {
+    background: var(--black);
+    overflow: hidden;
+  }
+  .t-plate img {
+    height: 104px;
+    object-fit: cover;
+    object-position: 0 0;
+  }
+  .t-head-grid {
+    padding-block: var(--space-3) var(--space-6);
+  }
+  .t-name {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 var(--space-4);
+  }
+  h1 {
+    font-size: var(--text-xl);
+    line-height: 1.3;
+    text-wrap: balance;
+  }
+  h1.short {
+    font-size: var(--text-3xl);
+    line-height: 1.2;
+  }
+  .t-term {
+    font-size: var(--text-md);
+    color: var(--thread);
+    text-decoration-color: currentColor;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 5px;
+  }
+  .t-cap {
+    order: 3;
+    flex-basis: 100%;
   }
   .lede {
-    font-family: var(--font-zh);
-    font-size: var(--text-base);
-    line-height: var(--lh-zh);
-    color: var(--ink);
-    margin: var(--space-4) 0 var(--space-3);
-  }
-  .read-cta {
-    display: inline-block;
-    font-family: var(--font-zh);
+    margin: var(--space-3) 0 0;
     font-size: var(--text-base);
     font-weight: 600;
+    line-height: 1.65;
+  }
+  .points {
+    margin: var(--space-3) 0 0;
+  }
+  .points > div {
+    display: grid;
+    grid-template-columns: 4.1em 1fr;
+    gap: var(--space-3);
+    padding: 10px 0;
+    border-top: 1px solid var(--rule);
+  }
+  .points dt {
+    font-family: var(--font-display);
+    font-size: var(--text-base);
+    line-height: 1.5;
     color: var(--thread);
-    text-decoration: none;
   }
-  .read-cta:hover {
-    text-decoration: underline;
-    text-underline-offset: 3px;
+  .points dd {
+    margin: 0;
+    font-size: var(--text-sm);
+    line-height: 1.68;
   }
-  .rel-strip {
-    margin-top: var(--space-6);
+  .t-note {
+    margin: 0;
     padding-top: var(--space-3);
     border-top: 1px solid var(--rule);
     font-size: var(--text-sm);
+    line-height: 1.68;
+  }
+  .src {
+    margin: var(--space-2) 0 0;
+    font-size: var(--text-sm);
+    line-height: 1.6;
     color: var(--ink-soft);
   }
-  .rel-strip .rel-label {
-    font-family: var(--font-ui);
+  .src a {
+    color: inherit;
   }
-  .rel-strip a {
-    color: var(--ink-soft);
+  .src a:hover {
+    color: var(--thread);
+  }
+  /* 一片貝葉形的按鈕：左端是穿繩孔 */
+  .leaf-btn {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    min-height: 60px;
+    margin-top: var(--space-4);
+    padding: var(--space-3) var(--space-4);
+    background: var(--leaf);
+    border-block: 1px solid var(--ink);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    line-height: 1.5;
     text-decoration: none;
   }
-  .rel-strip a:hover {
-    color: var(--thread);
+  .leaf-btn::before {
+    content: '';
+    flex: none;
+    width: 14px;
+    height: 14px;
+    border: 5px double var(--thread);
+    border-radius: 50%;
+    background: var(--paper);
   }
-  /* 段落分頁 */
-  .tpanel h2 {
-    font-size: var(--text-lg);
-    margin: 0 0 var(--space-4);
-    color: var(--ink);
+  .leaf-btn:hover {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  /* ── 段落 ── */
+  .toc {
+    display: none;
+  }
+  .sec {
+    border-top: 1px solid var(--ink);
+  }
+  .sec {
+    scroll-margin-top: 68px;
+  }
+  .sec:last-child {
+    border-bottom: 1px solid var(--ink);
+  }
+  .sec summary {
+    list-style: none;
+    cursor: pointer;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: var(--space-4);
+    align-items: center;
+    min-height: 52px;
+    padding: 6px 0;
+  }
+  .sec summary::-webkit-details-marker {
+    display: none;
+  }
+  .sec summary::after {
+    content: '';
+    width: 9px;
+    height: 9px;
+    margin-right: 4px;
+    border: solid var(--ink);
+    border-width: 0 1.5px 1.5px 0;
+    transform: translateY(-2px) rotate(45deg);
+  }
+  .sec[open] summary::after {
+    transform: translateY(2px) rotate(225deg);
+  }
+  .sec h2 {
+    font-size: var(--text-base);
+    line-height: 1.5;
+  }
+  .sec h2 span {
+    display: inline-block;
+  }
+  .sec-body {
+    padding-bottom: var(--space-8);
   }
   .explain {
-    color: var(--ink);
-    font-size: var(--size-zh);
-    line-height: var(--lh-zh);
-    margin-bottom: var(--space-3);
+    margin: 0 0 var(--space-4);
+    font-size: var(--text-base);
+    line-height: 1.85;
   }
   .quote {
-    margin: var(--space-4) 0;
-    padding: var(--space-4);
-    background: var(--paper);
-    border-inline-start: 3px solid var(--prov-canonical);
-    border-radius: var(--radius);
+    margin: var(--space-6) -20px 0;
+    padding: var(--space-6) 20px;
+    background: var(--leaf);
   }
   .quote-lead {
-    font-size: var(--text-xs);
-    color: var(--ink-soft);
-    margin-bottom: var(--space-2);
-  }
-  .quote-seg {
     margin-bottom: var(--space-3);
+    font-size: var(--text-sm);
+    color: var(--ink-soft);
+  }
+  .quote-seg + .quote-seg {
+    margin-top: var(--space-4);
   }
   .quote-pali {
-    font-family: var(--font-pali);
-    font-size: var(--size-pali);
-    line-height: var(--lh-pali);
-    font-style: italic;
-    color: var(--ink);
-    margin: 0 0 var(--space-1);
+    margin: 0;
+    overflow-wrap: break-word;
+    font-size: var(--text-md);
+    line-height: 1.6;
   }
   .quote-vern {
-    font-family: var(--font-zh);
-    font-size: var(--size-zh);
-    line-height: var(--lh-zh);
-    color: var(--ink);
-    margin: 0;
+    margin: var(--space-1) 0 0;
+    font-size: var(--text-base);
+    line-height: 1.8;
   }
-  .quote-src {
-    font-size: var(--text-xs);
-    color: var(--ink-soft);
-    margin-top: var(--space-2);
+  .quote .src {
+    margin-top: var(--space-4);
   }
-  .quote-src a {
-    color: var(--ink-soft);
-  }
-  .quote-src a:hover {
-    color: var(--thread);
-  }
-  /* 常見問題分頁 */
-  .faq-item {
-    padding: var(--space-3) 0;
-    border-bottom: 1px solid var(--rule);
+  .faq-item + .faq-item {
+    margin-top: var(--space-6);
   }
   .faq-item h3 {
-    font-family: var(--font-zh);
+    margin: 0 0 var(--space-1);
     font-size: var(--text-base);
-    font-weight: 600;
-    color: var(--ink);
-    margin: 0 0 var(--space-2);
+    line-height: 1.6;
   }
   .faq-item p {
     margin: 0;
-    color: var(--ink-soft);
-    line-height: var(--lh-zh);
+    font-size: var(--text-base);
+    line-height: 1.85;
+  }
+
+  /* ── 結尾 ── */
+  .t-foot {
+    padding: var(--space-6) 20px var(--space-8);
+  }
+  .t-foot-fig {
+    display: none;
+  }
+  .t-foot h2 {
+    font-size: var(--text-lg);
+  }
+  .t-foot ul {
+    list-style: none;
+    margin: var(--space-2) 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: var(--space-4);
+  }
+  .t-foot :global(.share-bar) {
+    margin: var(--space-4) 0 0;
+    padding: var(--space-3) 0 0;
+    background: transparent;
+    border: 0;
+    border-top: 1px solid var(--rule);
+  }
+
+  .t-foot .cord-link {
+    font-size: var(--text-sm);
+    line-height: 1.45;
+  }
+
+  @media (min-width: 768px) {
+    .t-foot .cord-link {
+      font-size: var(--text-base);
+    }
+    .t-plate img {
+      height: auto;
+      aspect-ratio: 1510 / 470;
+      object-position: 0 0;
+    }
+    .t-head-grid {
+      display: grid;
+      grid-template-columns: 5fr 8fr;
+      column-gap: var(--space-12);
+      padding-block: var(--space-8) var(--space-12);
+    }
+    .t-name {
+      display: block;
+    }
+    h1 {
+      font-size: var(--text-title);
+    }
+    h1.short {
+      font-size: var(--text-display);
+      line-height: 1.1;
+    }
+    .t-term {
+      display: inline-block;
+      margin-top: var(--space-4);
+      font-size: var(--text-lg);
+    }
+    .t-cap {
+      margin-top: var(--space-8);
+      max-width: 22em;
+    }
+    .lede {
+      margin-top: var(--space-2);
+      font-size: var(--text-lg);
+      line-height: 1.6;
+    }
+    .points {
+      margin-top: var(--space-6);
+    }
+    .points > div {
+      grid-template-columns: 6em 1fr;
+      gap: var(--space-6);
+      padding: var(--space-4) 0;
+    }
+    .points dt {
+      font-size: var(--text-lg);
+      line-height: 1.35;
+    }
+    .points dd,
+    .t-note {
+      font-size: var(--text-base);
+      line-height: 1.75;
+    }
+    .leaf-btn {
+      display: inline-flex;
+      margin-top: var(--space-6);
+      padding-inline: var(--space-6) var(--space-8);
+      font-size: var(--text-base);
+    }
+    .t-body {
+      padding-bottom: var(--space-16);
+    }
+    .sec h2 {
+      font-size: var(--text-lg);
+      line-height: 1.35;
+      text-wrap: balance;
+    }
+    .sec summary {
+      padding: var(--space-3) 0;
+    }
+    .sec-body {
+      padding-bottom: var(--space-12);
+    }
+    .explain,
+    .faq-item {
+      max-width: 38em;
+    }
+    /* 對位：左巴利、右白話，逐句同一列 */
+    .quote {
+      margin: var(--space-8) 0 0;
+      padding: var(--space-8);
+    }
+    .quote-seg {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      column-gap: var(--space-8);
+    }
+    .quote-seg + .quote-seg {
+      margin-top: 0;
+      padding-top: var(--space-4);
+    }
+    .quote-seg:not(:last-of-type) {
+      padding-bottom: var(--space-4);
+      border-bottom: 1px solid color-mix(in oklch, var(--ink) 18%, transparent);
+    }
+    .quote-pali {
+      line-height: 1.55;
+    }
+    .quote-vern {
+      margin: 0;
+      padding-left: var(--space-8);
+      border-left: 2px solid var(--thread);
+    }
+    .t-foot.has-plate {
+      display: grid;
+      grid-template-columns: 7fr 5fr;
+      gap: var(--space-12);
+      align-items: end;
+      padding: 0 40px var(--space-16) 0;
+    }
+    .t-foot {
+      max-width: 1360px;
+      margin-inline: auto;
+      padding: 0 40px var(--space-16);
+    }
+    .has-plate.t-foot {
+      max-width: none;
+    }
+    .t-foot-fig {
+      display: block;
+    }
+    .t-foot-fig img {
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .t-foot-fig :global(.plate-cap) {
+      padding: var(--space-3) 0 0 40px;
+    }
+    .t-foot h2 {
+      font-size: var(--text-title);
+    }
+    .t-foot ul {
+      grid-template-columns: 1fr;
+      margin-top: var(--space-4);
+    }
+    .t-foot li {
+      border-top: 1px solid var(--rule);
+      padding: 6px 0;
+    }
+  }
+  @media (min-width: 1100px) {
+    .t-body {
+      display: grid;
+      grid-template-columns: 230px minmax(0, 1fr);
+      column-gap: var(--space-16);
+      padding-bottom: var(--space-24);
+    }
+    .sec h2 {
+      font-size: var(--text-title);
+      line-height: 1.3;
+    }
+    .sec summary {
+      padding: var(--space-6) 0 var(--space-4);
+    }
+    .toc {
+      display: block;
+      position: sticky;
+      top: 88px;
+      align-self: start;
+      border-top: 1px solid var(--ink);
+      font-family: var(--font-zh);
+    }
+    .toc a {
+      display: block;
+      padding: 9px 0;
+      border-bottom: 1px solid var(--rule);
+      font-size: var(--text-sm);
+      line-height: 1.5;
+      text-decoration: none;
+    }
+    .toc a:hover {
+      color: var(--thread);
+    }
   }
 </style>

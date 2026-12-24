@@ -9,6 +9,8 @@
       （components/{study,search} 兩檔為 React island 遷移期凍結，禁再擴充）
    配色：OKLCH（感知均勻；暖=正典 / 冷=AI，色溫即信任層級）。
    字級：離散階梯，**最小 15px、內文 20px、巴利 23px**（夠大、好讀）。參考 yao.care 字級下限精神。
+   2026-12 改版（館藏圖錄方向）：頁面底改近白，--leaf（貝葉色，取自館藏照片底色）只給經文用，
+   --thread 取自貝葉穿繩孔外圈的硃色。暖=正典／冷=AI 的語意不變。
    淺色為主題，深色為 [data-theme="dark"]。元件一律引用本檔 token，勿散落硬值。
    ============================================================================ */
 
@@ -37,14 +39,24 @@
   --measure-pali: 62ch;
 
   /* ── 配色（OKLCH，淺色，主）。每值有語意職責，不可挪用 ── */
-  --paper:      oklch(0.908 0.028 86.6);   /* 正典經文閱讀面（骨色偏赭） */
-  --surface:    oklch(0.953 0.017 88.0);   /* chrome / 卡片面（亮一階） */
-  --ink:        oklch(0.272 0.009 67.4);   /* 正典墨色（暖黑帶赭褐） */
-  --ink-soft:   oklch(0.504 0.020 76.0);   /* 次級文字 */
-  --thread:     oklch(0.589 0.123 62.1);   /* 燒灼藏紅：唯一焦點/對齊強調，僅 active 綁定 */
-  --margin:     oklch(0.518 0.016 213.2);  /* L2「鉛筆」冷灰（冷於 ink；溫度差=語意） */
-  --margin-bg:  oklch(0.928 0.006 128.5);  /* L2 極淡冷底 */
-  --rule:       oklch(0.856 0.031 88.4);   /* 分隔線 */
+  --paper:      oklch(0.976 0.004 80.0);   /* 頁面底（近白，微暖） */
+  --surface:    oklch(0.995 0.001 80.0);   /* chrome / 卡片面（亮一階） */
+  --ink:        oklch(0.245 0.012 50.0);   /* 正典墨色（暖黑帶赭褐） */
+  --ink-soft:   oklch(0.435 0.014 60.0);   /* 次級文字 */
+  --thread:     oklch(0.500 0.150 32.0);   /* 硃色：唯一強調色（穿繩孔、焦點、連結記號） */
+  --margin:     oklch(0.480 0.018 220.0);  /* L2「鉛筆」冷灰（冷於 ink；溫度差=語意） */
+  --margin-bg:  oklch(0.950 0.006 220.0);  /* L2 極淡冷底 */
+  --rule:       oklch(0.850 0.010 70.0);   /* 分隔線 */
+  --leaf:       oklch(0.928 0.017 76.1);   /* 貝葉色：只有經文（巴利＋白話）用這個底 */
+  --plate:      oklch(0.757 0.008 293.9);  /* 首頁寫本照片的攝影背景灰，照片外緣用它接色 */
+  --plate-ink:  oklch(0.220 0.012 50.0);   /* 寫在攝影背景灰上的字（不隨深色主題變） */
+  --night:      oklch(0.205 0.014 35.0);   /* 深底段落與頁尾 */
+  --on-night:   oklch(0.940 0.012 80.0);
+  --on-night-soft: oklch(0.790 0.014 75.0);
+  --night-rule: oklch(0.380 0.020 40.0);
+  --night-thread: oklch(0.740 0.120 42.0); /* 深底上的硃色 */
+  --white:      oklch(1 0 0);              /* 去背石碑照片的底 */
+  --black:      oklch(0 0 0);              /* 金葉、圓雕照片的底 */
   --draft:      oklch(0.598 0.101 86.6);   /* 未校稿標記（暗芥黃） */
 
   /* ── 四級出處（CONTEXT §3 / J-6）。canonical 無徽章；其餘各有記號 ── */
@@ -59,15 +71,22 @@
   --shadow-drawer: -8px 0 24px oklch(0 0 0 / 0.15); /* 側抽屜（原 rgba(0,0,0,.15)） */
 
   /* ── 字體（DESIGN §3.3）。全開源、可自架 ── */
+  --font-display: "GenWanMin2 TW", "Gentium Plus", "Noto Serif TC", serif; /* 標題用，自架子集見 global.css */
   --font-pali:  "Gentium Plus", serif;
-  --font-zh:    "Noto Serif TC", "Source Han Serif TC", "Noto Serif CJK TC", serif;
+  --font-zh:    "Pali Inline", "Noto Serif TC", "Source Han Serif TC", "Noto Serif CJK TC", serif;
   --font-ui:    "Noto Sans TC", "Inter", sans-serif;
   --font-data:  "IBM Plex Mono", monospace;
 
   /* ── 間距 / 圓角 ── */
   --space-1: 4px;  --space-2: 8px;  --space-3: 12px;
   --space-4: 16px; --space-6: 24px; --space-8: 32px;
-  --radius: 4px;
+  --space-12: 48px; --space-16: 64px; --space-24: 96px;
+  --radius: 0;
+
+  /* ── 大標階梯（隨寬度縮放，下限仍在 rem 階梯內） ── */
+  --text-display: clamp(3.5rem, 2.4rem + 4.6vw, 7rem);
+  --text-title:   clamp(2rem, 1.6rem + 1.6vw, 3.25rem);
+  --text-specimen: clamp(3.25rem, 1rem + 9vw, 9.5rem);
 
   /* ── 動態（DESIGN §6）。少即是多 ── */
   --motion-bind:    120ms ease;
@@ -79,14 +98,17 @@
 
 /* ── 深色「夜誦」（DESIGN §3.2），次要變體 ── */
 [data-theme="dark"] {
-  --paper:      oklch(0.220 0.008 285.7);
-  --surface:    oklch(0.256 0.011 293.2);
+  --paper:      oklch(0.215 0.008 60.0);
+  --surface:    oklch(0.250 0.010 60.0);
   --ink:        oklch(0.914 0.020 87.5);
-  --ink-soft:   oklch(0.692 0.023 83.3);
-  --thread:     oklch(0.715 0.132 68.6);
+  --ink-soft:   oklch(0.760 0.020 80.0);
+  --thread:     oklch(0.740 0.120 42.0);
   --margin:     oklch(0.660 0.013 223.6);
   --margin-bg:  oklch(0.298 0.007 229.1);
-  --rule:       oklch(0.337 0.014 89.9);
+  --rule:       oklch(0.370 0.012 70.0);
+  --leaf:       oklch(0.300 0.026 72.0);
+  --on-thread:  oklch(0.180 0.012 35.0);
+  --night:      oklch(0.165 0.012 35.0);
   --draft:      oklch(0.724 0.110 88.6);
 
   --prov-canonical:    var(--ink);

@@ -1,11 +1,17 @@
 ---
+// 首頁（2026-12 改版：館藏圖錄方向）。
+// 順序：寫本＋站名 → 問題 → 今日一句 → 巴利／漢譯並列 → 早期佛典的世界 → 字典與搜尋。
 import Base from '../layouts/Base.astro';
+import Plate from '../components/Plate.astro';
+import ImageCredits from '../components/ImageCredits.astro';
 import { getStrings } from '../i18n';
 const t = getStrings(Astro.currentLocale);
-import { listSuttas, listTopics } from '../lib/data';
-import { pickTopics, HOME_FEATURED_QUESTIONS } from '../lib/questionMap';
-import DailyVerseCard from '../components/DailyVerseCard.astro';
+import { listSuttas, listTopics, getLexicon } from '../lib/data';
+import { pickTopics, HOME_FEATURED_QUESTIONS, QUESTION_CATEGORIES } from '../lib/questionMap';
 import { todaysVerse } from '../lib/dailyVerse';
+import { heritage } from '../content-data/heritage.zh-Hant';
+import { glossary } from '../content-data/glossary.zh-Hant';
+import { sections as worldSections } from '../content-data/world.zh-Hant';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const url = (p: string) => `${base}${p.endsWith('/') ? p : `${p}/`}` || '/';
@@ -13,215 +19,766 @@ const suttas = listSuttas();
 const daily = todaysVerse();
 // 精選一部代表經作為閱讀入口示範（SITE_IA §4）
 const featured = suttas.find((s) => s.reviewed && !s.isPreview) ?? suttas[0];
-// 問題入口：跨類精選常見佛法問題，第一屏就以「提問」承接使用者與 AI（AEO/GEO）
-const askQuestions = pickTopics(listTopics(), HOME_FEATURED_QUESTIONS);
-// 首頁收斂為單一目標（一個問題／一部經）；常見問題（FAQ）與其 FAQPage schema 移至 /about。
+
+// 問題入口：精選題目依問題地圖的分類分組；生活類放第一組（站的主線是當下的苦）。
+const picked = pickTopics(listTopics(), HOME_FEATURED_QUESTIONS);
+const askGroups = ['life', 'practice', 'doctrine', 'people']
+  .map((id) => QUESTION_CATEGORIES.find((c) => c.id === id)!)
+  .map((c) => ({ id: c.id, zh: c.zh, items: picked.filter((tp) => c.slugs.includes(tp.slug)) }))
+  .filter((g) => g.items.length > 0);
+
+// 字典示範詞：四念處的「念處」。詞形、次數直接讀詞典資料。
+const lex = getLexicon();
+const SPECIMEN = 'satipatthana';
+const specimen = lex[SPECIMEN];
+const specimenZh = glossary.find((g) => g.key === SPECIMEN)?.zh;
+// 只列詞條原形與要詞完全相同的：折疊鍵會撞字（sati 詞條目前是比丘名 sāti、vedana 是形容詞），連過去會是別的詞。
+const terms = glossary.filter((g) => g.key !== SPECIMEN && lex[g.key]?.lemma === g.pali).slice(0, 8);
+const { leafBook, leafSingle, slab, agamaScroll, jetavana } = heritage;
 ---
 
-<Base title={undefined}>
+<Base title={undefined} wide={true}>
   <section class="hero">
-    <h1 class="hero-title">{t.site.name}</h1>
-    <p class="hero-value">{t.home.valueLine}</p>
-    <p class="hero-tagline calm-note">{t.site.tagline}</p>
-    <p class="unofficial calm-note">
-      {t.site.unofficial}・<a href={url('/about')}>{t.nav.about}</a>
-    </p>
+    <figure class="hero-fig">
+      <picture>
+        <source media="(min-width: 768px)" srcset="/img/heritage/leaf-book-1280.webp 1280w, /img/heritage/leaf-book-2000.webp 2000w" sizes="100vw" width="2000" height="1235" />
+        <img src="/img/heritage/leaf-book-m.webp" width="860" height="1377" alt={leafBook.alt} fetchpriority="high" />
+      </picture>
+      <div class="hero-text">
+        <h1>{t.site.name}</h1>
+        <p class="hero-value">{t.home.valueLine}</p>
+        <p class="hero-tagline">{t.site.tagline}</p>
+      </div>
+    </figure>
+    <div class="frame hero-foot">
+      <Plate image={leafBook} />
+      <p class="unofficial">{t.site.unofficial}・<a href={url('/about')}>{t.nav.about}</a></p>
+    </div>
   </section>
 
   {
-    askQuestions.length > 0 && (
-      <section class="ask" aria-labelledby="ask-h">
-        <h2 id="ask-h" class="ask-h">{t.home.askTitle}</h2>
-        <ul class="ask-list">
-          {askQuestions.map((tp) => (
-            <li>
-              <a href={url(`/topics/${tp.slug}`)}>{tp.zh.question}</a>
-            </li>
+    askGroups.length > 0 && (
+      <section class="ask frame" aria-labelledby="ask-h">
+        <div class="ask-head">
+          <h2 id="ask-h">{t.home.askTitle}</h2>
+          <a class="cord-link ask-more" href={url('/topics')}>{t.home.askMore}</a>
+        </div>
+        <div class="ask-groups" data-ask>
+          {askGroups.map((g) => (
+            <details class="ask-group" open>
+              <summary>{g.zh}</summary>
+              <ul>
+                {g.items.map((tp) => (
+                  <li><a href={url(`/topics/${tp.slug}`)}>{tp.zh.question}</a></li>
+                ))}
+              </ul>
+            </details>
           ))}
-        </ul>
-        <a class="ask-more" href={url('/topics')}>
-          {t.home.askMore} →
-        </a>
+        </div>
+        {/* 手機只先展開第一組；放在清單後立刻執行，畫面不會跳 */}
+        <script is:inline>
+          if (matchMedia('(max-width: 767px)').matches) {
+            document.querySelectorAll('[data-ask] details').forEach(function (d, i) { if (i > 0) d.open = false; });
+          }
+        </script>
       </section>
     )
   }
 
   {
     daily && (
-      <DailyVerseCard
-        verse={daily}
-        base={base}
-        label={t.daily.homeCardLabel}
-        sourceLabel={t.daily.sourceLabel}
-        readMore={t.daily.readMore}
-      />
-    )
-  }
-
-  <p class="tools-label calm-note">{t.home.toolsLabel}</p>
-  <nav class="entries" aria-label="主要入口">
-    <a class="entry" href={url('/browse')}>
-      <span class="entry-label">{t.home.browseCollection}</span>
-      <span class="entry-sub calm-note">{t.browse.collectionMN}</span>
-    </a>
-    <a class="entry" href={url('/search')}>
-      <span class="entry-label">{t.home.searchEntry}</span>
-    </a>
-    <a class="entry" href={url('/lexicon')}>
-      <span class="entry-label">{t.home.lexiconEntry}</span>
-    </a>
-    <a class="entry" href={url('/world')}>
-      <span class="entry-label">{t.home.worldEntry}</span>
-    </a>
-    <a class="entry" href={url('/nikaya')}>
-      <span class="entry-label">{t.nav.nikaya}</span>
-    </a>
-  </nav>
-
-  {
-    featured && (
-      <section class="featured">
-        <span class="featured-label calm-note">{t.home.featuredLabel}</span>
-        <a class="featured-link" href={url(`/read/${featured.id}`)}>
-          <span lang="pi" class="featured-pali">
-            {featured.title_pali}
-          </span>
-          <span class="featured-zh">{featured.title_zh}</span>
-        </a>
+      <section class="verse" aria-labelledby="verse-h">
+        <figure class="verse-leaf">
+          <picture>
+            <source media="(min-width: 768px)" srcset={leafSingle.src} width={leafSingle.width} height={leafSingle.height} />
+            <img src="/img/heritage/leaf-single-m.webp" width="900" height="288" alt={leafSingle.alt} loading="lazy" decoding="async" />
+          </picture>
+        </figure>
+        <div class="verse-body">
+          <h2 id="verse-h" class="verse-h">
+            <a href={url('/daily')}>{t.daily.homeCardLabel}</a>
+            <span>{daily.kicker}</span>
+          </h2>
+          <p class="verse-pali" lang="pi">{daily.pali}</p>
+          <div class="verse-zh">
+            <p>{daily.zh}</p>
+            <p class="verse-src">
+              {t.daily.sourceLabel}　<a href={`${base}${daily.href}`}>《{daily.title_zh}》{daily.collection_zh}｜{daily.segment_id}</a>
+            </p>
+            <a class="cord-link" href={`${base}${daily.href}`}>{t.daily.readMore}</a>
+          </div>
+        </div>
+        <div class="verse-cap"><Plate image={leafSingle} /></div>
       </section>
     )
   }
+
+  <section class="duo" aria-label="巴利原典與漢譯阿含">
+    <div class="frame duo-grid">
+      <figure class="duo-fig duo-pali">
+        <img src={slab.src} width={slab.width} height={slab.height} alt={slab.alt} loading="lazy" decoding="async" />
+      </figure>
+      <div class="duo-text duo-text-pali">
+        <h2><a href={url('/browse')}>{t.home.browseCollection}</a></h2>
+        <figure class="duo-cap"><Plate image={slab} /></figure>
+      </div>
+      <figure class="duo-fig duo-agama">
+        <img src={agamaScroll.src} width={agamaScroll.width} height={agamaScroll.height} alt={agamaScroll.alt} loading="lazy" decoding="async" />
+      </figure>
+      <div class="duo-text duo-text-agama">
+        <h2><a href={url('/agama')}>{t.nav.agama}</a></h2>
+        <figure class="duo-cap"><Plate image={agamaScroll} /></figure>
+      </div>
+      <p class="duo-note">《中阿含經》與巴利《中部尼柯耶》是同源異流的兩個古代傳本，多數經有段落級對應。</p>
+      <div class="duo-links">
+        {
+          featured && (
+            <p>
+              {t.home.featuredLabel}　<a href={url(`/read/${featured.id}`)}><span lang="pi">{featured.title_pali}</span> {featured.title_zh}</a>
+            </p>
+          )
+        }
+        <a class="cord-link" href={url('/nikaya')}>{t.nav.nikaya}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="world" aria-labelledby="world-h">
+    <div class="frame world-grid">
+      <figure class="world-fig">
+        <img src={jetavana.src} width={jetavana.width} height={jetavana.height} alt={jetavana.alt} loading="lazy" decoding="async" />
+      </figure>
+      <div class="world-text">
+        <h2 id="world-h"><a href={url('/world')}>{t.home.worldEntry}</a></h2>
+        <p>{t.world.intro}</p>
+        <ul>{worldSections.map((s) => <li>{s.title}</li>)}</ul>
+        <figure class="world-cap"><Plate image={jetavana} /></figure>
+      </div>
+    </div>
+  </section>
+
+  {
+    specimen && (
+      <section class="lexi frame" aria-labelledby="lexi-h">
+        <a class="specimen" href={url(`/lexicon/${SPECIMEN}`)}>
+          <span class="specimen-word" lang="pi">{specimen.lemma}</span>
+          <span class="specimen-meta">
+            <b>{specimenZh}</b>
+            <span lang="pi">{specimen.forms.join('　')}</span>
+            <span>{t.lexicon.occurrenceCount(specimen.occurrences.length)}</span>
+          </span>
+        </a>
+        <div class="lexi-side">
+          <h2 id="lexi-h"><a href={url('/lexicon')}>{t.home.lexiconEntry}</a></h2>
+          <ul class="terms">
+            {terms.map((g) => (
+              <li><a href={url(`/lexicon/${g.key}`)}><span lang="pi">{g.pali}</span>{g.zh}</a></li>
+            ))}
+          </ul>
+          <a class="cord-link" href={url('/search')}>{t.home.searchEntry}</a>
+        </div>
+      </section>
+    )
+  }
+
+  <div class="frame"><ImageCredits images={[leafBook, leafSingle, slab, agamaScroll, jetavana]} /></div>
 </Base>
 
 <style>
-  .hero {
-    margin: var(--space-8) 0 var(--space-6);
+  h1,
+  h2 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    margin: 0;
   }
-  .hero-title {
-    font-size: var(--size-title);
-    margin: 0 0 var(--space-2);
+  h2 {
+    font-size: var(--text-title);
+    line-height: 1.25;
+  }
+  h2 a {
+    text-decoration: none;
+  }
+  h2 a:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+    text-decoration-color: currentColor;
+  }
+  figure {
+    margin: 0;
+  }
+  img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* ── 寫本＋站名：字寫在照片上方原本就空著的背景 ── */
+  .hero-fig {
+    position: relative;
+    background: var(--plate);
+    overflow: hidden;
+  }
+  .hero-fig img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    object-position: 0 0;
+  }
+  .hero-text {
+    position: absolute;
+    inset: 0 0 auto;
+    padding: 22px 20px 0;
+    color: var(--plate-ink);
+  }
+  .hero-text h1 {
+    font-size: var(--text-display);
+    line-height: 1.1;
+    letter-spacing: 0.02em;
+    color: inherit;
   }
   .hero-value {
-    font-family: var(--font-zh);
-    font-size: var(--text-md);
-    color: var(--ink);
-    line-height: var(--lh-zh);
-    margin: 0 0 var(--space-2);
+    margin: var(--space-3) 0 0;
+    font-size: var(--text-base);
+    line-height: 1.55;
   }
   .hero-tagline {
-    margin: 0 0 var(--space-3);
-  }
-  .ask {
-    margin: var(--space-6) 0;
-  }
-  .ask-h {
-    font-size: var(--text-base);
-    margin: 0 0 var(--space-3);
-  }
-  .ask-list {
-    list-style: none;
-    padding: 0;
-    margin: 0 0 var(--space-3);
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: var(--space-2) var(--space-4);
-  }
-  .ask-list a {
-    display: block;
-    padding: var(--space-2) 0;
-    font-family: var(--font-zh);
+    display: none; /* 手機的這句在頁尾 */
+    margin: var(--space-1) 0 0;
     font-size: var(--text-sm);
-    color: var(--ink);
-    text-decoration: none;
-    border-bottom: 1px solid var(--rule);
+    line-height: 1.55;
   }
-  .ask-list a:hover {
+  .hero-foot {
+    padding-block: var(--space-3) 0;
+  }
+  .unofficial {
+    display: none; /* 手機的這句在頁尾 */
+    margin: 0;
+    font-size: var(--text-sm);
+    line-height: 1.6;
+    color: var(--ink-soft);
+  }
+  @media (min-width: 768px) {
+    .hero-fig img {
+      height: auto;
+      aspect-ratio: 2000 / 1235;
+    }
+    .hero-text {
+      padding: clamp(24px, 4.4vw, 76px) 0 0 clamp(40px, calc(50vw - 640px), 88px);
+      width: 52%;
+    }
+    .hero-text h1 {
+      font-size: min(7.6vw, 7rem);
+      white-space: nowrap;
+    }
+    .hero-value {
+      font-size: clamp(1.25rem, 0.8rem + 1vw, 1.75rem);
+      margin-top: var(--space-3);
+    }
+    .hero-foot {
+      display: flex;
+      justify-content: space-between;
+      gap: var(--space-8);
+    }
+    .unofficial {
+      display: block;
+      flex: none;
+    }
+  }
+  @media (min-width: 1024px) {
+    .hero-tagline {
+      display: block;
+    }
+  }
+  @media (min-width: 1200px) {
+    .hero-fig img {
+      aspect-ratio: 1440 / 800;
+      object-position: 50% 0;
+    }
+  }
+
+  /* ── 問題 ── */
+  .ask {
+    padding-block: var(--space-6) var(--space-8);
+  }
+  .ask-group summary {
+    list-style: none;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 52px;
+    border-top: 1px solid var(--ink);
+    font-size: var(--text-sm);
+    font-weight: 600;
     color: var(--thread);
   }
-  .ask-more {
-    font-family: var(--font-ui);
-    font-size: var(--text-sm);
-    text-decoration: none;
+  .ask-group summary::-webkit-details-marker {
+    display: none;
   }
-  .tools-label {
-    margin: var(--space-8) 0 var(--space-2);
+  .ask-group summary::after {
+    content: '';
+    width: 9px;
+    height: 9px;
+    margin-right: 4px;
+    border: solid var(--ink);
+    border-width: 0 1.5px 1.5px 0;
+    transform: translateY(-2px) rotate(45deg);
   }
-  .entries {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: var(--space-3);
-    margin: 0 0 var(--space-6);
+  .ask-group[open] summary::after {
+    transform: translateY(2px) rotate(225deg);
   }
-  .entry {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-1);
-    padding: var(--space-4);
-    background: var(--surface);
-    border: 1px solid var(--rule);
-    border-radius: var(--radius);
-    text-decoration: none;
+  .ask-group ul {
+    list-style: none;
+    margin: 0;
+    padding: 0 0 var(--space-2);
   }
-  .entry:hover {
-    border-color: var(--thread);
-  }
-  .entry-label {
-    font-family: var(--font-ui);
-    color: var(--ink);
-    font-size: var(--text-sm);
-  }
-  .faq {
-    margin-top: var(--space-8);
-    padding-top: var(--space-4);
+  .ask-group li + li {
     border-top: 1px solid var(--rule);
   }
-  .faq h2 {
-    font-size: var(--text-base);
-    margin-bottom: var(--space-3);
-  }
-  .faq-item {
-    border-bottom: 1px solid var(--rule);
-    padding: var(--space-2) 0;
-  }
-  .faq-item summary {
-    cursor: pointer;
-    font-family: var(--font-ui);
-    color: var(--ink);
-    font-size: var(--text-sm);
-  }
-  .faq-item p {
-    color: var(--ink-soft);
-    margin: var(--space-2) 0 0;
-    line-height: var(--lh-zh);
-  }
-  .featured {
-    margin-top: var(--space-8);
-    padding-top: var(--space-4);
-    border-top: 1px solid var(--rule);
-  }
-  .featured-label {
+  .ask-group li a {
     display: block;
+    padding: 9px 0;
+    font-size: var(--text-base);
+    line-height: 1.5;
+    text-decoration: none;
+    text-wrap: pretty;
+  }
+  .ask-group li a:hover {
+    color: var(--thread);
+  }
+  .ask-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: var(--space-4);
     margin-bottom: var(--space-2);
   }
-  .featured-link {
+  .ask-more {
+    font-size: var(--text-sm);
+  }
+  @media (min-width: 768px) {
+    .ask {
+      padding-block: var(--space-16);
+    }
+    .ask-head {
+      align-items: baseline;
+      margin-bottom: var(--space-8);
+    }
+    /* 生活類一欄到底；禪修、教義疊在右欄，兩欄等高 */
+    .ask-groups {
+      display: grid;
+      grid-template-columns: 7fr 5fr;
+      column-gap: var(--space-16);
+      align-items: start;
+    }
+    .ask-group:first-child {
+      grid-row: 1 / span 3;
+    }
+    .ask-group summary {
+      min-height: 0;
+      padding: 14px 0 6px;
+      pointer-events: none;
+    }
+    .ask-group summary::after {
+      display: none;
+    }
+    .ask-group li a {
+      padding: 12px 0;
+      font-size: clamp(1.25rem, 1rem + 0.5vw, 1.5rem);
+    }
+    .ask-group + .ask-group ul {
+      padding-bottom: var(--space-6);
+    }
+  }
+  @media (min-width: 1200px) {
+    .ask-group:first-child li a {
+      padding: 17px 0;
+      font-size: 1.75rem;
+    }
+  }
+
+  /* ── 今日一句：底色取自照片，繩從葉片右邊的孔往下穿過經文 ── */
+  .verse {
+    background: var(--leaf);
+    padding-block: 0 var(--space-6);
+  }
+  .verse-leaf img {
+    width: 100%;
+  }
+  .verse-body {
+    padding: var(--space-4) 20px 0;
+  }
+  .verse-h {
     display: flex;
+    flex-wrap: wrap;
     align-items: baseline;
-    gap: var(--space-3);
-    text-decoration: none;
+    gap: var(--space-1) var(--space-4);
+    font-size: var(--text-title);
   }
-  .featured-pali {
-    font-size: var(--text-md);
-    color: var(--ink);
-  }
-  .featured-zh {
+  .verse-h span {
+    font-family: var(--font-zh);
+    font-size: var(--text-sm);
     color: var(--ink-soft);
   }
-  @media (max-width: 640px) {
-    .entries {
-      grid-template-columns: 1fr;
+  .verse-pali {
+    margin: var(--space-4) 0 0;
+    font-size: var(--text-md);
+    line-height: 1.55;
+    text-wrap: pretty;
+  }
+  .verse-zh > p:first-child {
+    margin: var(--space-3) 0 0;
+    font-size: var(--text-base);
+    line-height: 1.8;
+  }
+  .verse-src {
+    margin: var(--space-3) 0 var(--space-1);
+    font-size: var(--text-sm);
+    line-height: 1.6;
+    color: var(--ink-soft);
+  }
+  .verse-src a {
+    color: inherit;
+  }
+  .verse-cap {
+    display: none; /* 手機省略，圖片出處裡有 */
+  }
+  @media (min-width: 768px) {
+    .verse {
+      --verse-pad: clamp(40px, calc(50vw - 640px), 80px);
+      padding-block: var(--space-4) var(--space-12);
     }
-    .ask-list {
-      grid-template-columns: 1fr;
+    .verse-leaf,
+    .verse-body,
+    .verse-cap {
+      width: 100%;
+      max-width: 1440px;
+      margin-inline: auto;
+    }
+    .verse-body {
+      /* 右孔中心在照片寬度的 67.7% */
+      display: grid;
+      grid-template-columns: 67.7% 1fr;
+      grid-template-rows: auto 1fr;
+      position: relative;
+      padding: 0;
+    }
+    .verse-body::before {
+      content: '';
+      position: absolute;
+      left: 67.7%;
+      top: calc(-1 * var(--leaf-drop, 9.6vw));
+      bottom: 0;
+      width: 3px;
+      margin-left: -1.5px;
+      background: repeating-linear-gradient(-32deg, var(--thread) 0 5px, var(--ink) 5px 7px);
+    }
+    .verse-h {
+      grid-column: 1;
+      padding-left: var(--verse-pad);
+    }
+    .verse-pali {
+      grid-column: 1;
+      padding: 0 var(--space-12) 0 var(--verse-pad);
+      font-size: clamp(1.625rem, 0.7rem + 2.1vw, 2.75rem);
+      line-height: 1.42;
+    }
+    .verse-zh {
+      grid-column: 2;
+      grid-row: 1 / span 2;
+      padding: 0 var(--verse-pad) var(--space-4) var(--space-8);
+    }
+    .verse-zh > p:first-child {
+      margin-top: var(--space-2);
+      font-size: clamp(1.25rem, 0.9rem + 0.7vw, 1.5rem);
+      line-height: 1.85;
+    }
+    .verse-cap {
+      display: block;
+      padding: var(--space-6) var(--verse-pad) 0;
+    }
+  }
+  @media (min-width: 1440px) {
+    .verse-body {
+      --leaf-drop: 138px;
+    }
+  }
+
+  /* ── 巴利／漢譯並列：兩種載體立在同一條線上，手機也並排 ── */
+  .duo {
+    background: var(--surface);
+    padding-block: var(--space-8) var(--space-6);
+  }
+  .duo-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 14px;
+  }
+  .duo-fig {
+    grid-row: 1;
+    display: flex;
+    align-items: flex-end;
+    border-bottom: 1px solid var(--ink);
+    background: var(--white);
+  }
+  .duo-fig img {
+    width: 100%;
+    aspect-ratio: 5 / 6;
+    object-fit: cover;
+  }
+  .duo-agama img {
+    object-position: 82% 0;
+  }
+  .duo-text {
+    grid-row: 2;
+    padding-top: var(--space-3);
+  }
+  .duo-text h2 {
+    font-size: var(--text-lg);
+  }
+  .duo-cap {
+    margin-top: var(--space-1);
+  }
+  .duo-note,
+  .duo-links {
+    grid-column: 1 / -1;
+  }
+  .duo-note {
+    margin: var(--space-4) 0 0;
+    padding-top: var(--space-3);
+    border-top: 1px solid var(--rule);
+    font-size: var(--text-base);
+    line-height: 1.7;
+  }
+  .duo-links p {
+    margin: var(--space-2) 0 0;
+    font-size: var(--text-sm);
+    line-height: 1.7;
+  }
+  .duo-links [lang='pi'] {
+    font-size: var(--text-base);
+  }
+  @media (min-width: 768px) {
+    .duo {
+      padding-block: var(--space-16);
+    }
+    .duo-grid {
+      column-gap: var(--space-12);
+    }
+    .duo-fig img {
+      aspect-ratio: auto;
+    }
+    .duo-text {
+      padding-top: var(--space-4);
+    }
+    .duo-text h2 {
+      font-size: var(--text-title);
+    }
+    .duo-note,
+    .duo-links {
+      margin-top: var(--space-6);
+      padding-top: var(--space-4);
+      border-top: 1px solid var(--rule);
+    }
+    .duo-note {
+      grid-column: 2;
+      grid-row: 3;
+    }
+    .duo-links {
+      grid-column: 1;
+      grid-row: 3;
+    }
+    .duo-links p {
+      margin: 0;
+      font-size: var(--text-base);
+    }
+  }
+
+  /* ── 早期佛典的世界 ── */
+  .world {
+    background: var(--night);
+    color: var(--on-night);
+  }
+  .world h2,
+  .world h2 a {
+    color: inherit;
+  }
+  .world-grid {
+    padding-block: var(--space-6);
+  }
+  .world-fig img {
+    width: 250px;
+    margin-inline: auto;
+    clip-path: ellipse(49.2% 49.2%);
+  }
+  .world-text p {
+    margin: var(--space-2) 0 0;
+    line-height: 1.7;
+  }
+  .world-text h2 {
+    margin-top: var(--space-4);
+  }
+  .world-text ul {
+    list-style: none;
+    display: none; /* 手機省略，四類在下一頁 */
+    flex-wrap: wrap;
+    gap: var(--space-1) var(--space-6);
+    margin: var(--space-3) 0 0;
+    padding: 0;
+    color: var(--night-thread);
+  }
+  .world-cap {
+    margin-top: var(--space-3);
+  }
+  .world-cap :global(.plate-cap) {
+    color: var(--on-night-soft);
+  }
+  @media (min-width: 768px) {
+    .world-grid {
+      display: grid;
+      grid-template-columns: 5fr 7fr;
+      align-items: center;
+      gap: var(--space-12);
+      padding-block: var(--space-12);
+    }
+    .world-fig {
+      order: 2;
+    }
+    .world-fig img {
+      width: 100%;
+      max-width: 720px;
+      margin-right: 0;
+    }
+    .world-text h2 {
+      margin-top: 0;
+    }
+    .world-text p {
+      margin-top: var(--space-6);
+    }
+    .world-text ul {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      margin-top: var(--space-6);
+      font-size: var(--text-md);
+    }
+    .world-cap {
+      margin-top: var(--space-12);
+      padding-top: var(--space-4);
+      border-top: 1px solid var(--night-rule);
+    }
+  }
+
+  /* ── 字典：一個詞放到最大 ── */
+  .lexi {
+    padding-block: var(--space-6) var(--space-2);
+  }
+  .specimen {
+    display: block;
+    text-decoration: none;
+  }
+  .specimen-word {
+    display: block;
+    font-size: var(--text-specimen);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+  }
+  .specimen:hover .specimen-word {
+    color: var(--thread);
+  }
+  .specimen-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 var(--space-6);
+    font-size: var(--text-sm);
+    line-height: 1.7;
+    color: var(--ink-soft);
+  }
+  .specimen-meta b {
+    font-family: var(--font-display);
+    font-size: var(--text-lg);
+    font-weight: 400;
+    color: var(--thread);
+  }
+  .specimen-meta [lang='pi'] {
+    display: none;
+    font-size: var(--text-base);
+  }
+  .lexi-side h2 {
+    margin-top: var(--space-4);
+  }
+  .terms {
+    list-style: none;
+    margin: var(--space-3) 0 var(--space-2);
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: var(--space-6);
+  }
+  .terms a {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    min-height: 44px;
+    border-top: 1px solid var(--rule);
+    padding-top: 5px;
+    font-size: var(--text-sm);
+    text-decoration: none;
+  }
+  .terms li:nth-child(n + 5) {
+    display: none;
+  }
+  .terms a:hover {
+    color: var(--thread);
+  }
+  .terms [lang='pi'] {
+    font-size: var(--text-base);
+  }
+  @media (min-width: 768px) {
+    .lexi {
+      padding-block: var(--space-16) var(--space-12);
+    }
+    .specimen-word {
+      padding-bottom: 0.08em;
+    }
+    .specimen-meta {
+      padding-top: var(--space-3);
+      border-top: 1px solid var(--ink);
+    }
+    .specimen-meta [lang='pi'] {
+      display: inline;
+    }
+    .terms li:nth-child(n + 5) {
+      display: list-item;
+    }
+    .lexi-side {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      column-gap: var(--space-12);
+      margin-top: var(--space-12);
+    }
+    .lexi-side h2 {
+      margin: 0;
+    }
+    .terms {
+      grid-row: 1 / span 2;
+      grid-column: 2;
+      margin: 0;
+      grid-template-columns: repeat(2, 1fr);
+      column-gap: var(--space-12);
+    }
+    .terms a {
+      min-height: 56px;
+      padding-top: 10px;
+      font-size: var(--text-base);
+    }
+    .terms [lang='pi'] {
+      font-size: var(--text-lg);
+    }
+    .lexi-side .cord-link {
+      align-self: end;
     }
   }
 </style>

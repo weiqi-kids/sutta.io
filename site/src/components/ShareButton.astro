@@ -78,9 +78,10 @@ const L = en
     border: none;
     border-radius: var(--radius);
     background: var(--thread);
-    color: var(--paper);
+    color: var(--on-thread);
+    min-height: 44px;
     font-family: var(--font-ui, sans-serif);
-    font-size: var(--text-xs, 1rem);
+    font-size: var(--text-sm, 1.125rem);
     font-weight: 600;
     cursor: pointer;
     transition: filter 0.15s ease;
@@ -89,7 +90,7 @@ const L = en
   .share-btn:focus-visible { outline: 2px solid var(--thread); outline-offset: 2px; }
   .share-dl {
     font-family: var(--font-ui, sans-serif);
-    font-size: var(--text-xs, 1rem);
+    font-size: var(--text-sm, 1.125rem);
     color: var(--ink-soft);
     text-decoration: underline;
     text-underline-offset: 3px;
@@ -98,7 +99,7 @@ const L = en
   .share-toast {
     flex-basis: 100%;
     font-family: var(--font-ui, sans-serif);
-    font-size: var(--text-xs, 1rem);
+    font-size: var(--text-sm, 1.125rem);
     color: var(--thread);
   }
 </style>

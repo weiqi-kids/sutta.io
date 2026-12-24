@@ -1,0 +1,13 @@
+---
+// Plate.astro — 館藏影像的圖說。作者、授權與出處連結統一列在頁尾前的「圖片出處」（ImageCredits.astro）。
+import type { HeritageImage } from '../content-data/heritage.zh-Hant';
+interface Props {
+  image: HeritageImage;
+  class?: string;
+}
+const { image, class: cls } = Astro.props;
+---
+
+<figcaption class:list={['plate-cap', cls]}>
+  {image.caption}
+</figcaption>

@@ -1,0 +1,46 @@
+---
+// ImageCredits.astro — 本頁影像的作者、授權與出處連結（CC BY／BY-SA 要求標示；公版與 CC0 也一併列）。
+import type { HeritageImage } from '../content-data/heritage.zh-Hant';
+interface Props {
+  images: HeritageImage[];
+}
+const { images } = Astro.props;
+---
+
+<details class="img-credits">
+  <summary>圖片出處</summary>
+  <ul>
+    {images.map((i) => (
+      <li>{i.detail}<a href={i.url} target="_blank" rel="noopener">{i.credit}</a></li>
+    ))}
+  </ul>
+</details>
+
+<style>
+  .img-credits {
+    font-size: var(--text-sm);
+    line-height: 1.6;
+    color: var(--ink-soft);
+    padding-bottom: var(--space-3);
+  }
+  summary {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    cursor: pointer;
+    text-decoration: underline;
+    text-decoration-color: var(--rule);
+    text-underline-offset: 5px;
+  }
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0 0 var(--space-4);
+  }
+  li + li {
+    margin-top: var(--space-2);
+  }
+  a {
+    color: inherit;
+  }
+</style>
