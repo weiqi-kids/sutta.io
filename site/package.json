@@ -7,7 +7,8 @@
     "predev": "node ./scripts/copy-data.mjs",
     "dev": "astro dev",
     "prebuild": "node ./scripts/copy-data.mjs && node ./scripts/check-tokens.mjs",
-    "build": "node scripts/check-design.mjs && node scripts/check-content.mjs && astro build && node scripts/check-sitemap-noindex.mjs dist && node scripts/retired-sitemap.mjs dist && node scripts/page-gate.mjs dist --site https://sutta.io",
+    "build": "node scripts/check-design.mjs && node scripts/check-content.mjs && astro build && node scripts/check-fonts.mjs dist && node scripts/check-sitemap-noindex.mjs dist && node scripts/retired-sitemap.mjs dist && node scripts/page-gate.mjs dist --site https://sutta.io",
+    "test": "node --test scripts/*.test.mjs",
     "check:design": "node scripts/check-design.mjs",
     "check:content": "node scripts/check-content.mjs",
     "check:content:all": "node scripts/check-content.mjs --all",
@@ -19,9 +20,6 @@
     "@astrojs/sitemap": "^3.7.7",
     "@fontsource/gentium-plus": "^5.3.1",
     "@fontsource/ibm-plex-mono": "^5.3.2",
-    "@fontsource/inter": "^5.3.1",
-    "@fontsource/noto-sans-tc": "^5.3.2",
-    "@fontsource/noto-serif-tc": "^5.3.2",
     "@tipitaka/contracts": "workspace:*",
     "astro": "^7.4.14",
     "opencc-js": "^1.4.2",
@@ -31,6 +29,8 @@
   "devDependencies": {
     "@resvg/resvg-js": "^2.6.2",
     "@types/react": "^19.3.3",
-    "@types/react-dom": "^19.3.0"
+    "@types/react-dom": "^19.3.0",
+    "fontverter": "^2.1.0",
+    "subset-font": "^2.10.0"
   }
 }

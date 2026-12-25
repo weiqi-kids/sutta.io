@@ -59,6 +59,9 @@ jobs:
           PUBLIC_GSC_VERIFICATION: ${{ vars.PUBLIC_GSC_VERIFICATION }}
           PUBLIC_L3_API: ${{ vars.PUBLIC_L3_API }}
 
+      - name: 字型切字測試
+        run: pnpm -C site test
+
       - name: Secret scan on artifacts (BUILD §4)
         run: pnpm dlx tsx@4 scripts/scan-secrets.ts
 

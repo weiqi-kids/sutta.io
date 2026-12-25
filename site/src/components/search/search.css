@@ -43,7 +43,7 @@
   border-radius: 0;
   background: transparent;
   color: var(--ink);
-  font-family: var(--font-zh);
+  font-family: var(--font-ui); /* 使用者打什麼字都有，用系統字才不會混字型 */
   font-size: var(--text-base);
 }
 .search-input:focus-visible {

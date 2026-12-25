@@ -5,6 +5,8 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
+import fontSubset from './scripts/font-subset.mjs';
+import fontsConfig from './scripts/fonts.config.mjs';
 import { createLastmodResolver } from './src/lib/lastmod-sources.mjs';
 
 // sitemap 與頁面 noindex 對齊：薄詞條頁（lexicon/[key].astro 標 noindex 者）不該進 sitemap，
@@ -83,6 +85,7 @@ export default defineConfig({
         locales: { 'zh-Hant': 'zh-Hant', en: 'en' },
       },
     }),
+    fontSubset(fontsConfig),
   ],
   build: {
     // 深連結用 fragment（/read/mn10#mn10:1.1），靜態友善（SITE_IA §2）

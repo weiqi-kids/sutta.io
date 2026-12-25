@@ -71,11 +71,11 @@
   --shadow-drawer: -8px 0 24px oklch(0 0 0 / 0.15); /* 側抽屜（原 rgba(0,0,0,.15)） */
 
   /* ── 字體（DESIGN §3.3）。全開源、可自架 ── */
-  --font-display: "GenWanMin2 TW", "Gentium Plus", "Noto Serif TC", serif; /* 標題用，自架子集見 global.css */
+  --font-display: "GenWanMin2 TW", "Gentium Plus", "Noto Serif TC", serif; /* 標題用，建置時切字見 scripts/font-subset.mjs */
   --font-pali:  "Gentium Plus", serif;
   --font-zh:    "Pali Inline", "Noto Serif TC", "Source Han Serif TC", "Noto Serif CJK TC", serif;
   --font-en:    "Gentium Plus", "Noto Serif TC", serif; /* 英文段落：標點與變音都由 Gentium 出，不混中文全形標點 */
-  --font-ui:    "Noto Sans TC", "Inter", sans-serif;
+  --font-ui:    "Noto Sans TC", "Noto Sans CJK TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif; /* chrome 用系統黑體，不下載 */
   --font-data:  "IBM Plex Mono", monospace;
 
   /* ── 間距 / 圓角 ── */

@@ -6,15 +6,8 @@
 
 @import './variables.css';
 
-/* 標題字：源雲明體 TW Light（GenWanMin2，OFL，授權檔在 public/fonts/）。只收站內標題、經名、選單會用到的字，
-   新標題若有缺字會逐字退回 Noto Serif TC；重做子集時把新標題的字補進去即可。 */
-@font-face {
-  font-family: 'GenWanMin2 TW';
-  src: url('/fonts/genwanmin2-tw-light-sutta.woff2') format('woff2');
-  font-weight: 400 600;
-  font-display: swap;
-  unicode-range: U+2010-2027, U+3000-303F, U+4E00-9FFF, U+FF00-FFEF;
-}
+/* 標題字（源雲明體）與內文字（思源宋體）的 @font-face 不寫在這裡：建置時照每頁用到的字自動切好寫進頁面，
+   新標題、新內文不必另外處理字型（scripts/font-subset.mjs、fonts.config.mjs）。 */
 
 /* 中文段落裡夾的巴利字與數字也走 Gentium：Noto Serif TC 沒有完整的 ā ṭ ṃ，會逐字換字體、字距跳動。
    只收拉丁字母與數字，不含破折號、引號，避免中文標點跟著變。 */
@@ -31,6 +24,41 @@
   font-weight: 400 700;
   font-display: swap;
   unicode-range: U+0100-024F, U+0300-036F, U+1E00-1EFF;
+}
+
+/* 巴利、梵文羅馬字的變音字母：從 Gentium Plus 切出約 70 字並改名 Sutta Pali（OFL 規定改作版不得沿用原名，授權全文 public/fonts/gentium-plus-OFL.txt）。
+   原本的 latin-ext 檔每種粗細 70 KB 上下，只為了這幾個字母；寫在後面，同一個字以這裡為準，其他罕用字母仍由原檔出。 */
+@font-face {
+  font-family: 'Pali Inline';
+  src: url('/fonts/sutta-pali-400.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0100-0103, U+010C-010D, U+0112-0115, U+012A-012D, U+014C-014F, U+015A-015B, U+016A-016D, U+017B-017C, U+0300-0301, U+0303-0304, U+0323, U+1E0C-1E0F, U+1E24-1E25, U+1E34-1E3B, U+1E40-1E49, U+1E5A-1E63, U+1E6C-1E6F;
+}
+@font-face {
+  font-family: 'Gentium Plus';
+  src: url('/fonts/sutta-pali-400.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0100-0103, U+010C-010D, U+0112-0115, U+012A-012D, U+014C-014F, U+015A-015B, U+016A-016D, U+017B-017C, U+0300-0301, U+0303-0304, U+0323, U+1E0C-1E0F, U+1E24-1E25, U+1E34-1E3B, U+1E40-1E49, U+1E5A-1E63, U+1E6C-1E6F;
+}
+@font-face {
+  font-family: 'Gentium Plus';
+  src: url('/fonts/sutta-pali-400-italic.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0100-0103, U+010C-010D, U+0112-0115, U+012A-012D, U+014C-014F, U+015A-015B, U+016A-016D, U+017B-017C, U+0300-0301, U+0303-0304, U+0323, U+1E0C-1E0F, U+1E24-1E25, U+1E34-1E3B, U+1E40-1E49, U+1E5A-1E63, U+1E6C-1E6F;
+}
+@font-face {
+  font-family: 'Gentium Plus';
+  src: url('/fonts/sutta-pali-700.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+0100-0103, U+010C-010D, U+0112-0115, U+012A-012D, U+014C-014F, U+015A-015B, U+016A-016D, U+017B-017C, U+0300-0301, U+0303-0304, U+0323, U+1E0C-1E0F, U+1E24-1E25, U+1E34-1E3B, U+1E40-1E49, U+1E5A-1E63, U+1E6C-1E6F;
 }
 
 *,

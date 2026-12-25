@@ -4,13 +4,8 @@ import '@fontsource/gentium-plus/400.css';
 import '@fontsource/gentium-plus/400-italic.css';
 import '@fontsource/gentium-plus/700.css';
 import '@fontsource/ibm-plex-mono/400.css';
-import '@fontsource/inter/400.css';
-import '@fontsource/inter/600.css';
-// 漢字自架（G-2）：思源宋體(Noto Serif TC) 正典、Noto Sans TC chrome。unicode-range 子集，只載所需。
-import '@fontsource/noto-serif-tc/400.css';
-import '@fontsource/noto-serif-tc/600.css';
-import '@fontsource/noto-sans-tc/400.css';
-import '@fontsource/noto-sans-tc/600.css';
+// 漢字自架：源雲明體（標題）、思源宋體（經文內文），@font-face 由建置時照每頁用到的字切好寫進頁面
+// （scripts/font-subset.mjs）；選單按鈕用系統黑體。
 import '../styles/global.css';
 import { getStrings, localeOf, altLocaleHref } from '../i18n';
 import { THEME_COLOR } from '../lib/theme';
@@ -150,7 +145,6 @@ const breadcrumbSchema =
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex,follow" />}
     <meta name="color-scheme" content="light dark" />
-    <link rel="preload" href="/fonts/genwanmin2-tw-light-sutta.woff2" as="font" type="font/woff2" crossorigin />
     {/* 圖示：根目錄絕對路徑（勿用 url() 否則 /en 頁會被加前綴而 404） */}
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" />
