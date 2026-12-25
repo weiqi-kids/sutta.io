@@ -97,11 +97,11 @@
   },
   "mn10:4.10": {
     "pi": "sabbakāyapaṭisaṁvedī assasissāmī ti sikkhati sabbakāyapaṭisaṁvedī passasissāmī ti sikkhati",
-    "zh": "他修習「感受著全身（而呼吸）」；他修習「感受著全身（而呼吸）」。（兩次分別對應吸氣與呼氣）"
+    "zh": "他修習「感受著全身而入息」；他修習「感受著全身而出息」。"
   },
   "mn10:4.11": {
     "pi": "passambhayaṁ kāyasaṅkhāraṁ assasissāmī ti sikkhati passambhayaṁ kāyasaṅkhāraṁ passasissāmī ti sikkhati",
-    "zh": "他修習「令身行平靜（而呼吸）」；他修習「令身行平靜（而呼吸）」。（兩次分別對應吸氣與呼氣）"
+    "zh": "他修習「令身行平靜而入息」；他修習「令身行平靜而出息」。"
   },
   "mn10:5.1": {
     "pi": "Iti ajjhattaṁ vā kāye kāyānupassī viharati bahiddhā vā kāye kāyānupassī viharati ajjhattabahiddhā vā kāye kāyānupassī viharati",
@@ -129,11 +129,11 @@
   },
   "mn10:6.1": {
     "pi": "Puna caparaṁ bhikkhave bhikkhu gacchanto vā gacchāmī ti pajānāti ṭhito vā ṭhitomhī ti pajānāti nisinno vā nisinnomhī ti pajānāti sayāno vā sayānomhī ti pajānāti",
-    "zh": "再者，諸比丘，比丘行走時清楚了知；站立時清楚了知；坐著時清楚了知；臥下時清楚了知。"
+    "zh": "再者，諸比丘，比丘行走時，了知「我在行走」；站立時，了知「我站立著」；坐著時，了知「我坐著」；臥下時，了知「我臥著」。"
   },
   "mn10:6.2": {
     "pi": "Yathā yathā vā panassa kāyo paṇihito hoti tathā tathā naṁ pajānāti",
-    "zh": "無論（身體被安置於何種狀態），他便如實清楚了知之。（注：t3、t4 資料存疑，整段語義依其餘 token 重建）"
+    "zh": "無論（身體被安置於何種狀態），他便如實清楚了知之。"
   },
   "mn10:7.1": {
     "pi": "Iti ajjhattaṁ vā kāye kāyānupassī viharati bahiddhā vā kāye kāyānupassī viharati ajjhattabahiddhā vā kāye kāyānupassī viharati",
@@ -176,7 +176,7 @@
   },
   "mn10:10.0": {
     "pi": "1.4 Kāyānupassanāpaṭikūlamanasikārapabba",
-    "zh": "（標題）身隨觀——不淨作意節"
+    "zh": "身隨觀——不淨作意節"
   },
   "mn10:10.1": {
     "pi": "Puna caparaṁ bhikkhave bhikkhu imameva kāyaṁ uddhaṁ pādatalā adho kesamatthakā tacapariyantaṁ pūraṁ nānappakārassa asucino paccavekkhati",
@@ -184,11 +184,11 @@
   },
   "mn10:10.2": {
     "pi": "atthi imasmiṁ kāye kesā lomā nakhā dantā taco maṁsaṁ nhāru aṭṭhi aṭṭhimiñjaṁ vakkaṁ hadayaṁ yakanaṁ kilomakaṁ pihakaṁ papphāsaṁ antaṁ antaguṇaṁ udariyaṁ karīsaṁ pittaṁ semhaṁ pubbo lohitaṁ sedo medo assu vasā kheḷo siṅghāṇikā lasikā muttan ti",
-    "zh": "在這個身體中，有：髮、體毛、指甲、牙齒、皮膚、肉、肌腱、骨骼、骨髓、腎臟、心臟、肝臟、胸膜、脾臟、肺臟、腸、腸繫膜、胃中食物、糞便、膽汁、痰液、膿、血液、汗水、脂肪、淚水、油脂、唾液、鼻涕、關節滑液。"
+    "zh": "在這個身體中，有：髮、體毛、指甲、牙齒、皮膚、肉、肌腱、骨骼、骨髓、腎臟、心臟、肝臟、胸膜、脾臟、肺臟、腸、腸繫膜、胃中食物、糞便、膽汁、痰液、膿、血液、汗水、脂肪、淚水、油脂、唾液、鼻涕、關節滑液、尿液。"
   },
   "mn10:10.3": {
     "pi": "Seyyathāpi bhikkhave ubhatomukhā putoḷi pūrā nānāvihitassa dhaññassa seyyathidaṁ sālīnaṁ vīhīnaṁ muggānaṁ māsānaṁ tilānaṁ taṇḍulānaṁ Tamenaṁ cakkhumā puriso muñcitvā paccavekkheyya ime sālī ime vīhī ime muggā ime māsā ime tilā ime taṇḍulā ti",
-    "zh": "諸比丘，就好像有一只兩端開口的播種袋，裝滿各種穀物——精米、稻穀、綠豆、（資料義：月份）、芝麻、去殼米——一位有眼睛的人打開袋子，便能逐一識別：「這是精米，這是稻穀，這是綠豆，這是（資料義：月份），這是芝麻，這是去殼米。」"
+    "zh": "諸比丘，就好像有一只兩端開口的播種袋，裝滿各種穀物——精米、稻穀、綠豆、黑吉豆、芝麻、去殼米——一位有眼睛的人打開袋子，便能逐一識別：「這是精米，這是稻穀，這是綠豆，這是黑吉豆，這是芝麻，這是去殼米。」"
   },
   "mn10:10.4": {
     "pi": "Evameva kho bhikkhave bhikkhu imameva kāyaṁ uddhaṁ pādatalā adho kesamatthakā tacapariyantaṁ pūraṁ nānappakārassa asucino paccavekkhati",
@@ -212,7 +212,7 @@
   },
   "mn10:12.0": {
     "pi": "1.5 Kāyānupassanādhātumanasikārapabba",
-    "zh": "身隨觀・界作意品（章節標題）"
+    "zh": "身隨觀・界作意品"
   },
   "mn10:12.1": {
     "pi": "Puna caparaṁ bhikkhave bhikkhu imameva kāyaṁ yathāṭhitaṁ yathāpaṇihitaṁ dhātuso paccavekkhati",
@@ -224,7 +224,7 @@
   },
   "mn10:12.3": {
     "pi": "Seyyathāpi bhikkhave dakkho goghātako vā goghātakantevāsī vā gāviṁ vadhitvā catumahāpathe bilaso vibhajitvā nisinno assa",
-    "zh": "「諸比丘，猶如屠牛者，或屠牛者的徒弟，宰殺一頭牛之後，在四衢大道上將其逐一切分，就坐於此——」（注：t2 dakkho 依提供資料釋為「看見了」，語境難解；t4、t6 vā 資料不足，整段白話依脈絡重建）"
+    "zh": "「諸比丘，猶如熟練的屠牛者，或屠牛者的徒弟，宰殺一頭牛之後，在四衢大道上將其逐一切分，就坐於此——」"
   },
   "mn10:12.4": {
     "pi": "Evameva kho bhikkhave bhikkhu imameva kāyaṁ yathāṭhitaṁ yathāpaṇihitaṁ dhātuso paccavekkhati",
@@ -248,7 +248,7 @@
   },
   "mn10:14.0": {
     "pi": "1.6 Kāyānupassanānavasivathikapabba",
-    "zh": "身隨觀・九塚間觀品（章節標題）"
+    "zh": "身隨觀・九塚間觀品"
   },
   "mn10:14.1": {
     "pi": "Puna caparaṁ bhikkhave bhikkhu seyyathāpi passeyya sarīraṁ sivathikāya chaḍḍitaṁ ekāhamataṁ vā dvīhamataṁ vā tīhamataṁ vā uddhumātakaṁ vinīlakaṁ vipubbakajātaṁ",
@@ -308,7 +308,7 @@
   },
   "mn10:24.2": {
     "pi": "So imameva kāyaṁ upasaṁharati",
-    "zh": "彼（比丘）將正是此與其相比較。"
+    "zh": "彼（比丘）將此身與其相比較。"
   },
   "mn10:24.3": {
     "pi": "ayampi kho kāyo evaṁdhammo evaṁbhāvī evaṁanatīto ti",
@@ -336,11 +336,11 @@
   },
   "mn10:30.2": {
     "pi": "So imameva kāyaṁ upasaṁharati",
-    "zh": "彼將正是此〔何物〕與之相比擬。"
+    "zh": "彼將此身與之相比擬。"
   },
   "mn10:30.3": {
     "pi": "ayampi kho kāyo evaṁdhammo evaṁbhāvī evaṁanatīto ti",
-    "zh": "「此〔何物〕確實具有如此本性，命定如此，尚未超越此。」"
+    "zh": "「此身確實具有如此本性，命定如此，尚未超越此。」"
   },
   "mn10:31.1": {
     "pi": "Iti ajjhattaṁ vā kāye kāyānupassī viharati bahiddhā vā kāye kāyānupassī viharati ajjhattabahiddhā vā kāye kāyānupassī viharati",
@@ -352,7 +352,7 @@
   },
   "mn10:31.3": {
     "pi": "Atthi kāyo ti vā panassa sati paccupaṭṭhitā hoti Yāvadeva ñāṇamattāya paṭissatimattāya anissito ca viharati na ca kiñci loke upādiyati",
-    "zh": "「有〔何物〕」——〔於滅失中〕，念現前安立成為；僅為了知之量與持續正念之量，不依附而住，不於世間執取任何事物。"
+    "zh": "或者，「有身」之念於他現前安立；僅為了知之量與持續正念之量，不依附而住，不於世間執取任何事物。"
   },
   "mn10:31.4": {
     "pi": "Evampi kho bhikkhave bhikkhu kāye kāyānupassī viharati",
@@ -420,7 +420,7 @@
   },
   "mn10:33.3": {
     "pi": "Atthi vedanā ti vā panassa sati paccupaṭṭhitā hoti Yāvadeva ñāṇamattāya paṭissatimattāya anissito ca viharati na ca kiñci loke upādiyati",
-    "zh": "「有受」——（念）現前確立而成；恰到僅為了了知、持續念的程度，不依附而住，對世間任何事物皆不執取。（t4 panassa、t5 sati 所提供詞條與本段語境落差明顯，整段白話綜合其餘詞條語境整合。）"
+    "zh": "或者，「有受」之念於他現前安立；恰到僅為了了知、持續念的程度，不依附而住，對世間任何事物皆不執取。"
   },
   "mn10:33.4": {
     "pi": "Evampi kho bhikkhave bhikkhu vedanāsu vedanānupassī viharati",
@@ -572,7 +572,7 @@
   },
   "mn10:37.3": {
     "pi": "Atthi dhammā ti vā panassa sati paccupaṭṭhitā hoti Yāvadeva ñāṇamattāya paṭissatimattāya anissito ca viharati na ca kiñci loke upādiyati",
-    "zh": "「有（具如此性質的）諸法」——或者——（某物）消失了；（念）存在之時，（諸法）得以現前；僅為了了知的程度、持續念的程度，（比丘）不依附而安住，不執取世間任何事物。"
+    "zh": "或者，「有諸法」之念於他現前安立；僅為了了知的程度、持續念的程度，（比丘）不依附而安住，不執取世間任何事物。"
   },
   "mn10:37.4": {
     "pi": "Evampi kho bhikkhave bhikkhu dhammesu dhammānupassī viharati pañcasu nīvaraṇesu",
@@ -640,7 +640,7 @@
   },
   "mn10:40.0": {
     "pi": "4.3 Dhammānupassanāāyatanapabba",
-    "zh": "法隨觀・處品（章節標題）"
+    "zh": "法隨觀・處品"
   },
   "mn10:40.1": {
     "pi": "Puna caparaṁ bhikkhave bhikkhu dhammesu dhammānupassī viharati chasu ajjhattikabāhiresu āyatanesu",
@@ -668,7 +668,7 @@
   },
   "mn10:40.7": {
     "pi": "Kāyañca pajānāti phoṭṭhabbe ca pajānāti yañca tadubhayaṁ paṭicca uppajjati saṁyojanaṁ tañca pajānāti yathā ca anuppannassa saṁyojanassa uppādo hoti tañca pajānāti yathā ca uppannassa saṁyojanassa pahānaṁ hoti tañca pajānāti yathā ca pahīnassa saṁyojanassa āyatiṁ anuppādo hoti tañca pajānāti",
-    "zh": "了知身（依資料 lemma=ki，gloss 為疑問代名詞「誰？什麼？」，疑似資料有誤），亦了知諸觸（gloss 為空，資料不足）；了知緣此二者而生起之結縛；了知未生起之結縛如何生起；了知已生起之結縛如何被捨斷；了知已被捨斷之結縛於將來如何不再生起。"
+    "zh": "了知身，亦了知諸觸；了知緣此二者而生起之結縛；了知未生起之結縛如何生起；了知已生起之結縛如何被捨斷；了知已被捨斷之結縛於將來如何不再生起。"
   },
   "mn10:40.8": {
     "pi": "Manañca pajānāti dhamme ca pajānāti yañca tadubhayaṁ paṭicca uppajjati saṁyojanaṁ tañca pajānāti yathā ca anuppannassa saṁyojanassa uppādo hoti tañca pajānāti yathā ca uppannassa saṁyojanassa pahānaṁ hoti tañca pajānāti yathā ca pahīnassa saṁyojanassa āyatiṁ anuppādo hoti tañca pajānāti",
@@ -684,7 +684,7 @@
   },
   "mn10:41.3": {
     "pi": "Atthi dhammā ti vā panassa sati paccupaṭṭhitā hoti Yāvadeva ñāṇamattāya paṭissatimattāya anissito ca viharati na ca kiñci loke upādiyati",
-    "zh": "「有諸法」——如是，念已現前；僅就了知之程度、僅就持續念知之程度，他不依附而安住，不執取世間任何事物。（按：panassa 一詞，字典所收釋義與此處文脈不符，疑為連音「pana+assa」，字典尚未拆分。）"
+    "zh": "「有諸法」——如是，念已現前；僅就了知之程度、僅就持續念知之程度，他不依附而安住，不執取世間任何事物。"
   },
   "mn10:41.4": {
     "pi": "Evampi kho bhikkhave bhikkhu dhammesu dhammānupassī viharati chasu ajjhattikabāhiresu āyatanesu",
@@ -744,7 +744,7 @@
   },
   "mn10:43.3": {
     "pi": "Atthi dhammā ti vā panassa sati paccupaṭṭhitā hoti Yāvadeva ñāṇamattāya paṭissatimattāya anissito ca viharati na ca kiñci loke upādiyati",
-    "zh": "「諸法存在」——或（依資料）消逝——念已現前；只為了如實了知與持續念知，不依附而住，對諸世界任何事物皆不執取。"
+    "zh": "或者，「諸法存在」之念於他現前安立；只為了如實了知與持續念知，不依附而住，對諸世界任何事物皆不執取。"
   },
   "mn10:43.4": {
     "pi": "Evampi kho bhikkhave bhikkhu dhammesu dhammānupassī viharati sattasu bojjhaṅgesu",
@@ -800,7 +800,7 @@
   },
   "mn10:46.2": {
     "pi": "diṭṭheva dhamme aññā sati vā upādisese anāgāmitā",
-    "zh": "（若有）見解——在具有如此本質的諸法之中，（得到）另一種（果報）；（此情況）存在時，或（若有）執取殘餘，（得到）不還果。"
+    "zh": "即於現法中證得究竟智，或者若尚有餘依，則得不還果。"
   },
   "mn10:46.3": {
     "pi": "Tiṭṭhantu bhikkhave satta vassāni",
@@ -828,27 +828,27 @@
   },
   "mn10:46.9": {
     "pi": "ekaṁ vassaṁ",
-    "zh": "一個雨季"
+    "zh": "一年"
   },
   "mn10:46.10": {
     "pi": "tiṭṭhatu bhikkhave ekaṁ vassaṁ",
-    "zh": "諸比丘，且置一雨季。"
+    "zh": "諸比丘，且置一年。"
   },
   "mn10:46.11": {
     "pi": "Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṁ bhāveyya satta māsāni tassa dvinnaṁ phalānaṁ aññataraṁ phalaṁ pāṭikaṅkhaṁ",
-    "zh": "諸比丘，凡任何人如此修習這四念處，（資料標注為「執著之」）諸月，對彼而言，兩種果中某一果可以期待。"
+    "zh": "諸比丘，凡任何人如此修習這四念處七個月，對彼而言，兩種果中某一果可以期待。"
   },
   "mn10:46.12": {
     "pi": "diṭṭheva dhamme aññā sati vā upādisese anāgāmitā",
-    "zh": "在具此性質的法中持有見解者，若另一種（智）存在，則（得）不還或有餘（執取殘餘）。"
+    "zh": "即於現法中證得究竟智，或者若尚有餘依，則得不還果。"
   },
   "mn10:46.13": {
     "pi": "Tiṭṭhantu bhikkhave satta māsāni",
-    "zh": "諸比丘，且置（資料標注為「執著之」）諸月。"
+    "zh": "諸比丘，且置七個月。"
   },
   "mn10:46.14": {
     "pi": "Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṁ bhāveyya cha māsāni pe",
-    "zh": "諸比丘，凡任何人如此修習這四念處六個月……（pe 為省略符號，後文省略）"
+    "zh": "諸比丘，凡任何人如此修習這四念處六個月……（以下省略）"
   },
   "mn10:46.15": {
     "pi": "pañca māsāni",
@@ -872,11 +872,11 @@
   },
   "mn10:46.20": {
     "pi": "aḍḍhamāsaṁ",
-    "zh": "半個māsaka（低值幣）"
+    "zh": "半個月"
   },
   "mn10:46.21": {
     "pi": "tiṭṭhatu bhikkhave aḍḍhamāso",
-    "zh": "比丘們，讓半個māsaka先擱置一旁，"
+    "zh": "比丘們，讓半個月先擱置一旁，"
   },
   "mn10:46.22": {
     "pi": "Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṁ bhāveyya sattāhaṁ tassa dvinnaṁ phalānaṁ aññataraṁ phalaṁ pāṭikaṅkhaṁ",
@@ -884,7 +884,7 @@
   },
   "mn10:46.23": {
     "pi": "diṭṭheva dhamme aññā sati vā upādisese anāgāmitāti",
-    "zh": "就在當下持此見解之法中——或另一種，若有餘依存在，即不還果。"
+    "zh": "即於現法中證得究竟智，或者若尚有餘依，則得不還果。"
   },
   "mn10:47.1": {
     "pi": "Ekāyano ayaṁ bhikkhave maggo sattānaṁ visuddhiyā sokaparidevānaṁ samatikkamāya dukkhadomanassānaṁ atthaṅgamāya ñāyassa adhigamāya nibbānassa sacchikiriyāya yadidaṁ cattāro satipaṭṭhānā ti",
@@ -892,7 +892,7 @@
   },
   "mn10:47.2": {
     "pi": "Iti yaṁ taṁ vuttaṁ idametaṁ paṭicca vuttan ti",
-    "zh": "如是，凡那（被播種散布）之事，此乃指彼——（資料不足）——（引句結束）"
+    "zh": "如是，凡所說之事，乃緣此而說。"
   },
   "mn10:47.3": {
     "pi": "Idamavoca bhagavā",
@@ -912,7 +912,7 @@
   },
   "mn10:48.0": {
     "pi": "Tassuddānaṁ",
-    "zh": "彼品攝頌（各品末尾列示諸經標題或主題之簡短偈頌）。"
+    "zh": "彼品攝頌。"
   },
   "mn10:48.1": {
     "pi": "Mūlasusaṁvaradhammadāyādā",
@@ -964,11 +964,11 @@
   },
   "mn118:4.1": {
     "pi": "āraddhosmi bhikkhave imāya paṭipadāya",
-    "zh": "諸比丘，依此修行道——"
+    "zh": "諸比丘，我對此修行道感到滿意。"
   },
   "mn118:4.2": {
     "pi": "āraddhacittosmi bhikkhave imāya paṭipadāya",
-    "zh": "諸比丘，依此修行道——"
+    "zh": "諸比丘，我的心對此修行道感到滿意。"
   },
   "mn118:4.3": {
     "pi": "Tasmātiha bhikkhave bhiyyoso mattāya vīriyaṁ ārabhatha appattassa pattiyā anadhigatassa adhigamāya asacchikatassa sacchikiriyāya",
@@ -1212,31 +1212,31 @@
   },
   "mn118:20.2": {
     "pi": "abhippamodayaṁ cittaṁ assasissāmī ti sikkhati abhippamodayaṁ cittaṁ passasissāmī ti sikkhati",
-    "zh": "「令心歡喜悅樂」——如是修學；「令心歡喜悅樂」——如是修學。"
+    "zh": "修學「令心歡喜悅樂而入息」，修學「令心歡喜悅樂而出息」。"
   },
   "mn118:20.3": {
     "pi": "samādahaṁ cittaṁ assasissāmī ti sikkhati samādahaṁ cittaṁ passasissāmī ti sikkhati",
-    "zh": "「令心安住凝定」——如是修學；「令心安住凝定」——如是修學。"
+    "zh": "修學「令心安住凝定而入息」，修學「令心安住凝定而出息」。"
   },
   "mn118:20.4": {
     "pi": "vimocayaṁ cittaṁ assasissāmī ti sikkhati vimocayaṁ cittaṁ passasissāmī ti sikkhati",
-    "zh": "「令心解脫自在」——如是修學；「令心解脫自在」——如是修學。"
+    "zh": "修學「令心解脫自在而入息」，修學「令心解脫自在而出息」。"
   },
   "mn118:21.1": {
     "pi": "Aniccānupassī assasissāmī ti sikkhati aniccānupassī passasissāmī ti sikkhati",
-    "zh": "「隨觀無常」——如是修學；「隨觀無常」——如是修學。"
+    "zh": "修學「隨觀無常而入息」，修學「隨觀無常而出息」。"
   },
   "mn118:21.2": {
     "pi": "virāgānupassī assasissāmī ti sikkhati virāgānupassī passasissāmī ti sikkhati",
-    "zh": "「隨觀離欲」——如是修學；「隨觀離欲」——如是修學。"
+    "zh": "修學「隨觀離欲而入息」，修學「隨觀離欲而出息」。"
   },
   "mn118:21.3": {
     "pi": "nirodhānupassī assasissāmī ti sikkhati nirodhānupassī passasissāmī ti sikkhati",
-    "zh": "「隨觀滅」——如是修學；「隨觀滅」——如是修學。"
+    "zh": "修學「隨觀滅而入息」，修學「隨觀滅而出息」。"
   },
   "mn118:21.4": {
     "pi": "paṭinissaggānupassī assasissāmī ti sikkhati paṭinissaggānupassī passasissāmī ti sikkhati",
-    "zh": "「隨觀捨棄」——如是修學；「隨觀捨棄」——如是修學。"
+    "zh": "修學「隨觀捨棄而入息」，修學「隨觀捨棄而出息」。"
   },
   "mn118:22.1": {
     "pi": "Evaṁ bhāvitā kho bhikkhave ānāpānassati evaṁ bahulīkatā mahapphalā hoti mahānisaṁsā",
@@ -1252,15 +1252,15 @@
   },
   "mn118:24.2": {
     "pi": "rassaṁ vā assasanto rassaṁ assasāmī ti pajānāti rassaṁ vā passasanto rassaṁ passasāmī ti pajānāti",
-    "zh": "短的，正在吸氣時，『短』，如是了知；短的，正在呼氣時，『短』，如是了知。"
+    "zh": "短短入息，了知「短」；短短出息，了知「短」。"
   },
   "mn118:24.3": {
     "pi": "sabbakāyapaṭisaṁvedī assasissāmī ti sikkhati sabbakāyapaṭisaṁvedī passasissāmī ti sikkhati",
-    "zh": "修習『遍知全身』；修習『遍知全身』。"
+    "zh": "修習『遍知全身而入息』；修習『遍知全身而出息』。"
   },
   "mn118:24.4": {
     "pi": "passambhayaṁ kāyasaṅkhāraṁ assasissāmī ti sikkhati passambhayaṁ kāyasaṅkhāraṁ passasissāmī ti sikkhati",
-    "zh": "修習『令身行平息』；修習『令身行平息』。"
+    "zh": "修習『令身行平息而入息』；修習『令身行平息而出息』。"
   },
   "mn118:24.5": {
     "pi": "kāye kāyānupassī bhikkhave tasmiṁ samaye bhikkhu viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṁ",
@@ -1276,19 +1276,19 @@
   },
   "mn118:25.1": {
     "pi": "Yasmiṁ samaye bhikkhave bhikkhu pītipaṭisaṁvedī assasissāmī ti sikkhati pītipaṭisaṁvedī passasissāmī ti sikkhati",
-    "zh": "比丘們，於某時，比丘修習『感受喜』；修習『感受喜』。"
+    "zh": "比丘們，於某時，比丘修習『感受喜而入息』；修習『感受喜而出息』。"
   },
   "mn118:25.2": {
     "pi": "sukhapaṭisaṁvedī assasissāmī ti sikkhati sukhapaṭisaṁvedī passasissāmī ti sikkhati",
-    "zh": "修習『感受樂』；修習『感受樂』。"
+    "zh": "修習『感受樂而入息』；修習『感受樂而出息』。"
   },
   "mn118:25.3": {
     "pi": "cittasaṅkhārapaṭisaṁvedī assasissāmī ti sikkhati cittasaṅkhārapaṭisaṁvedī passasissāmī ti sikkhati",
-    "zh": "修習『感受心行』；修習『感受心行』。"
+    "zh": "修習『感受心行而入息』；修習『感受心行而出息』。"
   },
   "mn118:25.4": {
     "pi": "passambhayaṁ cittasaṅkhāraṁ assasissāmī ti sikkhati passambhayaṁ cittasaṅkhāraṁ passasissāmī ti sikkhati",
-    "zh": "修習『令心行平息』；修習『令心行平息』。"
+    "zh": "修習『令心行平息而入息』；修習『令心行平息而出息』。"
   },
   "mn118:25.5": {
     "pi": "vedanāsu vedanānupassī bhikkhave tasmiṁ samaye bhikkhu viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṁ",
@@ -1296,7 +1296,7 @@
   },
   "mn118:25.6": {
     "pi": "Vedanāsu vedanāññatarāhaṁ bhikkhave evaṁ vadāmi yadidaṁ assāsapassāsānaṁ sādhukaṁ manasikāraṁ",
-    "zh": "諸比丘，於諸感受中，我如是說，即是對入出息之作意。（sādhukaṁ 提供詞彙解釋為「村名」，與語境不符，整段翻譯存疑。）"
+    "zh": "諸比丘，於諸感受中，我說這是某一種感受，即是對入出息的善加作意。"
   },
   "mn118:25.7": {
     "pi": "Tasmātiha bhikkhave vedanāsu vedanānupassī tasmiṁ samaye bhikkhu viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṁ",
@@ -1304,23 +1304,23 @@
   },
   "mn118:26.1": {
     "pi": "Yasmiṁ samaye bhikkhave bhikkhu cittapaṭisaṁvedī assasissāmī ti sikkhati cittapaṭisaṁvedī passasissāmī ti sikkhati",
-    "zh": "諸比丘，在某一時，比丘學習「體驗心」，學習「體驗心」。"
+    "zh": "諸比丘，在某一時，比丘學習「體驗心而入息」，學習「體驗心而出息」。"
   },
   "mn118:26.2": {
     "pi": "abhippamodayaṁ cittaṁ assasissāmī ti sikkhati abhippamodayaṁ cittaṁ passasissāmī ti sikkhati",
-    "zh": "學習「令心歡喜」，學習「令心歡喜」。（cittaṁ 提供詞彙解釋為「裝飾的；美麗的；莊嚴的」，語境預期為「心」，疑資料有誤。）"
+    "zh": "學習「令心歡喜而入息」，學習「令心歡喜而出息」。"
   },
   "mn118:26.3": {
     "pi": "samādahaṁ cittaṁ assasissāmī ti sikkhati samādahaṁ cittaṁ passasissāmī ti sikkhati",
-    "zh": "學習「令心安定」，學習「令心安定」。（cittaṁ 提供詞彙解釋與語境「心」不符，同前段問題。）"
+    "zh": "學習「令心安定而入息」，學習「令心安定而出息」。"
   },
   "mn118:26.4": {
     "pi": "vimocayaṁ cittaṁ assasissāmī ti sikkhati vimocayaṁ cittaṁ passasissāmī ti sikkhati",
-    "zh": "學習「令心解脫」，學習「令心解脫」。（cittaṁ 提供詞彙解釋與語境「心」不符，同前段問題。）"
+    "zh": "學習「令心解脫而入息」，學習「令心解脫而出息」。"
   },
   "mn118:26.5": {
     "pi": "citte cittānupassī bhikkhave tasmiṁ samaye bhikkhu viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṁ",
-    "zh": "諸比丘，在諸心中隨觀心，於彼時，比丘精勤、正知、具念，調伏世間的貪憂而住。（citte 提供詞彙解釋為「裝飾的；美麗的」，語境預期為「於心中」，疑資料有誤。）"
+    "zh": "諸比丘，在諸心中隨觀心，於彼時，比丘精勤、正知、具念，調伏世間的貪憂而住。"
   },
   "mn118:26.6": {
     "pi": "Nāhaṁ bhikkhave muṭṭhassatissa asampajānassa ānāpānassatiṁ vadāmi",
@@ -1328,23 +1328,23 @@
   },
   "mn118:26.7": {
     "pi": "Tasmātiha bhikkhave citte cittānupassī tasmiṁ samaye bhikkhu viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṁ",
-    "zh": "是故，諸比丘，於彼時，在諸心中隨觀心，比丘精勤、正知、具念，調伏世間的貪憂而住。（citte 提供詞彙解釋與語境「於心中」不符，疑資料有誤。）"
+    "zh": "是故，諸比丘，於彼時，在諸心中隨觀心，比丘精勤、正知、具念，調伏世間的貪憂而住。"
   },
   "mn118:27.1": {
     "pi": "Yasmiṁ samaye bhikkhave bhikkhu aniccānupassī assasissāmī ti sikkhati aniccānupassī passasissāmī ti sikkhati",
-    "zh": "諸比丘，在那個時機，比丘以「觀無常者」之心修習，以「觀無常者」之心修習。"
+    "zh": "諸比丘，在那個時機，比丘修習「隨觀無常而入息」，修習「隨觀無常而出息」。"
   },
   "mn118:27.2": {
     "pi": "virāgānupassī assasissāmī ti sikkhati virāgānupassī passasissāmī ti sikkhati",
-    "zh": "（他）以「觀離貪者」之心修習，以「觀離貪者」之心修習。"
+    "zh": "（他）修習「隨觀離欲而入息」，修習「隨觀離欲而出息」。"
   },
   "mn118:27.3": {
     "pi": "nirodhānupassī assasissāmī ti sikkhati nirodhānupassī passasissāmī ti sikkhati",
-    "zh": "（他）以「觀滅者」之心修習，以「觀滅者」之心修習。"
+    "zh": "（他）修習「隨觀滅而入息」，修習「隨觀滅而出息」。"
   },
   "mn118:27.4": {
     "pi": "paṭinissaggānupassī assasissāmī ti sikkhati paṭinissaggānupassī passasissāmī ti sikkhati",
-    "zh": "（他）以「觀捨離者」之心修習，以「觀捨離者」之心修習。"
+    "zh": "（他）修習「隨觀捨棄而入息」，修習「隨觀捨棄而出息」。"
   },
   "mn118:27.5": {
     "pi": "dhammesu dhammānupassī bhikkhave tasmiṁ samaye bhikkhu viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṁ",
@@ -1400,15 +1400,15 @@
   },
   "mn118:34.1": {
     "pi": "Pītimanassa kāyopi passambhati cittampi passambhati",
-    "zh": "對心中喜悅者，〔資料標：誰/何〕也平息，〔資料標：莊嚴的〕也平息。"
+    "zh": "對心中喜悅者，身也平息，心也平息。"
   },
   "mn118:34.2": {
     "pi": "Yasmiṁ samaye bhikkhave bhikkhuno pītimanassa kāyopi passambhati cittampi passambhati passaddhisambojjhaṅgo tasmiṁ samaye bhikkhuno āraddho hoti passaddhisambojjhaṅgaṁ tasmiṁ samaye bhikkhu bhāveti passaddhisambojjhaṅgo tasmiṁ samaye bhikkhuno bhāvanāpāripūriṁ gacchati",
-    "zh": "諸比丘，在比丘心中喜悅、〔資料標：誰/何〕也平息、〔資料標：莊嚴的〕也平息之時，輕安覺支在那時刻為比丘所生起；比丘修習輕安覺支，在那時刻，輕安覺支達到比丘修習的圓滿。"
+    "zh": "諸比丘，在比丘心中喜悅、身也平息、心也平息之時，輕安覺支在那時刻為比丘所生起；比丘修習輕安覺支，在那時刻，輕安覺支達到比丘修習的圓滿。"
   },
   "mn118:35.1": {
     "pi": "Passaddhakāyassa sukhino cittaṁ samādhiyati",
-    "zh": "對身已輕安、安樂者，〔資料標：莊嚴的〕心得定。"
+    "zh": "對身已輕安、安樂者，心得定。"
   },
   "mn118:35.2": {
     "pi": "Yasmiṁ samaye bhikkhave bhikkhuno passaddhakāyassa sukhino cittaṁ samādhiyati samādhisambojjhaṅgo tasmiṁ samaye bhikkhuno āraddho hoti samādhisambojjhaṅgaṁ tasmiṁ samaye bhikkhu bhāveti samādhisambojjhaṅgo tasmiṁ samaye bhikkhuno bhāvanāpāripūriṁ gacchati",
@@ -1448,7 +1448,7 @@
   },
   "mn118:38.6": {
     "pi": "Tassa taṁ dhammaṁ paññāya pavicinato pavicayato parivīmaṁsaṁ āpajjato āraddhaṁ hoti vīriyaṁ asallīnaṁ",
-    "zh": "於彼（比丘）審察、（資料不足）、周遍審察、達到彼（如此性質的）法之際，精進——不懈怠的——已現起。"
+    "zh": "於彼（比丘）審察、考察、周遍審察、達到彼（如此性質的）法之際，精進——不懈怠的——已現起。"
   },
   "mn118:38.7": {
     "pi": "Yasmiṁ samaye bhikkhave bhikkhuno taṁ dhammaṁ paññāya pavicinato pavicayato parivīmaṁsaṁ āpajjato āraddhaṁ hoti vīriyaṁ asallīnaṁ vīriyasambojjhaṅgo tasmiṁ samaye bhikkhuno āraddho hoti vīriyasambojjhaṅgaṁ tasmiṁ samaye bhikkhu bhāveti vīriyasambojjhaṅgo tasmiṁ samaye bhikkhuno bhāvanāpāripūriṁ gacchati",
@@ -1464,35 +1464,35 @@
   },
   "mn118:38.10": {
     "pi": "Pītimanassa kāyopi passambhati cittampi passambhati",
-    "zh": "對心充滿喜悅的（比丘），身（資料不足）也平靜，心（資料不足）也平靜。"
+    "zh": "對心充滿喜悅的（比丘），身也平靜，心也平靜。"
   },
   "mn118:38.11": {
     "pi": "Yasmiṁ samaye bhikkhave bhikkhuno pītimanassa kāyopi passambhati cittampi passambhati passaddhisambojjhaṅgo tasmiṁ samaye bhikkhuno āraddho hoti passaddhisambojjhaṅgaṁ tasmiṁ samaye bhikkhu bhāveti passaddhisambojjhaṅgo tasmiṁ samaye bhikkhuno bhāvanāpāripūriṁ gacchati",
-    "zh": "諸比丘，在心充滿喜悅的比丘身（資料不足）也平靜、心（資料不足）也平靜時，輕安覺支在那時於比丘中被激發；在那時，比丘修習輕安覺支；在那時，比丘的修習達到圓滿。"
+    "zh": "諸比丘，在心充滿喜悅的比丘身也平靜、心也平靜時，輕安覺支在那時於比丘中被激發；在那時，比丘修習輕安覺支；在那時，比丘的修習達到圓滿。"
   },
   "mn118:38.12": {
     "pi": "Passaddhakāyassa sukhino cittaṁ samādhiyati",
-    "zh": "對身已輕安、安樂的（比丘），心（資料不足）入定。"
+    "zh": "對身已輕安、安樂的（比丘），心入定。"
   },
   "mn118:38.13": {
     "pi": "Yasmiṁ samaye bhikkhave bhikkhuno passaddhakāyassa sukhino cittaṁ samādhiyati samādhisambojjhaṅgo tasmiṁ samaye bhikkhuno āraddho hoti samādhisambojjhaṅgaṁ tasmiṁ samaye bhikkhu bhāveti samādhisambojjhaṅgo tasmiṁ samaye bhikkhuno bhāvanāpāripūriṁ gacchati",
-    "zh": "諸比丘，在身已輕安、安樂的比丘的心（資料不足）入定時，定覺支在那時於比丘中被激發；在那時，比丘修習定覺支；在那時，比丘的修習達到圓滿。"
+    "zh": "諸比丘，在身已輕安、安樂的比丘的心入定時，定覺支在那時於比丘中被激發；在那時，比丘修習定覺支；在那時，比丘的修習達到圓滿。"
   },
   "mn118:39.1": {
     "pi": "So tathāsamāhitaṁ cittaṁ sādhukaṁ ajjhupekkhitā hoti",
-    "zh": "他對如此入定的心（資料不足）（資料不足）地，成為以捨心觀察者。"
+    "zh": "他對如此入定的心，成為善加以捨心觀察者。"
   },
   "mn118:39.2": {
     "pi": "Yasmiṁ samaye bhikkhave bhikkhu tathāsamāhitaṁ cittaṁ sādhukaṁ ajjhupekkhitā hoti upekkhāsambojjhaṅgo tasmiṁ samaye bhikkhuno āraddho hoti upekkhāsambojjhaṅgaṁ tasmiṁ samaye bhikkhu bhāveti upekkhāsambojjhaṅgo tasmiṁ samaye bhikkhuno bhāvanāpāripūriṁ gacchati",
-    "zh": "諸比丘，在比丘對如此入定的心（資料不足）（資料不足）地以捨心觀察時，捨覺支在那時於比丘中被激發；在那時，比丘修習捨覺支；在那時，比丘的修習達到圓滿。"
+    "zh": "諸比丘，在比丘對如此入定的心善加以捨心觀察時，捨覺支在那時於比丘中被激發；在那時，比丘修習捨覺支；在那時，比丘的修習達到圓滿。"
   },
   "mn118:40.1": {
     "pi": "Evaṁ bhāvitā kho bhikkhave cattāro satipaṭṭhānā evaṁ bahulīkatā satta sambojjhaṅge paripūrenti",
-    "zh": "諸比丘，四念處如此修習、如此屢屢實踐，（資料不足）諸覺支得以圓滿。"
+    "zh": "諸比丘，四念處如此修習、如此屢屢實踐，七覺支得以圓滿。"
   },
   "mn118:41.1": {
     "pi": "Kathaṁ bhāvitā ca bhikkhave satta bojjhaṅgā kathaṁ bahulīkatā vijjāvimuttiṁ paripūrenti",
-    "zh": "如何修習，比丘們，[那些]覺支，如何多多修練，得以圓滿明與解脫？"
+    "zh": "如何修習，比丘們，七覺支，如何多多修練，得以圓滿明與解脫？"
   },
   "mn118:42.1": {
     "pi": "Idha bhikkhave bhikkhu satisambojjhaṅgaṁ bhāveti vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ",
@@ -1524,7 +1524,7 @@
   },
   "mn118:43.1": {
     "pi": "Evaṁ bhāvitā kho bhikkhave satta bojjhaṅgā evaṁ bahulīkatā vijjāvimuttiṁ paripūrentī ti",
-    "zh": "如此修習，比丘們，[那些]覺支，如此多次修練，圓滿明與解脫。"
+    "zh": "如此修習，比丘們，七覺支，如此多次修練，圓滿明與解脫。"
   },
   "mn118:43.2": {
     "pi": "Idamavoca bhagavā",
@@ -1580,7 +1580,7 @@
   },
   "mn11:3.2": {
     "pi": "ko panāyasmantānaṁ assāso kiṁ balaṁ yena tumhe āyasmanto evaṁ vadetha",
-    "zh": "（你們的）入息（依據）是什麼？力量又是什麼？憑藉什麼，諸位尊者才如此說？"
+    "zh": "諸位尊者的安心所依是什麼？力量又是什麼？憑藉什麼，你們才如此說？"
   },
   "mn11:3.3": {
     "pi": "idheva samaṇo idha dutiyo samaṇo idha tatiyo samaṇo idha catuttho samaṇo",
@@ -1652,7 +1652,7 @@
   },
   "mn11:4.5": {
     "pi": "Idha no āvuso ko viseso ko adhippayāso kiṁ nānākaraṇaṁ yadidaṁ tumhākañceva amhākañcā ti",
-    "zh": "那麼，道友，在此有什麼殊勝之處、有什麼差異、有什麼不同——即是說……"
+    "zh": "那麼，道友，在此有什麼殊勝之處、有什麼差異、有什麼不同——即是說，在你們與我們之間？"
   },
   "mn11:5.1": {
     "pi": "Evaṁvādino bhikkhave aññatitthiyā paribbājakā evamassu vacanīyā",
@@ -1672,7 +1672,7 @@
   },
   "mn11:5.5": {
     "pi": "Sā panāvuso niṭṭhā sarāgassa udāhu vītarāgassā ti",
-    "zh": "然而，道友，那個結論，是為有貪欲者的，還是……？"
+    "zh": "然而，道友，那個結論，是為有貪欲者的，還是為離貪欲者的？"
   },
   "mn11:5.6": {
     "pi": "Sammā byākaramānā bhikkhave aññatitthiyā paribbājakā evaṁ byākareyyuṁ",
@@ -1680,11 +1680,11 @@
   },
   "mn11:5.7": {
     "pi": "vītarāgassāvuso sā niṭṭhā na sā niṭṭhā sarāgassā ti",
-    "zh": "那個結論，並非那個結論。"
+    "zh": "道友，那個結論是為離貪欲者的，並非為有貪欲者的。"
   },
   "mn11:5.8": {
     "pi": "Sā panāvuso niṭṭhā sadosassa udāhu vītadosassā ti",
-    "zh": "然而，道友，那個結論，是為有瞋恚者的，還是……？"
+    "zh": "然而，道友，那個結論，是為有瞋恚者的，還是為離瞋恚者的？"
   },
   "mn11:5.9": {
     "pi": "Sammā byākaramānā bhikkhave aññatitthiyā paribbājakā evaṁ byākareyyuṁ",
@@ -1692,11 +1692,11 @@
   },
   "mn11:5.10": {
     "pi": "vītadosassāvuso sā niṭṭhā na sā niṭṭhā sadosassā ti",
-    "zh": "那個結論，並非那個結論。"
+    "zh": "道友，那個結論是為離瞋恚者的，並非為有瞋恚者的。"
   },
   "mn11:5.11": {
     "pi": "Sā panāvuso niṭṭhā samohassa udāhu vītamohassā ti",
-    "zh": "然而，道友，那個結論，是為有癡者的，還是……？"
+    "zh": "然而，道友，那個結論，是為有癡者的，還是為離癡者的？"
   },
   "mn11:5.12": {
     "pi": "Sammā byākaramānā bhikkhave aññatitthiyā paribbājakā evaṁ byākareyyuṁ",
@@ -1704,11 +1704,11 @@
   },
   "mn11:5.13": {
     "pi": "vītamohassāvuso sā niṭṭhā na sā niṭṭhā samohassā ti",
-    "zh": "「那結論不是那個結論。」"
+    "zh": "「道友，那結論是對於離癡者的，並非對於有癡者的。」"
   },
   "mn11:5.14": {
     "pi": "Sā panāvuso niṭṭhā sataṇhassa udāhu vītataṇhassā ti",
-    "zh": "「然而，道友們，那結論是對於有渴愛者（的），還是？」"
+    "zh": "「然而，道友們，那結論是對於有渴愛者（的），還是對於離渴愛者（的）？」"
   },
   "mn11:5.15": {
     "pi": "Sammā byākaramānā bhikkhave aññatitthiyā paribbājakā evaṁ byākareyyuṁ",
@@ -1716,11 +1716,11 @@
   },
   "mn11:5.16": {
     "pi": "vītataṇhassāvuso sā niṭṭhā na sā niṭṭhā sataṇhassā ti",
-    "zh": "「那結論不是那個結論。」"
+    "zh": "「道友，那結論是對於離渴愛者的，並非對於有渴愛者的。」"
   },
   "mn11:5.17": {
     "pi": "Sā panāvuso niṭṭhā saupādānassa udāhu anupādānassā ti",
-    "zh": "「然而，道友們，那結論是對於有取著者（的），還是？」"
+    "zh": "「然而，道友們，那結論是對於有取著者（的），還是對於無取著者（的）？」"
   },
   "mn11:5.18": {
     "pi": "Sammā byākaramānā bhikkhave aññatitthiyā paribbājakā evaṁ byākareyyuṁ",
@@ -1728,7 +1728,7 @@
   },
   "mn11:5.19": {
     "pi": "anupādānassāvuso sā niṭṭhā na sā niṭṭhā saupādānassā ti",
-    "zh": "「那結論不是那個結論。」"
+    "zh": "「道友，那結論是對於無取著者的，並非對於有取著者的。」"
   },
   "mn11:5.20": {
     "pi": "Sā panāvuso niṭṭhā viddasuno udāhu aviddasuno ti",
@@ -1744,7 +1744,7 @@
   },
   "mn11:5.23": {
     "pi": "Sā panāvuso niṭṭhā anuruddhappaṭiviruddhassa udāhu ananuruddhaappaṭiviruddhassā ti",
-    "zh": "然而，賢友，那個結論（屬於）隨順且對抗者，抑或……？"
+    "zh": "然而，賢友，那個結論（屬於）隨順且對抗者，抑或（屬於）不隨順且不對抗者？"
   },
   "mn11:5.24": {
     "pi": "Sammā byākaramānā bhikkhave aññatitthiyā paribbājakā evaṁ byākareyyuṁ",
@@ -1752,7 +1752,7 @@
   },
   "mn11:5.25": {
     "pi": "ananuruddhaappaṭiviruddhassāvuso sā niṭṭhā na sā niṭṭhā anuruddhappaṭiviruddhassā ti",
-    "zh": "那個結論，而非那個結論。"
+    "zh": "賢友，那個結論（屬於）不隨順且不對抗者；那個結論不（屬於）隨順且對抗者。"
   },
   "mn11:5.26": {
     "pi": "Sā panāvuso niṭṭhā papañcārāmassa papañcaratino udāhu nippapañcārāmassa nippapañcaratino ti",
@@ -1876,7 +1876,7 @@
   },
   "mn11:11.7": {
     "pi": "te na sammā sabbupādānapariññaṁ paññapenti",
-    "zh": "他們不〔能〕教導一切取之遍知。（sammā 一詞資料不足，見注）"
+    "zh": "他們並非正確地教導一切取之遍知。"
   },
   "mn11:11.8": {
     "pi": "kāmupādānassa pariññaṁ paññapenti diṭṭhupādānassa pariññaṁ paññapenti na sīlabbatupādānassa pariññaṁ paññapenti na attavādupādānassa pariññaṁ paññapenti",
@@ -1888,7 +1888,7 @@
   },
   "mn11:12.2": {
     "pi": "Te na sammā sabbupādānapariññaṁ paññapenti",
-    "zh": "他們不〔能〕教導一切取之遍知。（sammā 資料不足，見注）"
+    "zh": "他們並非正確地教導一切取之遍知。"
   },
   "mn11:12.3": {
     "pi": "kāmupādānassa pariññaṁ paññapenti diṭṭhupādānassa pariññaṁ paññapenti sīlabbatupādānassa pariññaṁ paññapenti na attavādupādānassa pariññaṁ paññapenti",
@@ -2028,7 +2028,7 @@
   },
   "mn11:16.15": {
     "pi": "Saṅkhārā cime bhikkhave kiṁnidānā kiṁsamudayā kiṁjātikā kiṁpabhavā",
-    "zh": "諸行，（cime 資料不足，）比丘們，以何為緣起、以何為集、從何而生、由何產生？"
+    "zh": "諸行，比丘們，以何為緣起、以何為集、從何而生、由何產生？"
   },
   "mn11:16.16": {
     "pi": "Saṅkhārā avijjānidānā avijjāsamudayā avijjājātikā avijjāpabhavā",
@@ -2044,7 +2044,7 @@
   },
   "mn11:17.3": {
     "pi": "Khīṇā jāti vusitaṁ brahmacariyaṁ kataṁ karaṇīyaṁ nāparaṁ itthattāyā ti pajānātī ti",
-    "zh": "『生已盡，梵行已圓滿，應作已辦，不復更有〔輪迴〕。』"
+    "zh": "他了知：『生已盡，梵行已圓滿，應作已辦，不更受後有。』"
   },
   "mn11:17.4": {
     "pi": "Idamavoca bhagavā",
@@ -2084,7 +2084,7 @@
   },
   "mn12:2.5": {
     "pi": "Yassa ca khvāssa atthāya dhammo desito so niyyāti takkarassa sammā dukkhakkhayāyā ti",
-    "zh": "確實，為誰之故宣說了此法，彼實踐者便能正確出離。」"
+    "zh": "確實，為誰之故宣說了此法，彼實踐者便能正確出離，趣向苦的滅盡。」"
   },
   "mn12:3.1": {
     "pi": "Atha kho āyasmā sāriputto pubbaṇhasamayaṁ nivāsetvā pattacīvaramādāya vesāliṁ piṇḍāya pāvisi",
@@ -2148,7 +2148,7 @@
   },
   "mn12:4.5": {
     "pi": "yassa ca khvāssa atthāya dhammo desito so niyyāti takkarassa sammā dukkhakkhayāyā ti",
-    "zh": "而且，確實，為了某人的利益而宣說的法，對於實踐那法的人，它能如法引導出離。」"
+    "zh": "而且，確實，為了某人的利益而宣說的法，對於實踐那法的人，它能如法引導出離，趣向苦的滅盡。」"
   },
   "mn12:5.1": {
     "pi": "Ayampi hi nāma sāriputta sunakkhattassa moghapurisassa mayi dhammanvayo na bhavissati",
@@ -2324,7 +2324,7 @@
   },
   "mn12:18.2": {
     "pi": "Yampi sāriputta tathāgato dibbena cakkhunā visuddhena atikkantamānusakena satte passati cavamāne upapajjamāne hīne paṇīte suvaṇṇe dubbaṇṇe sugate duggate yathākammūpage satte pajānāti ime vata bhonto sattā kāyaduccaritena samannāgatā vacīduccaritena samannāgatā manoduccaritena samannāgatā ariyānaṁ upavādakā micchādiṭṭhikā micchādiṭṭhikammasamādānā te kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapannā Ime vā pana bhonto sattā kāyasucaritena samannāgatā vacīsucaritena samannāgatā manosucaritena samannāgatā ariyānaṁ anupavādakā sammādiṭṭhikā sammādiṭṭhikammasamādānā te kāyassa bhedā paraṁ maraṇā sugatiṁ saggaṁ lokaṁ upapannā ti Iti dibbena cakkhunā visuddhena atikkantamānusakena satte passati cavamāne upapajjamāne hīne paṇīte suvaṇṇe dubbaṇṇe sugate duggate yathākammūpage satte pajānāti Idampi sāriputta tathāgatassa tathāgatabalaṁ hoti yaṁ balaṁ āgamma tathāgato āsabhaṁ ṭhānaṁ paṭijānāti parisāsu sīhanādaṁ nadati brahmacakkaṁ pavatteti",
-    "zh": "舍利弗，如來以清淨、超越常人的天眼，見諸眾生死時、生時，了知眾生隨其業力而有劣、勝、美、醜、善趣、惡趣（如上：惡行者墮惡趣、善行者生善趣天界）——舍利弗，這也是如來所具的如來之力；如來依此力而自居牛王之位，於眾會中作師子吼，轉動梵輪。"
+    "zh": "舍利弗，如來以清淨、超越常人的天眼，見諸眾生死時、生時，了知眾生隨其業力而有劣、勝、美、醜、善趣、惡趣：『這些尊者眾生具足身惡行、語惡行、意惡行，誹謗聖者，持邪見，造邪見業；他們身壞命終後，生於苦界、惡趣、墮處、地獄。而那些尊者眾生具足身善行、語善行、意善行，不誹謗聖者，持正見，造正見業；他們身壞命終後，生於善趣、天界。』如是，如來以清淨、超越常人的天眼，見諸眾生死時、生時，了知眾生隨其業力而受生——舍利弗，這也是如來所具的如來之力；如來依此力而自居牛王之位，於眾會中作師子吼，轉動梵輪。"
   },
   "mn12:19.1": {
     "pi": "Puna caparaṁ sāriputta tathāgato āsavānaṁ khayā anāsavaṁ cetovimuttiṁ paññāvimuttiṁ diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharati",
@@ -2388,7 +2388,7 @@
   },
   "mn12:25.1": {
     "pi": "Ye kho pana te antarāyikā dhammā vuttā te paṭisevato nālaṁ antarāyāyā ti Tatra vata maṁ samaṇo vā brāhmaṇo vā devo vā māro vā brahmā vā koci vā lokasmiṁ sahadhammena paṭicodessatīti nimittametaṁ sāriputta na samanupassāmi",
-    "zh": "至於那些（我所說的）具障礙性的諸法，對修習者而言不足以（成立指責）——舍利弗，世間任何沙門、婆羅門、天神、魔羅、梵天，或任何人，能以具相同性質之方式指責我，我不見（此因由）。"
+    "zh": "「至於你所說的那些具障礙性的諸法，對修習者而言並不足以成為障礙」——舍利弗，世間任何沙門、婆羅門、天神、魔羅、梵天，或任何人，能以具相同性質之方式指責我，我不見（此因由）。"
   },
   "mn12:25.2": {
     "pi": "Etamahaṁ sāriputta nimittaṁ asamanupassanto khemappatto abhayappatto vesārajjappatto viharāmi",
@@ -2396,7 +2396,7 @@
   },
   "mn12:26.1": {
     "pi": "Yassa kho pana te atthāya dhammo desito so na niyyāti takkarassa sammā dukkhakkhayāyā ti Tatra vata maṁ samaṇo vā brāhmaṇo vā devo vā māro vā brahmā vā koci vā lokasmiṁ sahadhammena paṭicodessatīti nimittametaṁ sāriputta na samanupassāmi",
-    "zh": "至於為了某人利益而所宣說的法，它不能令修習者出離安住——舍利弗，世間任何沙門、婆羅門、天神、魔羅、梵天，或任何人，能以具相同性質之方式指責我，我不見（此因由）。"
+    "zh": "至於為了某人利益而所宣說的法，它不能令修習者正確出離、趣向苦的滅盡——舍利弗，世間任何沙門、婆羅門、天神、魔羅、梵天，或任何人，能以具相同性質之方式指責我，我不見（此因由）。"
   },
   "mn12:26.2": {
     "pi": "Etamahaṁ sāriputta nimittaṁ asamanupassanto khemappatto abhayappatto vesārajjappatto viharāmi",
@@ -2416,7 +2416,7 @@
   },
   "mn12:28.3": {
     "pi": "taṁ sāriputta vācaṁ appahāya taṁ cittaṁ appahāya taṁ diṭṭhiṁ appaṭinissajjitvā yathābhataṁ nikkhitto evaṁ niraye",
-    "zh": "舍利弗，那人不捨棄那言語之事、不捨棄那莊嚴（之念）、不放棄那見解，就如同被承載之物那般，如此被投入地獄。"
+    "zh": "舍利弗，那人不捨棄那言語之事、不捨棄那心、不放棄那見解，就如同被承載之物那般，如此被投入地獄。"
   },
   "mn12:28.4": {
     "pi": "Seyyathāpi sāriputta bhikkhu sīlasampanno samādhisampanno paññāsampanno diṭṭheva dhamme aññaṁ ārādheyya evaṁ sampadamidaṁ sāriputta vadāmi",
@@ -2424,7 +2424,7 @@
   },
   "mn12:28.5": {
     "pi": "Taṁ vācaṁ appahāya taṁ cittaṁ appahāya taṁ diṭṭhiṁ appaṭinissajjitvā yathābhataṁ nikkhitto evaṁ niraye",
-    "zh": "未捨棄那言語，未捨棄那〔裝飾之〕，未捨離那見解，就如同被負載而遭棄置，如此被投入地獄。"
+    "zh": "未捨棄那言語，未捨棄那心，未捨離那見解，就如同被負載而遭棄置，如此被投入地獄。"
   },
   "mn12:29.1": {
     "pi": "Aṭṭha kho imā sāriputta parisā",
@@ -2464,7 +2464,7 @@
   },
   "mn12:30.1": {
     "pi": "Abhijānāmi kho panāhaṁ sāriputta anekasataṁ brāhmaṇaparisaṁ pe",
-    "zh": "然而，舍利弗，我確實親歷數百婆羅門眾……（pe 省略後續同類內容）"
+    "zh": "然而，舍利弗，我確實親歷數百婆羅門眾……（以下省略）"
   },
   "mn12:30.2": {
     "pi": "gahapatiparisaṁ",
@@ -2564,7 +2564,7 @@
   },
   "mn12:33.8": {
     "pi": "Ye kho te sāriputta sattā pūtimacche vā jāyanti pūtikuṇape vā pūtikummāse vā candanikāye vā oḷigalle vā jāyanti",
-    "zh": "舍利弗，那些確實執著（依附）於腐魚、或腐屍、或腐粥、或糞坑而出生者，"
+    "zh": "舍利弗，那些確實執著（依附）於腐魚、或腐屍、或腐粥、或污水坑、或糞坑而出生者，"
   },
   "mn12:33.9": {
     "pi": "ayaṁ vuccati sāriputta saṁsedajā yoni",
@@ -2620,7 +2620,7 @@
   },
   "mn12:36.1": {
     "pi": "Nirayañcāhaṁ sāriputta pajānāmi nirayagāmiñca maggaṁ nirayagāminiñca paṭipadaṁ",
-    "zh": "舍利弗，我了知通往地獄的道，以及通往地獄的行道。"
+    "zh": "舍利弗，我了知地獄、通往地獄的道，以及通往地獄的行道。"
   },
   "mn12:36.2": {
     "pi": "yathā paṭipanno ca kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjati tañca pajānāmi",
@@ -2628,7 +2628,7 @@
   },
   "mn12:36.3": {
     "pi": "Tiracchānayoniñcāhaṁ sāriputta pajānāmi tiracchānayonigāmiñca maggaṁ tiracchānayonigāminiñca paṭipadaṁ",
-    "zh": "舍利弗，我了知通往畜生道的道，以及通往畜生道的行道。"
+    "zh": "舍利弗，我了知畜生道、通往畜生道的道，以及通往畜生道的行道。"
   },
   "mn12:36.4": {
     "pi": "yathā paṭipanno ca kāyassa bhedā paraṁ maraṇā tiracchānayoniṁ upapajjati tañca pajānāmi",
@@ -2636,7 +2636,7 @@
   },
   "mn12:36.5": {
     "pi": "Pettivisayañcāhaṁ sāriputta pajānāmi pettivisayagāmiñca maggaṁ pettivisayagāminiñca paṭipadaṁ",
-    "zh": "舍利弗，我了知通往餓鬼界的道，以及通往餓鬼界的行道。"
+    "zh": "舍利弗，我了知餓鬼界、通往餓鬼界的道，以及通往餓鬼界的行道。"
   },
   "mn12:36.6": {
     "pi": "yathā paṭipanno ca kāyassa bhedā paraṁ maraṇā pettivisayaṁ upapajjati tañca pajānāmi",
@@ -2660,7 +2660,7 @@
   },
   "mn12:36.11": {
     "pi": "Nibbānañcāhaṁ sāriputta pajānāmi nibbānagāmiñca maggaṁ nibbānagāminiñca paṭipadaṁ",
-    "zh": "舍利弗，我了知通往涅槃之道，以及通往涅槃的行道。"
+    "zh": "舍利弗，我了知涅槃、通往涅槃之道，以及通往涅槃的行道。"
   },
   "mn12:36.12": {
     "pi": "yathā paṭipanno ca āsavānaṁ khayā anāsavaṁ cetovimuttiṁ paññāvimuttiṁ diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharati tañca pajānāmi",
@@ -2952,11 +2952,11 @@
   },
   "mn12:43.3": {
     "pi": "takkapariyāhataṁ samaṇo gotamo dhammaṁ deseti vīmaṁsānucaritaṁ sayampaṭibhānan ti",
-    "zh": "「——沙門瞿曇所宣說的（法），是以推論鍛造、遵循考察之途的。」（引語終）"
+    "zh": "「——沙門瞿曇所宣說的（法），是以推論鍛造、遵循考察之途的。」"
   },
   "mn12:43.4": {
     "pi": "taṁ sāriputta vācaṁ appahāya taṁ cittaṁ appahāya taṁ diṭṭhiṁ appaṭinissajjitvā yathābhataṁ nikkhitto evaṁ niraye",
-    "zh": "「舍利弗，不捨棄那語言、不捨棄那（裝飾之物）、未捨離那見，便如同被重物壓載者一般被投置入地獄。」"
+    "zh": "「舍利弗，不捨棄那語言、不捨棄那心、未捨離那見，便如同被重物壓載者一般被投置入地獄。」"
   },
   "mn12:43.5": {
     "pi": "Seyyathāpi sāriputta bhikkhu sīlasampanno samādhisampanno paññāsampanno diṭṭheva dhamme aññaṁ ārādheyya evaṁ sampadamidaṁ sāriputta vadāmi",
@@ -2964,7 +2964,7 @@
   },
   "mn12:43.6": {
     "pi": "taṁ vācaṁ appahāya taṁ cittaṁ appahāya taṁ diṭṭhiṁ appaṭinissajjitvā yathābhataṁ nikkhitto evaṁ niraye",
-    "zh": "「（若人）不捨棄那語言、不捨棄那（裝飾之物）、未捨離那見，便如同被重物壓載者一般被投置入地獄。」"
+    "zh": "「（若人）不捨棄那語言、不捨棄那心、未捨離那見，便如同被重物壓載者一般被投置入地獄。」"
   },
   "mn12:44.1": {
     "pi": "Abhijānāmi kho panāhaṁ sāriputta caturaṅgasamannāgataṁ brahmacariyaṁ caritā",
@@ -2980,11 +2980,11 @@
   },
   "mn12:45.2": {
     "pi": "So na kumbhimukhā paṭiggaṇhāmi na kaḷopimukhā paṭiggaṇhāmi na eḷakamantaraṁ na daṇḍamantaraṁ na musalamantaraṁ na dvinnaṁ bhuñjamānānaṁ na gabbhiniyā na pāyamānāya na purisantaragatāya na saṅkittīsu na yattha sā upaṭṭhito hoti na yattha makkhikā saṇḍasaṇḍacārinī na macchaṁ na maṁsaṁ na suraṁ na merayaṁ na thusodakaṁ pivāmi",
-    "zh": "彼（我）不從壺口、不從缽口接受食物，不在門檻之間、棍棒之間、杵之間接受，不從兩人共食時、懷孕婦女、哺乳婦女、男人群中的女人接受，不在食物分配場合接受，不在那者在場之處接受，不在蒼蠅成群飛舞之處接受；我不受魚、不受肉；不飲「神」（資料所標）、發酵酒、酸粥。"
+    "zh": "彼（我）不從壺口、不從缽口接受食物，不在門檻之間、棍棒之間、杵之間接受，不從兩人共食時、懷孕婦女、哺乳婦女、男人群中的女人接受，不在食物分配場合接受，不在有狗守候之處接受，不在蒼蠅成群飛舞之處接受；我不受魚、不受肉；不飲穀酒、發酵酒、酸粥。"
   },
   "mn12:45.3": {
     "pi": "so ekāgāriko vā homi ekālopiko dvāgāriko vā homi dvālopiko pe sattāgāriko vā homi sattālopiko",
-    "zh": "彼（我）或是只訪一戶（資料釋義「闖入民家」，語境疑為「只訪一戶乞食」）、只取一口食物；或是訪兩戶、取兩口……（省略，乃至）或是訪七戶、取七口食物。"
+    "zh": "彼（我）或是只訪一戶、只取一口食物；或是訪兩戶、取兩口……（省略，乃至）或是訪七戶、取七口食物。"
   },
   "mn12:45.4": {
     "pi": "ekissāpi dattiyā yāpemi dvīhipi dattīhi yāpemi pe sattahipi dattīhi yāpemi",
@@ -2992,7 +2992,7 @@
   },
   "mn12:45.5": {
     "pi": "ekāhikampi āhāraṁ āhāremi dvīhikampi āhāraṁ āhāremi pe sattāhikampi āhāraṁ āhāremi iti evarūpaṁ addhamāsikampi pariyāyabhattabhojanānuyogamanuyutto viharāmi",
-    "zh": "我進食一次（資料不足：資料無釋義，語境疑為「隔一日」），或隔兩日進食一次……（省略，乃至）隔七日進食一次；如此這般，我安住於乃至半月一次間隔進食的修習之中。"
+    "zh": "我一日進食一次，或兩日進食一次……（省略，乃至）七日進食一次；如此這般，我安住於乃至半月一次間隔進食的修習之中。"
   },
   "mn12:45.6": {
     "pi": "So sākabhakkho vā homi sāmākabhakkho vā homi nīvārabhakkho vā homi daddulabhakkho vā homi haṭabhakkho vā homi kaṇabhakkho vā homi ācāmabhakkho vā homi piññākabhakkho vā homi tiṇabhakkho vā homi gomayabhakkho vā homi vanamūlaphalāhāro yāpemi pavattaphalabhojī",
@@ -3000,7 +3000,7 @@
   },
   "mn12:45.7": {
     "pi": "So sāṇānipi dhāremi masāṇānipi dhāremi chavadussānipi dhāremi paṁsukūlānipi dhāremi tirīṭānipi dhāremi ajinampi dhāremi ajinakkhipampi dhāremi kusacīrampi dhāremi vākacīrampi dhāremi phalakacīrampi dhāremi kesakambalampi dhāremi vāḷakambalampi dhāremi ulūkapakkhampi dhāremi",
-    "zh": "彼（我）穿著麻布衣、混紡布衣、裹屍布、糞掃衣、樹皮布衣、（資料所標「被征服的」，語境疑為獸皮）、黑羚羊皮披風、吉祥草編衣、樹皮衣、木板條衣、（資料所標「苦行者教師家族名」，語境疑為髮毛毯）、馬鬃毯、貓頭鷹翅膀衣。"
+    "zh": "彼（我）穿著麻布衣、混紡布衣、裹屍布、糞掃衣、樹皮布衣、羚羊皮、黑羚羊皮披風、吉祥草編衣、樹皮衣、木板條衣、人髮編毯、馬鬃毯、貓頭鷹翅膀衣。"
   },
   "mn12:45.8": {
     "pi": "kesamassulocakopi homi kesamassulocanānuyogamanuyutto",
@@ -3196,7 +3196,7 @@
   },
   "mn12:52.4": {
     "pi": "kolehi yāpemā ti",
-    "zh": "「以棗（清淨）。」"
+    "zh": "「我們以棗維生。」"
   },
   "mn12:52.5": {
     "pi": "Te kolampi khādanti kolacuṇṇampi khādanti kolodakampi pivanti",
@@ -3224,11 +3224,11 @@
   },
   "mn12:52.11": {
     "pi": "Tadāpi etaparamoyeva kolo ahosi seyyathāpi etarahi",
-    "zh": "那時候，（托缽的）家戶至多就這樣——就如同現在一般。"
+    "zh": "那時候，棗子至多也就是這麼大——就如同現在一般。"
   },
   "mn12:52.12": {
     "pi": "Tassa mayhaṁ sāriputta ekaṁyeva kolaṁ āhāraṁ āhārayato adhimattakasimānaṁ patto kāyo hoti",
-    "zh": "舍利弗，對我而言，在僅進食一家之食物時，身體達到了極度消瘦的狀態。"
+    "zh": "舍利弗，對我而言，在僅以一顆棗為食時，身體達到了極度消瘦的狀態。"
   },
   "mn12:52.13": {
     "pi": "Seyyathāpi nāma āsītikapabbāni vā kāḷapabbāni vā evamevassu me aṅgapaccaṅgāni bhavanti tāyevappāhāratāya",
@@ -3260,11 +3260,11 @@
   },
   "mn12:52.20": {
     "pi": "So kho ahaṁ sāriputta vaccaṁ vā muttaṁ vā karissāmī ti tattheva avakujjo papatāmi tāyevappāhāratāya",
-    "zh": "舍利弗，確實，我——（一想到）糞便、[資料不足]、[被解脫之物]——就在那當場面朝下倒下，正是因為那同樣的缺乏食物。"
+    "zh": "舍利弗，確實，我正要排糞或排尿時，就在那當場面朝下倒下，正是因為那同樣的缺乏食物。"
   },
   "mn12:52.21": {
     "pi": "So kho ahaṁ sāriputta tameva kāyaṁ assāsento pāṇinā gattāni anomajjāmi Tassa mayhaṁ sāriputta pāṇinā gattāni anomajjato pūtimūlāni lomāni kāyasmā patanti tāyevappāhāratāya",
-    "zh": "舍利弗，確實，我撫慰著那同一個[資料不足]，用手輕撫肢體。舍利弗，於我用手撫摸肢體之時，根部已腐爛的體毛從身體脫落，正是因為那同樣的缺乏食物。"
+    "zh": "舍利弗，確實，我撫慰著那同一個身體，用手輕撫肢體。舍利弗，於我用手撫摸肢體之時，根部已腐爛的體毛從身體脫落，正是因為那同樣的缺乏食物。"
   },
   "mn12:53-55.1": {
     "pi": "Santi kho pana sāriputta eke samaṇabrāhmaṇā evaṁvādino evaṁdiṭṭhino",
@@ -3320,7 +3320,7 @@
   },
   "mn12:53-55.14": {
     "pi": "Tassa mayhaṁ sāriputta ekaṁyeva taṇḍulaṁ āhāraṁ āhārayato adhimattakasimānaṁ patto kāyo hoti",
-    "zh": "舍利弗，對我這以僅僅一粒米為食之人，身體達到了極度消瘦的狀態（t8、t9 詞元資料不足，無法完整重構此句）。"
+    "zh": "舍利弗，對我這以僅僅一粒米為食之人，身體達到了極度消瘦的狀態。"
   },
   "mn12:53-55.15": {
     "pi": "Seyyathāpi nāma āsītikapabbāni vā kāḷapabbāni vā evamevassu me aṅgapaccaṅgāni bhavanti tāyevappāhāratāya",
@@ -3352,7 +3352,7 @@
   },
   "mn12:53-55.22": {
     "pi": "So kho ahaṁ sāriputta vaccaṁ vā muttaṁ vā karissāmī ti tattheva avakujjo papatāmi tāyevappāhāratāya",
-    "zh": "舍利弗，確實，當我欲解糞便或（排放之物）時，便就在那裡臉朝下跌倒——正是由於那同樣的斷食之故。"
+    "zh": "舍利弗，確實，當我欲解糞便或小便時，便就在那裡臉朝下跌倒——正是由於那同樣的斷食之故。"
   },
   "mn12:53-55.23": {
     "pi": "So kho ahaṁ sāriputta tameva kāyaṁ assāsento pāṇinā gattāni anomajjāmi Tassa mayhaṁ sāriputta pāṇinā gattāni anomajjato pūtimūlāni lomāni kāyasmā patanti tāyevappāhāratāya",
@@ -3452,7 +3452,7 @@
   },
   "mn12:62.3": {
     "pi": "Yato ca kho ayaṁ bhavaṁ puriso jiṇṇo hoti vuddho mahallako addhagato vayoanuppatto āsītiko vā nāvutiko vā vassasatiko vā jātiyā atha tamhā paññāveyyattiyā parihāyatī ti",
-    "zh": "然而確實，當這位尊貴的人衰老、老朽、年邁、到達生命最後階段，〔āsītiko 逐字中譯：資料 gloss 有誤，無法依資料確定〕，或九十歲，或百歲，自出生起——那時，那些慧之明敏〔t22 未見於所提供資料，動詞缺失，句意無法完整呈現〕。』"
+    "zh": "然而確實，當這位尊貴的人衰老、老朽、年邁、到達生命最後階段，自出生以來已八十歲，或九十歲，或百歲——那時，他便從那慧之明敏中退失。』"
   },
   "mn12:62.4": {
     "pi": "Na kho panetaṁ sāriputta evaṁ daṭṭhabbaṁ",
@@ -3460,15 +3460,15 @@
   },
   "mn12:62.5": {
     "pi": "Ahaṁ kho pana sāriputta etarahi jiṇṇo vuddho mahallako addhagato vayoanuppatto āsītiko me vayo vattati",
-    "zh": "「舍利弗，然而我如今確實已衰老、年高、年邁、老邁、已達暮年、〔資料不足〕，我的衰滅正在流逝。」"
+    "zh": "「舍利弗，然而我如今確實已衰老、年高、年邁、老邁、已達暮年，我的年歲已八十。」"
   },
   "mn12:62.6": {
     "pi": "Idha me assu sāriputta cattāro sāvakā vassasatāyukā vassasatajīvino paramāya satiyā ca gatiyā ca dhitiyā ca samannāgatā paramena ca paññāveyyattiyena",
-    "zh": "「舍利弗，假若此處有四位壽命百歲、活滿百歲的聲聞弟子，具備最極致的〔存在〕、行進與決心，及最殊勝的智慧辨析力——」"
+    "zh": "「舍利弗，假若此處有四位壽命百歲、活滿百歲的聲聞弟子，具備最極致的憶念、行進與決心，及最殊勝的智慧辨析力——」"
   },
   "mn12:62.7": {
     "pi": "Seyyathāpi sāriputta daḷhadhammā dhanuggaho sikkhito katahattho katūpāsano lahukena asanena appakasireneva tiriyaṁ tālacchāyaṁ atipāteyya",
-    "zh": "「舍利弗，就如一位持強弓的弓手，受過訓練、技術嫻熟、完成靶場訓練，以輕快的〔飲食；依提供詞義，語境疑為「箭」〕，毫不費力地射過〔資料不足〕棕櫚樹蔭——」"
+    "zh": "「舍利弗，就如一位持強弓的弓手，受過訓練、技術嫻熟、完成靶場訓練，以輕箭毫不費力地橫向射過棕櫚樹蔭——」"
   },
   "mn12:62.8": {
     "pi": "evaṁ adhimattasatimanto evaṁ adhimattagatimanto evaṁ adhimattadhitimanto evaṁ paramena paññāveyyattiyena samannāgatā",
@@ -3476,11 +3476,11 @@
   },
   "mn12:62.9": {
     "pi": "Te maṁ catunnaṁ satipaṭṭhānānaṁ upādāyupādāya pañhaṁ puccheyyuṁ puṭṭho puṭṭho cāhaṁ tesaṁ byākareyyaṁ byākatañca me byākatato dhāreyyuṁ na ca maṁ dutiyakaṁ uttari paṭipuccheyyuṁ",
-    "zh": "「那些弟子們一再就四念處向我詢問；每次被問，我都答覆他們，他們能記持我所答覆的，且不再〔資料不足〕進一步向我反問。」"
+    "zh": "「那些弟子們一再就四念處向我詢問；每次被問，我都答覆他們，他們能記持我所答覆的，且不再第二次進一步向我反問。」"
   },
   "mn12:62.10": {
     "pi": "Aññatra asitapītakhāyitasāyitā aññatra uccārapassāvakammā aññatra niddākilamathapaṭivinodanā apariyādinnāyevassa sāriputta tathāgatassa dhammadesanā apariyādinnaṁyevassa tathāgatassa dhammapadabyañjanaṁ apariyādinnaṁyevassa tathāgatassa pañhapaṭibhānaṁ",
-    "zh": "「舍利弗，除了飲食嚼嘗之事、大小便之事、排除睡眠疲勞之事，如來的說法、如來的法句闡釋、如來對問題的即興答覆——」"
+    "zh": "「舍利弗，除了飲食嚼嘗之事、大小便之事、排除睡眠疲勞之事，如來的說法仍未窮盡，如來的法句闡釋仍未窮盡，如來對問題的即興答覆仍未窮盡。」"
   },
   "mn12:62.11": {
     "pi": "Atha me te cattāro sāvakā vassasatāyukā vassasatajīvino vassasatassa accayena kālaṁ kareyyuṁ",
@@ -3496,11 +3496,11 @@
   },
   "mn12:63.2": {
     "pi": "asammohadhammo satto loke uppanno bahujanahitāya bahujanasukhāya lokānukampāya atthāya hitāya sukhāya devamanussānan ti mameva taṁ sammā vadamāno vadeyya",
-    "zh": "「『本性不迷惑的眾生出現世間，為眾多人的利益、為眾多人的安樂、以悲憫世間之心、為了義利、為了福祉、為了樂』——正確地說話的人若說那話，確實應說的是我。」"
+    "zh": "「『本性不迷惑的眾生出現世間，為眾多人的利益、為眾多人的安樂、以悲憫世間之心、為了義利、為了福祉、為了天神與人的安樂』——正確地說話的人若說那話，確實應說的是我。」"
   },
   "mn12:63.3": {
     "pi": "asammohadhammo satto loke uppanno bahujanahitāya bahujanasukhāya lokānukampāya atthāya hitāya sukhāya devamanussānan ti",
-    "zh": "本性無迷惑的（人），執著（繫縛）於世間中出現，為眾多人的利益、眾多人的安樂，出於對世間的悲憫，為了利益、福祉與安樂。"
+    "zh": "本性不迷惑的眾生出現世間，為眾多人的利益、眾多人的安樂，出於對世間的悲憫，為了天神與人的利益、福祉與安樂。"
   },
   "mn12:64.1": {
     "pi": "Tena kho pana samayena āyasmā nāgasamālo bhagavato piṭṭhito ṭhito hoti bhagavantaṁ bījayamāno",
@@ -3524,7 +3524,7 @@
   },
   "mn12:64.6": {
     "pi": "Tasmātiha tvaṁ nāgasamāla imaṁ dhammapariyāyaṁ lomahaṁsanapariyāyotveva naṁ dhārehī ti",
-    "zh": "「因此，那迦三摩羅，你當憶持此法門，如是（稱之）。」"
+    "zh": "「因此，那迦三摩羅，你當憶持此法門為『身毛豎立法門』。」"
   },
   "mn12:64.7": {
     "pi": "Idamavoca bhagavā",
@@ -3656,7 +3656,7 @@
   },
   "mn13:5.14": {
     "pi": "bhagavato santike etassa bhāsitassa atthaṁ ājānissāmā ti",
-    "zh": "〔來至〕世尊座前，〔詢問〕此所說之義理。（段落主要動詞缺於所提供詞形，白話依現有詞形合譯）"
+    "zh": "「我們將在世尊座前，了解此所說之義理。」"
   },
   "mn13:6.1": {
     "pi": "Evaṁvādino bhikkhave aññatitthiyā paribbājakā evamassu vacanīyā",
@@ -3688,7 +3688,7 @@
   },
   "mn13:6.8": {
     "pi": "Nāhaṁ taṁ bhikkhave passāmi sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya yo imesaṁ pañhānaṁ veyyākaraṇena cittaṁ ārādheyya aññatra tathāgatena vā tathāgatasāvakena vā ito vā pana sutvā",
-    "zh": "諸比丘，我在含天神、含魔、含梵天、含沙門婆羅門、含天神與人的眾生世界中，不見有誰能以答覆這些問題令（人）滿足——除了如來、或如來的聲聞弟子、或從此聽聞後（的人）。"
+    "zh": "諸比丘，我在含天神、含魔、含梵天、含沙門婆羅門、含天神與人的眾生世界中，不見有誰能以答覆這些問題令心滿足——除了如來、或如來的聲聞弟子、或從此聽聞後（的人）。"
   },
   "mn13:7.1": {
     "pi": "Ko ca bhikkhave kāmānaṁ assādo",
@@ -3708,7 +3708,7 @@
   },
   "mn13:7.5": {
     "pi": "sotaviññeyyā saddā pe",
-    "zh": "耳所識之聲……（省略符號，以下同前）。"
+    "zh": "耳所識之聲……（以下省略，同前）。"
   },
   "mn13:7.6": {
     "pi": "ghānaviññeyyā gandhā",
@@ -3752,7 +3752,7 @@
   },
   "mn13:9.1": {
     "pi": "Tassa ce bhikkhave kulaputtassa evaṁ uṭṭhahato ghaṭato vāyamato te bhogā nābhinipphajjanti",
-    "zh": "諸比丘，若彼良家子如此振作、〔資料不足：ghaṭato〕、精勤努力，那些財富卻未能成就；"
+    "zh": "諸比丘，若彼良家子如此振作、奮力、精勤努力，那些財富卻未能成就；"
   },
   "mn13:9.2": {
     "pi": "So socati kilamati paridevati urattāḷiṁ kandati sammohaṁ āpajjati",
@@ -3768,7 +3768,7 @@
   },
   "mn13:10.1": {
     "pi": "Tassa ce bhikkhave kulaputtassa evaṁ uṭṭhahato ghaṭato vāyamato te bhogā abhinipphajjanti",
-    "zh": "諸比丘，若彼良家子如此振作、〔資料不足：ghaṭato〕、精勤努力，那些財富得以成就；"
+    "zh": "諸比丘，若彼良家子如此振作、奮力、精勤努力，那些財富得以成就；"
   },
   "mn13:10.2": {
     "pi": "So tesaṁ bhogānaṁ ārakkhādhikaraṇaṁ dukkhaṁ domanassaṁ paṭisaṁvedeti",
@@ -3776,7 +3776,7 @@
   },
   "mn13:10.3": {
     "pi": "kinti me bhoge neva rājāno hareyyuṁ na corā hareyyuṁ na aggi daheyya na udakaṁ vaheyya na appiyā dāyādā hareyyun ti",
-    "zh": "「如何使我的財富不被諸王奪走、不被盜賊奪走、不被火〔燒毀〕、不被水〔沖走〕、也不被不親愛的繼承人取走？」（t11 daheyya、t13 udakaṁ 所提供資料有不足，詳見各詞注。）"
+    "zh": "「如何使我的財富不被諸王奪走、不被盜賊奪走、不被火燒毀、不被水沖走、也不被不親愛的繼承人取走？」"
   },
   "mn13:10.4": {
     "pi": "Tassa evaṁ ārakkhato gopayato te bhoge rājāno vā haranti corā vā haranti aggi vā dahati udakaṁ vā vahati appiyā vā dāyādā haranti",
@@ -3852,7 +3852,7 @@
   },
   "mn13:14.3": {
     "pi": "kasāhipi tāḷenti vettehipi tāḷenti aḍḍhadaṇḍakehipi tāḷenti hatthampi chindanti pādampi chindanti hatthapādampi chindanti kaṇṇampi chindanti nāsampi chindanti kaṇṇanāsampi chindanti bilaṅgathālikampi karonti saṅkhamuṇḍikampi karonti rāhumukhampi karonti jotimālikampi karonti hatthapajjotikampi karonti erakavattikampi karonti cīrakavāsikampi karonti eṇeyyakampi karonti baḷisamaṁsikampi karonti kahāpaṇikampi karonti khārāpatacchikampi karonti palighaparivattikampi karonti palālapīṭhakampi karonti tattenapi telena osiñcanti sunakhehipi khādāpenti jīvantampi sūle uttāsenti asināpi sīsaṁ chindanti",
-    "zh": "以（資料不足）打、以藤杖打、以短棍打；砍去手、砍去腳、砍去手腳、砍去耳、砍去（資料不足）、砍去耳鼻；施以 bilaṅgathālikā 刑、saṅkhamuṇḍika 刑、rāhumukha 刑、jotimālika 刑、hatthapajjotika 刑、erakavattika 刑、cīrakavāsika 刑、eṇeyyaka 刑、baḷisamaṃsika 刑、kahāpaṇika 刑、khārāpatacchika 刑、palighaparivattika 刑、palālapīṭhaka 刑；以熱油澆身，縱狗撕咬，將人活活穿刺於樁上，復以劍斬首。"
+    "zh": "以鞭打、以藤杖打、以短棍打；砍去手、砍去腳、砍去手腳、砍去耳、砍去鼻、砍去耳鼻；施以 bilaṅgathālikā 刑、saṅkhamuṇḍika 刑、rāhumukha 刑、jotimālika 刑、hatthapajjotika 刑、erakavattika 刑、cīrakavāsika 刑、eṇeyyaka 刑、baḷisamaṃsika 刑、kahāpaṇika 刑、khārāpatacchika 刑、palighaparivattika 刑、palālapīṭhaka 刑；以熱油澆身，縱狗撕咬，將人活活穿刺於樁上，復以劍斬首。"
   },
   "mn13:14.4": {
     "pi": "Te tattha maraṇampi nigacchanti maraṇamattampi dukkhaṁ",
@@ -3868,7 +3868,7 @@
   },
   "mn13:15.2": {
     "pi": "Te kāyena duccaritaṁ caritvā vācāya duccaritaṁ caritvā manasā duccaritaṁ caritvā kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjanti",
-    "zh": "彼等以身行惡已、以語行惡已、以意行惡已，身壞命終之後，投生於（資料疑誤處）惡趣、墮落之境、地獄。"
+    "zh": "彼等以身行惡已、以語行惡已、以意行惡已，身壞命終之後，投生於苦界、惡趣、墮落之境、地獄。"
   },
   "mn13:15.3": {
     "pi": "Ayampi bhikkhave kāmānaṁ ādīnavo samparāyiko dukkhakkhandho kāmahetu kāmanidānaṁ kāmādhikaraṇaṁ kāmānameva hetu",
@@ -3916,7 +3916,7 @@
   },
   "mn13:19.2": {
     "pi": "Idha bhikkhave tameva bhaginiṁ passeyya aparena samayena āsītikaṁ vā nāvutikaṁ vā vassasatikaṁ vā jātiyā jiṇṇaṁ gopānasivaṅkaṁ bhoggaṁ daṇḍaparāyanaṁ pavedhamānaṁ gacchantiṁ āturaṁ gatayobbanaṁ khaṇḍadantaṁ palitakesaṁ vilūnaṁ khalitasiraṁ valinaṁ tilakāhatagattaṁ",
-    "zh": "比丘們，於此，（若）在另一時見到那同一位姊妹——〔資料不足〕、或九十歲、或一百歲——自出生以來衰老、彎曲如椽、〔堪用的〕、倚杖而行、顫抖行走、患病、年華已逝、齒牙殘缺、白髮、頭髮禿落、禿頂、皺紋叢生、身有斑點……"
+    "zh": "比丘們，於此，（若）在另一時見到那同一位姊妹——或八十歲、或九十歲、或一百歲——自出生以來衰老、彎曲如椽、佝僂、倚杖而行、顫抖行走、患病、年華已逝、齒牙殘缺、白髮、頭髮禿落、禿頂、皺紋叢生、身有斑點……"
   },
   "mn13:19.3": {
     "pi": "Taṁ kiṁ maññatha bhikkhave",
@@ -4080,7 +4080,7 @@
   },
   "mn13:32.5": {
     "pi": "Abyābajjhaparamāhaṁ bhikkhave vedanānaṁ assādaṁ vadāmi",
-    "zh": "比丘們，此即我所說受的樂味。"
+    "zh": "比丘們，我說諸受的樂味，以無損惱為最上。"
   },
   "mn13:33-35.1": {
     "pi": "Puna caparaṁ bhikkhave bhikkhu vitakkavicārānaṁ vūpasamā ajjhattaṁ sampasādanaṁ cetaso ekodibhāvaṁ avitakkaṁ avicāraṁ samādhijaṁ pītisukhaṁ dutiyaṁ jhānaṁ upasampajja viharati pe",
@@ -4100,7 +4100,7 @@
   },
   "mn13:33-35.5": {
     "pi": "Abyābajjhaparamāhaṁ bhikkhave vedanānaṁ assādaṁ vadāmi",
-    "zh": "比丘們，我說諸受之味。"
+    "zh": "比丘們，我說諸受的樂味，以無損惱為最上。"
   },
   "mn13:36.1": {
     "pi": "Ko ca bhikkhave vedanānaṁ ādīnavo",
@@ -4196,7 +4196,7 @@
   },
   "mn141:5.3": {
     "pi": "Paṇḍitā bhikkhū anuggāhakā sabrahmacārīnaṁ",
-    "zh": "他們是智慧的比丘，是同修梵行者的（anuggāhakā 字釋缺）。"
+    "zh": "他們是智慧的比丘，是同修梵行者的資助者。"
   },
   "mn141:5.4": {
     "pi": "Seyyathāpi bhikkhave janetā evaṁ sāriputto",
@@ -4212,7 +4212,7 @@
   },
   "mn141:5.7": {
     "pi": "Sāriputto bhikkhave pahoti cattāri ariyasaccāni vitthārena ācikkhituṁ desetuṁ paññāpetuṁ paṭṭhapetuṁ vivarituṁ vibhajituṁ uttānīkātun ti",
-    "zh": "諸比丘，舍利弗能夠廣詳地宣說、教導、描述、建立、闡明、分析四聖諦。"
+    "zh": "諸比丘，舍利弗能夠廣詳地宣說、教導、描述、建立、揭示、分析、闡明四聖諦。"
   },
   "mn141:6.1": {
     "pi": "Idamavoca bhagavā",
@@ -4240,7 +4240,7 @@
   },
   "mn141:8.1": {
     "pi": "Tathāgatena āvuso arahatā sammāsambuddhena bārāṇasiyaṁ isipatane migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmiṁ yadidaṁ",
-    "zh": "「道友們，如來、阿羅漢、正等正覺者，在波羅奈城仙人墮處鹿野苑，轉動了無上法輪——此法輪不可逆轉，在世間無論沙門、婆羅門、天神、魔羅、梵天或任何人均然——亦即……」（注：各 vā 詞條資料不足，整段語義依其餘 token 合成）"
+    "zh": "「道友們，如來、阿羅漢、正等正覺者，在波羅奈城仙人墮處鹿野苑，轉動了無上法輪——此法輪不可逆轉，在世間無論沙門、婆羅門、天神、魔羅、梵天或任何人均然——亦即……」"
   },
   "mn141:8.2": {
     "pi": "catunnaṁ ariyasaccānaṁ ācikkhanā desanā paññāpanā paṭṭhapanā vivaraṇā vibhajanā uttānīkammaṁ",
@@ -4316,7 +4316,7 @@
   },
   "mn141:15.2": {
     "pi": "Yo kho āvuso aññataraññatarena byasanena samannāgatassa aññataraññatarena dukkhadhammena phuṭṭhassa ādevo paridevo ādevanā paridevanā ādevitattaṁ paridevitattaṁ",
-    "zh": "凡確實，諸友，遭遇某種某種不幸、被某種某種苦性法所觸及者，其哀嘆、悲泣、哀嘆（陰性）、悲泣（陰性）、哀嘆之狀態、悲泣之狀態——"
+    "zh": "凡確實，諸友，遭遇某種某種不幸、被某種某種苦性法所觸及者，其哀嘆、悲泣、哀嘆之舉、悲泣之舉、哀嘆之狀態、悲泣之狀態——"
   },
   "mn141:15.3": {
     "pi": "ayaṁ vuccatāvuso paridevo",
@@ -4380,7 +4380,7 @@
   },
   "mn141:19.6": {
     "pi": "Jarādhammānaṁ āvuso sattānaṁ pe",
-    "zh": "賢友們，對於本性會衰老的執著者們……（pe：資料不足）"
+    "zh": "賢友們，對於本性會衰老的執著者們……（以下省略）"
   },
   "mn141:19.7": {
     "pi": "byādhidhammānaṁ āvuso sattānaṁ",
@@ -4396,7 +4396,7 @@
   },
   "mn141:19.10": {
     "pi": "aho vata mayaṁ na sokaparidevadukkhadomanassupāyāsadhammā assāma na ca vata no sokaparidevadukkhadomanassupāyāsā āgaccheyyun ti",
-    "zh": "「日！從事修行的我們，願不成為具有憂、悲、苦、憂惱、絕望本質者；且（文法元語言：字母 c），從事修行的，（文法元語言：否定 no）憂、悲、苦、憂惱、絕望。」（ti 引文終）"
+    "zh": "『啊，願我們不具有憂、悲、苦、憂惱、絕望之性，願憂、悲、苦、憂惱、絕望不要來到我們身上！』"
   },
   "mn141:19.11": {
     "pi": "Na kho panetaṁ icchāya pattabbaṁ",
@@ -4540,7 +4540,7 @@
   },
   "mn141:29.5": {
     "pi": "uppannānaṁ kusalānaṁ dhammānaṁ ṭhitiyā asammosāya bhiyyobhāvāya vepullāya bhāvanāya pāripūriyā chandaṁ janeti vāyamati vīriyaṁ ārabhati cittaṁ paggaṇhāti padahati",
-    "zh": "為了已生起的善法的穩固、不忘失、增長、擴展、修習與完滿，（他）生起意欲、努力、振起精進、攝持心（資料標為「裝飾的」）、精勤。"
+    "zh": "為了已生起的善法的穩固、不忘失、增長、擴展、修習與完滿，（他）生起意欲、努力、振起精進、攝持心、精勤。"
   },
   "mn141:29.6": {
     "pi": "ayaṁ vuccatāvuso sammāvāyāmo",
@@ -4584,7 +4584,7 @@
   },
   "mn141:31.4": {
     "pi": "pītiyā ca virāgā upekkhako ca viharati pe tatiyaṁ jhānaṁ pe",
-    "zh": "從喜的離欲，住於捨……第三禪……（pe 為文本縮略標記，資料不足，以省略號代）"
+    "zh": "從喜的離欲，住於捨……（中略）……第三禪……（以下省略）"
   },
   "mn141:31.5": {
     "pi": "catutthaṁ jhānaṁ upasampajja viharati",
@@ -4600,11 +4600,11 @@
   },
   "mn141:32.1": {
     "pi": "Tathāgatenāvuso arahatā sammāsambuddhena bārāṇasiyaṁ isipatane migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmiṁ yadidaṁ",
-    "zh": "由阿羅漢、正等正覺者在波羅奈仙人墮處鹿野苑所轉起的無上法輪，任何沙門、婆羅門、天神、魔、梵天或世間中任何人皆不可逆轉——亦即……"
+    "zh": "由如來、阿羅漢、正等正覺者在波羅奈仙人墮處鹿野苑所轉起的無上法輪，任何沙門、婆羅門、天神、魔、梵天或世間中任何人皆不可逆轉——亦即……"
   },
   "mn141:32.2": {
     "pi": "imesaṁ catunnaṁ ariyasaccānaṁ ācikkhanā desanā paññāpanā paṭṭhapanā vivaraṇā vibhajanā uttānīkamman ti",
-    "zh": "對這四聖諦的宣示、教說、施設、安立、開顯、分別。"
+    "zh": "對這四聖諦的宣示、教說、施設、安立、開顯、分別、闡明。"
   },
   "mn141:32.3": {
     "pi": "Idamavoca āyasmā sāriputto",
@@ -4632,7 +4632,7 @@
   },
   "mn14:2.2": {
     "pi": "dīgharattāhaṁ bhante bhagavatā evaṁ dhammaṁ desitaṁ ājānāmi",
-    "zh": "「大德，我如此了解世尊所說之法："
+    "zh": "「大德，長久以來，我如此了解世尊所說之法："
   },
   "mn14:2.3": {
     "pi": "lobho cittassa upakkileso doso cittassa upakkileso moho cittassa upakkileso ti",
@@ -4744,7 +4744,7 @@
   },
   "mn14:6.8": {
     "pi": "kāyaviññeyyā phoṭṭhabbā iṭṭhā kantā manāpā piyarūpā kāmūpasaṁhitā rajanīyā",
-    "zh": "身根所識知的觸所緣——（觸所緣一詞資料不足）——可意的、令人愉悅的、悅意的、具親愛相的、與欲相應的、令人貪染的"
+    "zh": "身根所識知的觸所緣——可意的、令人愉悅的、悅意的、具親愛相的、與欲相應的、令人貪染的"
   },
   "mn14:6.9": {
     "pi": "ime kho mahānāma pañca kāmaguṇā",
@@ -4752,7 +4752,7 @@
   },
   "mn14:6.10": {
     "pi": "Yaṁ kho mahānāma ime pañca kāmaguṇe paṭicca uppajjati sukhaṁ somanassaṁ",
-    "zh": "摩訶男，確實，凡以這五種欲功德為緣（paṭicca 詞義資料不足）而生起的，即是樂與悅意。"
+    "zh": "摩訶男，確實，凡以這五種欲功德為緣而生起的，即是樂與悅意。"
   },
   "mn14:6.11": {
     "pi": "ayaṁ kāmānaṁ assādo",
@@ -4948,7 +4948,7 @@
   },
   "mn14:17.9": {
     "pi": "Tañca panamhākaṁ ruccati ceva khamati ca tena camha attamanā ti",
-    "zh": "「此（教義）令彼等歡喜且認可，彼等因此心生喜悅。」"
+    "zh": "「此（教義）令我們歡喜且認可，我們因此心生喜悅。」"
   },
   "mn14:18.1": {
     "pi": "Evaṁ vutte ahaṁ mahānāma te nigaṇṭhe etadavocaṁ",
@@ -5096,11 +5096,11 @@
   },
   "mn14:21.2": {
     "pi": "Taṁ kiṁ maññathāvuso nigaṇṭhā pahoti rājā māgadho seniyo bimbisāro",
-    "zh": "「諸尼乾陀，此事如何？摩揭陀王勝軍頻婆娑羅能夠……」（句意於後續延續）"
+    "zh": "「諸尼乾陀，此事如何？摩揭陀王勝軍頻婆娑羅能夠……」"
   },
   "mn14:21.3": {
     "pi": "aniñjamāno kāyena abhāsamāno vācaṁ satta rattindivāni ekantasukhaṁ paṭisaṁvedī viharitun ti",
-    "zh": "身不動搖、不發一語，執著於晝夜，感受純一之樂。"
+    "zh": "身不動搖、不發一語，七晝夜感受純一之樂而住嗎？"
   },
   "mn14:21.4": {
     "pi": "No hidaṁ āvuso",
@@ -5424,7 +5424,7 @@
   },
   "mn15:4.2": {
     "pi": "vadantu maṁ āyasmanto vacanīyomhi āyasmantehī ti so ca hoti suvaco sovacassakaraṇehi dhammehi samannāgato khamo padakkhiṇaggāhī anusāsaniṁ atha kho naṁ sabrahmacārī vattabbañceva maññanti anusāsitabbañca maññanti tasmiñca puggale vissāsaṁ āpajjitabbaṁ maññanti",
-    "zh": "「願諸尊者向我說吧！」——他且成為易於教誨者，具足令人易於交談的諸法，〔資料不足〕，正確領受教誡。於是，同梵行者確實認為他值得受教誡，亦認為應對此人生起信任。"
+    "zh": "「願諸尊者向我說吧！」——他且成為易於教誨者，具足令人易於交談的諸法，能忍耐，正確領受教誡。於是，同梵行者確實認為他值得受教誡，亦認為應對此人生起信任。"
   },
   "mn15:5.1": {
     "pi": "Katame cāvuso sovacassakaraṇā dhammā",
@@ -5712,7 +5712,7 @@
   },
   "mn15:6.22": {
     "pi": "Evaṁ jānantenāvuso bhikkhunā codito codakena codakaṁ nappaṭippharissāmī ti cittaṁ uppādetabbaṁ",
-    "zh": "如此，比丘被責難者責難時，對責難者，應當生起（如是反思之）心念。"
+    "zh": "如此，比丘被責難者責難時，應當生起「我將不反擊責難者」之心念。"
   },
   "mn15:6.23": {
     "pi": "Yo khvāyaṁ puggalo codito codakena codakaṁ apasādeti ayaṁ me puggalo appiyo amanāpo",
@@ -5724,7 +5724,7 @@
   },
   "mn15:6.25": {
     "pi": "Evaṁ jānantenāvuso bhikkhunā codito codakena codakaṁ na apasādessāmī ti cittaṁ uppādetabbaṁ",
-    "zh": "如此，比丘被責難者責難時，對責難者，應當生起「不（貶低）」之心念。"
+    "zh": "如此，比丘被責難者責難時，應當生起「我將不貶低責難者」之心念。"
   },
   "mn15:6.26": {
     "pi": "Yo khvāyaṁ puggalo codito codakena codakassa paccāropeti ayaṁ me puggalo appiyo amanāpo",
@@ -5736,7 +5736,7 @@
   },
   "mn15:6.28": {
     "pi": "Evaṁ jānantenāvuso bhikkhunā codito codakena codakassa na paccāropessāmī ti cittaṁ uppādetabbaṁ",
-    "zh": "如此，比丘被責難者責難時，對責難者，應當生起「不（反脣相稽）」之心念。"
+    "zh": "如此，比丘被責難者責難時，應當生起「我將不向責難者反脣相稽」之心念。"
   },
   "mn15:6.29": {
     "pi": "Yo khvāyaṁ puggalo codito codakena aññenaññaṁ paṭicarati bahiddhā kathaṁ apanāmeti kopañca dosañca appaccayañca pātukaroti ayaṁ me puggalo appiyo amanāpo",
@@ -5964,11 +5964,11 @@
   },
   "mn15:7.36": {
     "pi": "kiṁ nu khomhi codito codakena codakaṁ paṭippharāmī ti",
-    "zh": "「我究竟是被指責者指責時的什麼樣的人？」"
+    "zh": "「我究竟是否在被指責者指責時，反擊指責者呢？」"
   },
   "mn15:7.37": {
     "pi": "Sace āvuso bhikkhu paccavekkhamāno evaṁ jānāti codito khomhi codakena codakaṁ paṭippharāmī ti tenāvuso bhikkhunā tesaṁyeva pāpakānaṁ akusalānaṁ dhammānaṁ pahānāya vāyamitabbaṁ",
-    "zh": "諸友，若比丘省察時如此了知：「我確實被指責者所指責」——彼比丘應當為了捨棄那些惡的、不善的法而精進努力。"
+    "zh": "諸友，若比丘省察時如此了知：「我確實在被指責者指責時，反擊指責者」——彼比丘應當為了捨棄那些惡的、不善的法而精進努力。"
   },
   "mn15:7.38": {
     "pi": "Sace panāvuso bhikkhu paccavekkhamāno evaṁ jānāti",
@@ -5976,7 +5976,7 @@
   },
   "mn15:7.39": {
     "pi": "codito khomhi codakena codakaṁ nappaṭippharāmī ti tenāvuso bhikkhunā teneva pītipāmojjena vihātabbaṁ ahorattānusikkhinā kusalesu dhammesu",
-    "zh": "「我確實被指責者所指責」——彼比丘便應以喜悅欣喜、日夜於善法中修學而住。"
+    "zh": "「我確實在被指責者指責時，不反擊指責者」——彼比丘便應以喜悅欣喜、日夜於善法中修學而住。"
   },
   "mn15:7.40": {
     "pi": "Puna caparaṁ āvuso bhikkhunā attanāva attānaṁ evaṁ paccavekkhitabbaṁ",
@@ -5984,11 +5984,11 @@
   },
   "mn15:7.41": {
     "pi": "kiṁ nu khomhi codito codakena codakaṁ apasādemī ti",
-    "zh": "「我究竟是被指責者指責時的什麼樣的人？」"
+    "zh": "「我究竟是否在被指責者指責時，貶低指責者呢？」"
   },
   "mn15:7.42": {
     "pi": "Sace āvuso bhikkhu paccavekkhamāno evaṁ jānāti codito khomhi codakena codakaṁ apasādemī ti tenāvuso bhikkhunā tesaṁyeva pāpakānaṁ akusalānaṁ dhammānaṁ pahānāya vāyamitabbaṁ",
-    "zh": "賢友，若比丘在省察時如此了知：『我確實被責難者責難了，〔且承認〕責難者〔說的屬實〕』，那麼該比丘應當為了捨斷那些惡劣不善之法而精進努力。"
+    "zh": "賢友，若比丘在省察時如此了知：『我確實在被責難者責難時，貶低責難者』，那麼該比丘應當為了捨斷那些惡劣不善之法而精進努力。"
   },
   "mn15:7.43": {
     "pi": "Sace panāvuso bhikkhu paccavekkhamāno evaṁ jānāti",
@@ -5996,7 +5996,7 @@
   },
   "mn15:7.44": {
     "pi": "codito khomhi codakena codakaṁ na apasādemī ti tenāvuso bhikkhunā teneva pītipāmojjena vihātabbaṁ ahorattānusikkhinā kusalesu dhammesu",
-    "zh": "『我確實被責難者責難了，〔而〕責難者〔說的〕不〔屬實〕』，那麼該比丘應當就以那喜悅欣慰而安住，晝夜修習於善法之中。"
+    "zh": "『我確實在被責難者責難時，不貶低責難者』，那麼該比丘應當就以那喜悅欣慰而安住，晝夜修習於善法之中。"
   },
   "mn15:7.45": {
     "pi": "Puna caparaṁ āvuso bhikkhunā attanāva attānaṁ evaṁ paccavekkhitabbaṁ",
@@ -6004,7 +6004,7 @@
   },
   "mn15:7.46": {
     "pi": "kiṁ nu khomhi codito codakena codakassa paccāropemī ti",
-    "zh": "『究竟我確實被責難者責難了，〔且此〕於責難者〔而言成立〕嗎？』"
+    "zh": "『我究竟是否在被責難者責難時，向責難者反脣相稽呢？』"
   },
   "mn15:7.47": {
     "pi": "Sace āvuso bhikkhu paccavekkhamāno evaṁ jānāti",
@@ -6012,7 +6012,7 @@
   },
   "mn15:7.48": {
     "pi": "codito khomhi codakena codakassa paccāropemī ti tenāvuso bhikkhunā tesaṁyeva pāpakānaṁ akusalānaṁ dhammānaṁ pahānāya vāyamitabbaṁ",
-    "zh": "『我確實被責難者責難了，〔且此〕於責難者〔而言成立〕』，那麼該比丘應當為了捨斷那些惡劣不善之法而精進努力。"
+    "zh": "『我確實在被責難者責難時，向責難者反脣相稽』，那麼該比丘應當為了捨斷那些惡劣不善之法而精進努力。"
   },
   "mn15:7.49": {
     "pi": "Sace panāvuso bhikkhu paccavekkhamāno evaṁ jānāti",
@@ -6020,7 +6020,7 @@
   },
   "mn15:7.50": {
     "pi": "codito khomhi codakena codakassa na paccāropemī ti tenāvuso bhikkhunā teneva pītipāmojjena vihātabbaṁ ahorattānusikkhinā kusalesu dhammesu",
-    "zh": "『我確實被責難者責難了，〔但此〕於責難者〔而言〕不〔成立〕』，那麼該比丘應當就以那喜悅欣慰而安住，晝夜修習於善法之中。"
+    "zh": "『我確實在被責難者責難時，不向責難者反脣相稽』，那麼該比丘應當就以那喜悅欣慰而安住，晝夜修習於善法之中。"
   },
   "mn15:7.51": {
     "pi": "Puna caparaṁ āvuso bhikkhunā attanāva attānaṁ evaṁ paccavekkhitabbaṁ",
@@ -6052,7 +6052,7 @@
   },
   "mn15:7.58": {
     "pi": "kiṁ nu khomhi codito codakena apadāne na sampāyāmī ti",
-    "zh": "「『我被指責者指責，難道我在行為（功德）上確實有所不清淨嗎？』」"
+    "zh": "「『我究竟是否在被指責者指責時，無法就自己的事蹟作出回應呢？』」"
   },
   "mn15:7.59": {
     "pi": "Sace āvuso bhikkhu paccavekkhamāno evaṁ jānāti",
@@ -6060,7 +6060,7 @@
   },
   "mn15:7.60": {
     "pi": "codito khomhi codakena apadāne na sampāyāmī ti tenāvuso bhikkhunā tesaṁyeva pāpakānaṁ akusalānaṁ dhammānaṁ pahānāya vāyamitabbaṁ",
-    "zh": "「（若了知：）『我確實被指責者指責，（而）我在行為（功德）上確有不清淨』——那麼，此比丘應當為了捨斷那些惡的、不善的諸法而精進努力。」"
+    "zh": "「（若了知：）『我確實在被指責者指責時，無法就自己的事蹟作出回應』——那麼，此比丘應當為了捨斷那些惡的、不善的諸法而精進努力。」"
   },
   "mn15:7.61": {
     "pi": "Sace panāvuso bhikkhu paccavekkhamāno evaṁ jānāti",
@@ -6068,7 +6068,7 @@
   },
   "mn15:7.62": {
     "pi": "codito khomhi codakena apadāne sampāyāmī ti tenāvuso bhikkhunā teneva pītipāmojjena vihātabbaṁ ahorattānusikkhinā kusalesu dhammesu",
-    "zh": "「我確實已被指責者在功績方面指責。」——比丘就應以那喜悅，晝夜於善法中修習而安住。"
+    "zh": "「我確實在被指責者指責時，能就自己的事蹟作出回應」——比丘就應以那喜悅，晝夜於善法中修習而安住。"
   },
   "mn15:7.63": {
     "pi": "Puna caparaṁ āvuso bhikkhunā attanāva attānaṁ evaṁ paccavekkhitabbaṁ",
@@ -6260,7 +6260,7 @@
   },
   "mn16:3.1": {
     "pi": "Katamāssa pañca cetokhilā appahīnā honti",
-    "zh": "五種心荒未被捨斷。"
+    "zh": "哪五種心荒未被捨斷？"
   },
   "mn16:3.2": {
     "pi": "Idha bhikkhave bhikkhu satthari kaṅkhati vicikicchati nādhimuccati na sampasīdati",
@@ -6320,7 +6320,7 @@
   },
   "mn16:8.1": {
     "pi": "Katamāssa pañca cetasovinibandhā asamucchinnā honti",
-    "zh": "五種心縛未被根除。"
+    "zh": "哪五種心縛未被根除？"
   },
   "mn16:8.2": {
     "pi": "Idha bhikkhave bhikkhu kāme avītarāgo hoti avigatacchando avigatapemo avigatapipāso avigatapariḷāho avigatataṇho",
@@ -6388,7 +6388,7 @@
   },
   "mn16:15.1": {
     "pi": "Katamāssa pañca cetokhilā pahīnā honti",
-    "zh": "五種心之荒漠已被捨棄。"
+    "zh": "哪五種心之荒漠已被捨棄？"
   },
   "mn16:15.2": {
     "pi": "Idha bhikkhave bhikkhu satthari na kaṅkhati na vicikicchati adhimuccati sampasīdati",
@@ -6444,7 +6444,7 @@
   },
   "mn16:20.1": {
     "pi": "Katamāssa pañca cetasovinibandhā susamucchinnā honti",
-    "zh": "五種心的縛結皆已徹底斷除。"
+    "zh": "哪五種心的縛結已徹底斷除？"
   },
   "mn16:20.2": {
     "pi": "Idha bhikkhave bhikkhu kāme vītarāgo hoti vigatacchando vigatapemo vigatapipāso vigatapariḷāho vigatataṇho",
@@ -6584,7 +6584,7 @@
   },
   "mn17:2.2": {
     "pi": "taṁ suṇātha sādhukaṁ manasikarotha bhāsissāmī ti",
-    "zh": "你們請聽，並善加作意！」"
+    "zh": "你們請聽，並善加作意，我將說。」"
   },
   "mn17:2.3": {
     "pi": "Evaṁ bhante ti kho te bhikkhū bhagavato paccassosuṁ",
@@ -6616,7 +6616,7 @@
   },
   "mn17:3.6": {
     "pi": "Ye ca kho ime pabbajitena jīvitaparikkhārā samudānetabbā cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhārā te kasirena samudāgacchantī ti",
-    "zh": "「而那些出家者應當籌集的生活必需品——袈裟、托缽食、住所、病緣藥具——都艱難才得到。」（引語終）"
+    "zh": "「而那些出家者應當籌集的生活必需品——袈裟、托缽食、住所、病緣藥具——都艱難才得到。」"
   },
   "mn17:3.7": {
     "pi": "Tena bhikkhave bhikkhunā rattibhāgaṁ vā divasabhāgaṁ vā tamhā vanapatthā pakkamitabbaṁ na vatthabbaṁ",
@@ -6796,11 +6796,11 @@
   },
   "mn17:24.8": {
     "pi": "Atha ca pana me imaṁ puggalaṁ upanissāya viharato anupaṭṭhitā ceva sati na upaṭṭhāti asamāhitañca cittaṁ na samādhiyati aparikkhīṇā ca āsavā na parikkhayaṁ gacchanti ananuppattañca anuttaraṁ yogakkhemaṁ nānupāpuṇāmī ti",
-    "zh": "然而，對我而言，依止這個人而住時，（念）未現前，確實存在著也不現前；且散亂的心不得定；且未滅盡的諸漏不趨向滅盡；且那未證得的無上瑜伽安穩——如是。"
+    "zh": "然而，對我而言，依止這個人而住時，未現前的念仍不現前；且散亂的心不得定；且未滅盡的諸漏不趨向滅盡；且那未證得的無上瑜伽安穩，我不能證得。"
   },
   "mn17:24.9": {
     "pi": "Tena bhikkhave bhikkhunā saṅkhāpi so puggalo āpucchā pakkamitabbaṁ nānubandhitabbo",
-    "zh": "因此，比丘們，那位比丘應當〔資料不足〕那個人〔資料不足—告辭後〕離去，不應跟隨（他）。"
+    "zh": "因此，比丘們，那位比丘經思量後，應當向那個人告辭而離去，不應跟隨（他）。"
   },
   "mn17:25.1": {
     "pi": "Idha pana bhikkhave bhikkhu aññataraṁ puggalaṁ upanissāya viharati",
@@ -6832,11 +6832,11 @@
   },
   "mn17:25.8": {
     "pi": "Atha ca pana me imaṁ puggalaṁ upanissāya viharato anupaṭṭhitā ceva sati upaṭṭhāti asamāhitañca cittaṁ samādhiyati aparikkhīṇā ca āsavā parikkhayaṁ gacchanti ananuppattañca anuttaraṁ yogakkhemaṁ anupāpuṇāmī ti",
-    "zh": "然而，對我而言，依止這個人而住時，（原本）未現前的（念），確實現前了；且散亂的心得定了；且未滅盡的諸漏趨向滅盡；且那未證得的無上瑜伽安穩——如是。"
+    "zh": "然而，對我而言，依止這個人而住時，（原本）未現前的（念），確實現前了；且散亂的心得定了；且未滅盡的諸漏趨向滅盡；且那未證得的無上瑜伽安穩，我證得了。"
   },
   "mn17:25.9": {
     "pi": "Tena bhikkhave bhikkhunā saṅkhāpi so puggalo anubandhitabbo na pakkamitabbaṁ",
-    "zh": "因此，諸比丘，那位比丘應跟隨那個人，不應離去。（t3 saṅkhāpi 語法角色資料不足，段落整體義依上下文理解）"
+    "zh": "因此，諸比丘，那位比丘經思量後，應跟隨那個人，不應離去。"
   },
   "mn17:26.1": {
     "pi": "Idha pana bhikkhave bhikkhu aññataraṁ puggalaṁ upanissāya viharati",
@@ -6844,7 +6844,7 @@
   },
   "mn17:26.2": {
     "pi": "Tassa taṁ puggalaṁ upanissāya viharato anupaṭṭhitā ceva sati upaṭṭhāti asamāhitañca cittaṁ samādhiyati aparikkhīṇā ca āsavā parikkhayaṁ gacchanti ananuppattañca anuttaraṁ yogakkhemaṁ anupāpuṇāti",
-    "zh": "對他而言，依止那個人而住：原本未現起者現起，未得定的心得定，未滅盡的漏趨向滅盡，且尚未達到的無上瑜伽安穩，他得以到達。"
+    "zh": "對他而言，依止那個人而住：原本未現起的念現起，未得定的心得定，未滅盡的漏趨向滅盡，且尚未達到的無上瑜伽安穩，他得以到達。"
   },
   "mn17:26.3": {
     "pi": "Ye ca kho ime pabbajitena jīvitaparikkhārā samudānetabbā cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhārā te appakasirena samudāgacchanti",
@@ -6856,7 +6856,7 @@
   },
   "mn17:26.5": {
     "pi": "ahaṁ kho imaṁ puggalaṁ upanissāya viharāmi Tassa me imaṁ puggalaṁ upanissāya viharato anupaṭṭhitā ceva sati upaṭṭhāti asamāhitañca cittaṁ samādhiyati aparikkhīṇā ca āsavā parikkhayaṁ gacchanti ananuppattañca anuttaraṁ yogakkhemaṁ anupāpuṇāmi",
-    "zh": "『我確實依止這個人而住。對我而言，依止這個人而住：原本未現起者現起，未得定的心得定，未滅盡的漏趨向滅盡，且尚未達到的無上瑜伽安穩，我得以到達，』"
+    "zh": "『我確實依止這個人而住。對我而言，依止這個人而住：原本未現起的念現起，未得定的心得定，未滅盡的漏趨向滅盡，且尚未達到的無上瑜伽安穩，我得以到達，』"
   },
   "mn17:26.6": {
     "pi": "Ye ca kho ime pabbajitena jīvitaparikkhārā samudānetabbā cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhārā te appakasirena samudāgacchantī ti",
@@ -6864,7 +6864,7 @@
   },
   "mn17:26.7": {
     "pi": "Tena bhikkhave bhikkhunā yāvajīvampi so puggalo anubandhitabbo na pakkamitabbaṁ api panujjamānenapī ti",
-    "zh": "因此，諸比丘，那位比丘即使終其一生也應跟隨那個人，不應離去。』（引語作結）"
+    "zh": "因此，諸比丘，那位比丘即使終其一生也應跟隨那個人，不應離去。』"
   },
   "mn17:26.8": {
     "pi": "Idamavoca bhagavā",
@@ -6986,7 +6986,7 @@
   },
   "mn18:7.2": {
     "pi": "Kathañca pana bhante bhagavantaṁ kāmehi visaṁyuttaṁ viharantaṁ taṁ brāhmaṇaṁ akathaṅkathiṁ chinnakukkuccaṁ bhavābhave vītataṇhaṁ saññā nānusentī ti",
-    "zh": "「大德，又如何——世尊被稱為那位：離欲而住、無疑惑、斷除疑慮、於諸有中離渴愛、諸想〔……〕的婆羅門？」（t14 未在提供資料中，段義不完整）"
+    "zh": "「大德，又如何——對於離欲而住、無疑惑、斷除疑慮、於諸有中離渴愛的那位婆羅門世尊，諸想不再潛伏呢？」"
   },
   "mn18:8.1": {
     "pi": "Yatonidānaṁ bhikkhu purisaṁ papañcasaññāsaṅkhā samudācaranti",
@@ -7078,11 +7078,11 @@
   },
   "mn18:11.6": {
     "pi": "Esevanto rāgānusayānaṁ pe",
-    "zh": "這便是（諸）貪的潛在傾向……的終點。（pe 為略符，後文省略）"
+    "zh": "這便是（諸）貪的潛在傾向……的終點。（以下省略）"
   },
   "mn18:11.7": {
     "pi": "etthete pāpakā akusalā dhammā aparisesā nirujjhantī ti",
-    "zh": "在此，這些惡劣不善之法無餘滅盡。」（引文終）"
+    "zh": "在此，這些惡劣不善之法無餘滅盡。」"
   },
   "mn18:11.8": {
     "pi": "Tesaṁ no āvuso kaccāna amhākaṁ acirapakkantassa bhagavato etadahosi",
@@ -7102,11 +7102,11 @@
   },
   "mn18:11.12": {
     "pi": "Esevanto rāgānusayānaṁ pe",
-    "zh": "這便是（諸）貪的潛在傾向……的終點。（pe 為略符，後文省略）"
+    "zh": "這便是（諸）貪的潛在傾向……的終點。（以下省略）"
   },
   "mn18:11.13": {
     "pi": "etthete pāpakā akusalā dhammā aparisesā nirujjhantī ti",
-    "zh": "在此，這些惡劣不善之法無餘滅盡。」（引文終）"
+    "zh": "在此，這些惡劣不善之法無餘滅盡。」"
   },
   "mn18:11.14": {
     "pi": "Ko nu kho imassa bhagavatā saṅkhittena uddesassa uddiṭṭhassa vitthārena atthaṁ avibhattassa vitthārena atthaṁ vibhajeyyāti",
@@ -7126,7 +7126,7 @@
   },
   "mn18:11.18": {
     "pi": "Vibhajatāyasmā mahākaccāno ti",
-    "zh": "〔眾比丘如是議決，遂前往〕摩訶迦旃延〔尊者處〕。"
+    "zh": "請尊者摩訶迦旃延分別解說。"
   },
   "mn18:12.1": {
     "pi": "Seyyathāpi āvuso puriso sāratthiko sāragavesī sārapariyesanaṁ caramāno mahato rukkhassa tiṭṭhato sāravato atikkammeva mūlaṁ atikkamma khandhaṁ sākhāpalāse sāraṁ pariyesitabbaṁ maññeyya",
@@ -7146,7 +7146,7 @@
   },
   "mn18:12.5": {
     "pi": "Yathā vo bhagavā byākareyya tathā naṁ dhāreyyāthā ti",
-    "zh": "如同世尊當如何解答你們，如是（解答）此義。"
+    "zh": "如同世尊當如何解答你們，你們就應如是憶持。"
   },
   "mn18:13.1": {
     "pi": "Addhāvuso kaccāna bhagavā jānaṁ jānāti passaṁ passati cakkhubhūto ñāṇabhūto dhammabhūto brahmabhūto vattā pavattā atthassa ninnetā amatassa dātā dhammassāmī tathāgato",
@@ -7174,7 +7174,7 @@
   },
   "mn18:14.1": {
     "pi": "Tena hāvuso suṇātha sādhukaṁ manasikarotha bhāsissāmī ti",
-    "zh": "「那麼，諸位賢友，請聽，好好地作意」"
+    "zh": "「那麼，諸位賢友，請聽，好好地作意，我將說。」"
   },
   "mn18:14.2": {
     "pi": "Evamāvuso ti kho te bhikkhū āyasmato mahākaccānassa paccassosuṁ",
@@ -7198,7 +7198,7 @@
   },
   "mn18:15.4": {
     "pi": "etthete pāpakā akusalā dhammā aparisesā nirujjhantī ti imassa kho ahaṁ āvuso bhagavatā saṅkhittena uddesassa uddiṭṭhassa vitthārena atthaṁ avibhattassa evaṁ vitthārena atthaṁ ājānāmi",
-    "zh": "「『此處，這些惡的、不善的法無有餘留。』友！世尊以簡略宣說而未詳加分析的這段開示，我就是這樣詳細地了知其義涵。」"
+    "zh": "「『此處，這些惡的、不善的法無餘滅盡。』友！世尊以簡略宣說而未詳加分析的這段開示，我就是這樣詳細地了知其義涵。」"
   },
   "mn18:16.1": {
     "pi": "Cakkhuñcāvuso paṭicca rūpe ca uppajjati cakkhuviññāṇaṁ tiṇṇaṁ saṅgati phasso phassapaccayā vedanā yaṁ vedeti taṁ sañjānāti yaṁ sañjānāti taṁ vitakketi yaṁ vitakketi taṁ papañceti yaṁ papañceti tatonidānaṁ purisaṁ papañcasaññāsaṅkhā samudācaranti atītānāgatapaccuppannesu cakkhuviññeyyesu rūpesu",
@@ -7302,19 +7302,19 @@
   },
   "mn18:18.6": {
     "pi": "So vatāvuso sotasmiṁ asati sadde asati pe",
-    "zh": "彼（人），若（耳）流不存在、聲不存在……（以下略，pe）"
+    "zh": "彼（人），若（耳）流不存在、聲不存在……（以下略）"
   },
   "mn18:18.7": {
     "pi": "ghānasmiṁ asati gandhe asati pe",
-    "zh": "若鼻不存在、香不存在……（以下略，pe）"
+    "zh": "若鼻不存在、香不存在……（以下略）"
   },
   "mn18:18.8": {
     "pi": "jivhāya asati rase asati pe",
-    "zh": "若舌不存在、味不存在……（以下略，pe）"
+    "zh": "若舌不存在、味不存在……（以下略）"
   },
   "mn18:18.9": {
     "pi": "kāyasmiṁ asati phoṭṭhabbe asati pe",
-    "zh": "若身不存在、所觸境不存在……（以下略，pe）"
+    "zh": "若身不存在、所觸境不存在……（以下略）"
   },
   "mn18:18.10": {
     "pi": "manasmiṁ asati dhamme asati manoviññāṇe asati phassapaññattiṁ paññāpessatīti netaṁ ṭhānaṁ vijjati",
@@ -7454,7 +7454,7 @@
   },
   "mn18:22.5": {
     "pi": "Tasmātiha tvaṁ ānanda imaṁ dhammapariyāyaṁ madhupiṇḍikapariyāyotveva naṁ dhārehī ti",
-    "zh": "故於此，阿難，此法門……（t5、t7 缺失，依現有資料無法完整重構句意）"
+    "zh": "因此，阿難，你當憶持此法門為「蜜球法門」。"
   },
   "mn18:22.6": {
     "pi": "Idamavoca bhagavā",
@@ -7550,7 +7550,7 @@
   },
   "mn19:3.9": {
     "pi": "So kho ahaṁ bhikkhave uppannuppannaṁ kāmavitakkaṁ pajahameva vinodameva byantameva naṁ akāsiṁ",
-    "zh": "諸比丘，就這樣，我確實對每個已生起的欲尋，捨棄之、〔資料不足〕、令其終結——我如此做了。"
+    "zh": "諸比丘，就這樣，我確實對每個已生起的欲尋，捨棄之、驅除之、令其終結——我如此做了。"
   },
   "mn19:4-5.1": {
     "pi": "Tassa mayhaṁ bhikkhave evaṁ appamattassa ātāpino pahitattassa viharato uppajjati byāpādavitakko pe",
@@ -7602,7 +7602,7 @@
   },
   "mn19:6.3": {
     "pi": "Byāpādavitakkañce bhikkhave pe",
-    "zh": "諸比丘，（中略）……"
+    "zh": "諸比丘，若（比丘）對瞋恚尋……（以下省略）"
   },
   "mn19:6.4": {
     "pi": "vihiṁsāvitakkañce bhikkhave bhikkhu bahulamanuvitakketi anuvicāreti pahāsi avihiṁsāvitakkaṁ vihiṁsāvitakkaṁ bahulamakāsi tassa taṁ vihiṁsāvitakkāya cittaṁ namati",
@@ -7642,19 +7642,19 @@
   },
   "mn19:8.4": {
     "pi": "So ca kho nevattabyābādhāya saṁvattati na parabyābādhāya saṁvattati na ubhayabyābādhāya saṁvattati paññāvuddhiko avighātapakkhiko nibbānasaṁvattaniko",
-    "zh": "而此（出離尋）確實不導向傷害他人，不導向傷害兩者（自他），它增長慧、無苦惱、趣向涅槃。"
+    "zh": "而此（出離尋）確實不導向傷害自己，不導向傷害他人，不導向傷害兩者（自他），它增長慧、無苦惱、趣向涅槃。"
   },
   "mn19:8.5": {
     "pi": "Rattiñcepi naṁ bhikkhave anuvitakkeyyaṁ anuvicāreyyaṁ neva tatonidānaṁ bhayaṁ samanupassāmi",
-    "zh": "諸比丘啊，即使我應當反覆尋思它、反覆伺察它，我也絲毫不因此察見危險。"
+    "zh": "諸比丘啊，即使我整夜反覆尋思它、反覆伺察它，我也絲毫不因此察見危險。"
   },
   "mn19:8.6": {
     "pi": "Divasañcepi naṁ bhikkhave anuvitakkeyyaṁ anuvicāreyyaṁ neva tatonidānaṁ bhayaṁ samanupassāmi",
-    "zh": "諸比丘啊，即使我應當反覆尋思它、反覆伺察它，我也絲毫不因此察見危險。"
+    "zh": "諸比丘啊，即使我整日反覆尋思它、反覆伺察它，我也絲毫不因此察見危險。"
   },
   "mn19:8.7": {
     "pi": "Rattindivañcepi naṁ bhikkhave anuvitakkeyyaṁ anuvicāreyyaṁ neva tatonidānaṁ bhayaṁ samanupassāmi",
-    "zh": "諸比丘啊，即使我應當反覆尋思它、反覆伺察它，我也絲毫不因此察見危險。"
+    "zh": "諸比丘啊，即使我整日整夜反覆尋思它、反覆伺察它，我也絲毫不因此察見危險。"
   },
   "mn19:8.8": {
     "pi": "Api ca kho me aticiraṁ anuvitakkayato anuvicārayato kāyo kilameyya",
@@ -7698,23 +7698,23 @@
   },
   "mn19:9-10.5": {
     "pi": "So ca kho nevattabyābādhāya saṁvattati na parabyābādhāya saṁvattati na ubhayabyābādhāya saṁvattati paññāvuddhiko avighātapakkhiko nibbānasaṁvattaniko",
-    "zh": "而且，那確實不導向傷害他人、不導向傷害兩者（自他），乃是增長慧、無苦惱、導向涅槃的。"
+    "zh": "而且，那確實不導向傷害自己、不導向傷害他人、不導向傷害兩者（自他），乃是增長慧、無苦惱、導向涅槃的。"
   },
   "mn19:9-10.6": {
     "pi": "Rattiñcepi naṁ bhikkhave anuvitakkeyyaṁ anuvicāreyyaṁ neva tatonidānaṁ bhayaṁ samanupassāmi",
-    "zh": "諸比丘，對於那（無傷害之思），我可反覆思惟、反覆審察——我絕不因此見到危難。"
+    "zh": "諸比丘，對於那（無傷害之思），我即使整夜反覆思惟、反覆審察，我也絕不因此見到危難。"
   },
   "mn19:9-10.7": {
     "pi": "Divasañcepi naṁ bhikkhave anuvitakkeyyaṁ anuvicāreyyaṁ neva tatonidānaṁ bhayaṁ samanupassāmi",
-    "zh": "諸比丘，對於那（無傷害之思），我可反覆思惟、反覆審察——我絕不因此見到危難。"
+    "zh": "諸比丘，對於那（無傷害之思），我即使整日反覆思惟、反覆審察，我也絕不因此見到危難。"
   },
   "mn19:9-10.8": {
     "pi": "Rattindivañcepi naṁ bhikkhave anuvitakkeyyaṁ anuvicāreyyaṁ neva tatonidānaṁ bhayaṁ samanupassāmi",
-    "zh": "諸比丘，對於那個，我可以反覆思惟、反覆審察，我決不因此見到危險。"
+    "zh": "諸比丘，對於那個，我即使整日整夜反覆思惟、反覆審察，我也絕不因此見到危險。"
   },
   "mn19:9-10.9": {
     "pi": "Api ca kho me aticiraṁ anuvitakkayato anuvicārayato kāyo kilameyya",
-    "zh": "然而確實，對我而言，若長時間反覆思惟、反覆審察，〔身〕會感到疲倦。（kāyo 資料不足：lemma 登錄為「ki」，疑為資料錯誤，語境指身體）"
+    "zh": "然而確實，對我而言，若長時間反覆思惟、反覆審察，身體會感到疲倦。"
   },
   "mn19:9-10.10": {
     "pi": "Kāye kilante cittaṁ ūhaññeyya",
@@ -7722,7 +7722,7 @@
   },
   "mn19:9-10.11": {
     "pi": "Ūhate citte ārā cittaṁ samādhimhāti",
-    "zh": "心受到擾動時，心便遠離定。（ārā 與 samādhimhāti 資料不足，整句依上下文理解）"
+    "zh": "心受到擾動時，心便遠離定。"
   },
   "mn19:9-10.12": {
     "pi": "So kho ahaṁ bhikkhave ajjhattameva cittaṁ saṇṭhapemi sannisādemi ekodiṁ karomi samādahāmi",
@@ -7746,7 +7746,7 @@
   },
   "mn19:11.3": {
     "pi": "Abyāpādavitakkañce bhikkhave pe",
-    "zh": "諸比丘，……（以下略，依前文模式類推）"
+    "zh": "諸比丘，若（比丘）對無瞋恚尋……（以下省略）"
   },
   "mn19:11.4": {
     "pi": "avihiṁsāvitakkañce bhikkhave bhikkhu bahulamanuvitakketi anuvicāreti pahāsi vihiṁsāvitakkaṁ avihiṁsāvitakkaṁ bahulamakāsi tassa taṁ avihiṁsāvitakkāya cittaṁ namati",
@@ -7890,19 +7890,19 @@
   },
   "mn19:26.3": {
     "pi": "mahantaṁ ninnaṁ pallalanti kho bhikkhave kāmānametaṁ adhivacanaṁ",
-    "zh": "諸比丘，「廣大低窪的沼澤」確實是（所指之物，t5 缺資料）的稱謂。"
+    "zh": "諸比丘，「廣大低窪的沼澤」確實是諸欲的稱謂。"
   },
   "mn19:26.4": {
     "pi": "Mahāmigasaṅghoti kho bhikkhave sattānametaṁ adhivacanaṁ",
-    "zh": "諸比丘，「大鹿群」確實是（所指之物，t3 缺資料）的稱謂。"
+    "zh": "諸比丘，「大鹿群」確實是眾生的稱謂。"
   },
   "mn19:26.5": {
     "pi": "Puriso anatthakāmo ahitakāmo ayogakkhemakāmoti kho bhikkhave mārassetaṁ pāpimato adhivacanaṁ",
-    "zh": "諸比丘，「希求傷害、希求不善、不希求安穩解脫之人」確實是惡者（t6 缺資料）的稱謂。"
+    "zh": "諸比丘，「希求傷害、希求不善、不希求安穩解脫之人」確實是惡者魔羅的稱謂。"
   },
   "mn19:26.6": {
     "pi": "Kummaggoti kho bhikkhave aṭṭhaṅgikassetaṁ micchāmaggassa adhivacanaṁ seyyathidaṁ",
-    "zh": "諸比丘，「惡路」確實是邪道（t3 缺資料）的稱謂，即："
+    "zh": "諸比丘，「惡路」確實是八支邪道的稱謂，即："
   },
   "mn19:26.7": {
     "pi": "micchādiṭṭhiyā micchāsaṅkappassa micchāvācāya micchākammantassa micchāājīvassa micchāvāyāmassa micchāsatiyā micchāsamādhissa",
@@ -7910,19 +7910,19 @@
   },
   "mn19:26.8": {
     "pi": "Okacaroti kho bhikkhave nandīrāgassetaṁ adhivacanaṁ",
-    "zh": "「馴養動物」，諸比丘，確實是（某者的）稱謂。"
+    "zh": "「馴養動物」，諸比丘，確實是喜貪的稱謂。"
   },
   "mn19:26.9": {
     "pi": "Okacārikāti kho bhikkhave avijjāyetaṁ adhivacanaṁ",
-    "zh": "「馴養的雌性動物」，諸比丘，確實是（某者的）稱謂。"
+    "zh": "「馴養的雌性動物」，諸比丘，確實是無明的稱謂。"
   },
   "mn19:26.10": {
     "pi": "Puriso atthakāmo hitakāmo yogakkhemakāmoti kho bhikkhave tathāgatassetaṁ adhivacanaṁ arahato sammāsambuddhassa",
-    "zh": "諸比丘，確實，「願（他人）獲益、安善、解脫安穩的人」是阿羅漢、正等正覺者的稱謂。"
+    "zh": "諸比丘，確實，「願（他人）獲益、安善、解脫安穩的人」是如來、阿羅漢、正等正覺者的稱謂。"
   },
   "mn19:26.11": {
     "pi": "Khemo maggo sovatthiko pītigamanīyoti kho bhikkhave ariyassetaṁ aṭṭhaṅgikassa maggassa adhivacanaṁ seyyathidaṁ",
-    "zh": "諸比丘，確實，「安全、吉祥、令人歡喜而前行的道路」是八支道的稱謂，亦即："
+    "zh": "諸比丘，確實，「安全、吉祥、令人歡喜而前行的道路」是聖八支道的稱謂，亦即："
   },
   "mn19:26.12": {
     "pi": "sammādiṭṭhiyā sammāsaṅkappassa sammāvācāya sammākammantassa sammāājīvassa sammāvāyāmassa sammāsatiyā sammāsamādhissa",
@@ -7982,7 +7982,7 @@
   },
   "mn1:2.2": {
     "pi": "Taṁ suṇātha sādhukaṁ manasi karotha bhāsissāmī ti",
-    "zh": "你們要聽，置於心中。"
+    "zh": "你們要聽，置於心中，我將說。"
   },
   "mn1:2.3": {
     "pi": "Evaṁ bhante ti kho te bhikkhū bhagavato paccassosuṁ",
@@ -8002,7 +8002,7 @@
   },
   "mn1:3.3": {
     "pi": "pathaviṁ pathavito saññatvā pathaviṁ maññati pathaviyā maññati pathavito maññati pathaviṁ meti maññati pathaviṁ abhinandati",
-    "zh": "想知地為地已，（彼）尋思地，以地（具格）尋思，自地（從格）尋思，尋思「地是我的」，歡喜於地。"
+    "zh": "想知地為地已，（彼）尋思地，以地尋思，自地尋思，尋思「地是我的」，歡喜於地。"
   },
   "mn1:3.4": {
     "pi": "Taṁ kissa hetu",
@@ -8018,7 +8018,7 @@
   },
   "mn1:4.2": {
     "pi": "āpaṁ āpato saññatvā āpaṁ maññati āpasmiṁ maññati āpato maññati āpaṁ meti maññati āpaṁ abhinandati",
-    "zh": "想知水為水已，（彼）尋思水，於水（處格）尋思，自水（從格）尋思，尋思「水是我的」，歡喜於水。"
+    "zh": "想知水為水已，（彼）尋思水，於水尋思，自水尋思，尋思「水是我的」，歡喜於水。"
   },
   "mn1:4.3": {
     "pi": "Taṁ kissa hetu",
@@ -8074,7 +8074,7 @@
   },
   "mn1:7.4": {
     "pi": "Apariññātaṁ tassā ti vadāmi",
-    "zh": "「此於彼（陰）而言未被完全遍知」，我如此說。"
+    "zh": "「此於彼而言未被完全遍知」，我如此說。"
   },
   "mn1:8.1": {
     "pi": "Deve devato sañjānāti",
@@ -8090,7 +8090,7 @@
   },
   "mn1:8.4": {
     "pi": "Apariññātaṁ tassā ti vadāmi",
-    "zh": "「此於彼（陰）而言未被完全遍知」，我如此說。"
+    "zh": "「此於彼而言未被完全遍知」，我如此說。"
   },
   "mn1:9.1": {
     "pi": "Pajāpatiṁ pajāpatito sañjānāti",
@@ -8106,7 +8106,7 @@
   },
   "mn1:9.4": {
     "pi": "Apariññātaṁ tassā ti vadāmi",
-    "zh": "「此於彼（陰）而言未被完全遍知」，我如此說。"
+    "zh": "「此於彼而言未被完全遍知」，我如此說。"
   },
   "mn1:10.1": {
     "pi": "Brahmaṁ brahmato sañjānāti",
@@ -8114,7 +8114,7 @@
   },
   "mn1:10.2": {
     "pi": "brahmaṁ brahmato saññatvā brahmaṁ maññati brahmasmiṁ maññati brahmato maññati brahmaṁ meti maññati brahmaṁ abhinandati",
-    "zh": "認知梵天（視之為廣大者）之後，他將梵天想像（為對象）、在梵天中想像、以廣大者（從格）想像、將梵天想像為「我」，並歡喜於梵天。"
+    "zh": "認知梵天（視之為廣大者）之後，他將梵天想像（為對象）、在梵天中想像、以廣大者想像、將梵天想像為「我」，並歡喜於梵天。"
   },
   "mn1:10.3": {
     "pi": "Taṁ kissa hetu",
@@ -8422,7 +8422,7 @@
   },
   "mn1:33.1": {
     "pi": "pajāpatiṁ",
-    "zh": "生主妃……"
+    "zh": "生主……"
   },
   "mn1:34.1": {
     "pi": "brahmaṁ",
@@ -8478,7 +8478,7 @@
   },
   "mn1:47.1": {
     "pi": "ekattaṁ",
-    "zh": "孤獨；一體性。（依提供資料，gloss 為 solitude/loneliness）"
+    "zh": "獨一性"
   },
   "mn1:48.1": {
     "pi": "nānattaṁ",
@@ -8670,7 +8670,7 @@
   },
   "mn1:81.1": {
     "pi": "pajāpatiṁ",
-    "zh": "（生主之）配偶"
+    "zh": "生主"
   },
   "mn1:82.1": {
     "pi": "brahmaṁ",
@@ -8794,27 +8794,27 @@
   },
   "mn1:105.1": {
     "pi": "pajāpatiṁ",
-    "zh": "生主妃（作受詞）"
+    "zh": "生主"
   },
   "mn1:106.1": {
     "pi": "brahmaṁ",
-    "zh": "梵天（作受詞）"
+    "zh": "梵天"
   },
   "mn1:107.1": {
     "pi": "ābhassare",
-    "zh": "光音天（諸天，作受詞）"
+    "zh": "光音天（諸天）"
   },
   "mn1:108.1": {
     "pi": "subhakiṇhe",
-    "zh": "遍淨天（諸天，作受詞）"
+    "zh": "遍淨天（諸天）"
   },
   "mn1:109.1": {
     "pi": "vehapphale",
-    "zh": "廣果天（諸天，作受詞）"
+    "zh": "廣果天（諸天）"
   },
   "mn1:110.1": {
     "pi": "abhibhuṁ",
-    "zh": "勝者（作受詞）"
+    "zh": "勝者"
   },
   "mn1:111.1": {
     "pi": "ākāsānañcāyatanaṁ",
@@ -8918,7 +8918,7 @@
   },
   "mn1:129.1": {
     "pi": "pajāpatiṁ",
-    "zh": "生主（眷屬）"
+    "zh": "生主"
   },
   "mn1:130.1": {
     "pi": "brahmaṁ",
@@ -9018,7 +9018,7 @@
   },
   "mn1:147.4": {
     "pi": "Pariññātantaṁ tathāgatassā ti vadāmi",
-    "zh": "我說：「（此）乃完全了知至極。」"
+    "zh": "我說：「如來已完全了知它，直至究竟。」"
   },
   "mn1:148.1": {
     "pi": "Āpaṁ pe",
@@ -9042,7 +9042,7 @@
   },
   "mn1:153.1": {
     "pi": "pajāpatiṁ",
-    "zh": "生主妃（生主之伴侶）"
+    "zh": "生主"
   },
   "mn1:154.1": {
     "pi": "brahmaṁ",
@@ -9122,7 +9122,7 @@
   },
   "mn1:170.4": {
     "pi": "Pariññātantaṁ tathāgatassā ti vadāmi",
-    "zh": "「〔此〕已被完全徹知」——我如此說。（t1 資料未提供）"
+    "zh": "「如來已完全徹知它，直至究竟」——我如此說。"
   },
   "mn1:170.5": {
     "pi": "Tathāgatavasena sattamanayabhūmiparicchedo niṭṭhito",
@@ -9142,11 +9142,11 @@
   },
   "mn1:171.4": {
     "pi": "Nandī dukkhassa mūlan ti",
-    "zh": "「喜悅〔是〕苦之〔根〕。」（t2 資料未提供，段意依已提供詞項推定）"
+    "zh": "「喜悅是苦的根。」"
   },
   "mn1:171.5": {
     "pi": "iti viditvā bhavā jāti bhūtassa jarāmaraṇan ti",
-    "zh": "如此了知——〔bhavā 字義資料不足〕、生——已生者的。（t5 資料未提供）"
+    "zh": "如此了知：「由有而有生，已生者有老死。」"
   },
   "mn1:171.6": {
     "pi": "Tasmātiha bhikkhave tathāgato sabbaso taṇhānaṁ khayā virāgā nirodhā cāgā paṭinissaggā anuttaraṁ sammāsambodhiṁ abhisambuddho ti vadāmi",
@@ -9174,7 +9174,7 @@
   },
   "mn1:177.1": {
     "pi": "pajāpatiṁ",
-    "zh": "妻；伴侶（依所提供形態資料）"
+    "zh": "生主"
   },
   "mn1:178.1": {
     "pi": "brahmaṁ",
@@ -9258,7 +9258,7 @@
   },
   "mn1:194.5": {
     "pi": "iti viditvā bhavā jāti bhūtassa jarāmaraṇan ti",
-    "zh": "如此了知後，（bhavā：資料不足），已生者有再生。」"
+    "zh": "如此了知：「由有而有生，已生者有老死。」"
   },
   "mn1:194.6": {
     "pi": "Tasmātiha bhikkhave tathāgato sabbaso taṇhānaṁ khayā virāgā nirodhā cāgā paṭinissaggā anuttaraṁ sammāsambodhiṁ abhisambuddho ti vadāmī ti",
@@ -9446,7 +9446,7 @@
   },
   "mn20:6.11": {
     "pi": "Yannūnāhaṁ tiṭṭheyyan ti",
-    "zh": "「不如讓我……」（引述結語，接下一句動作）"
+    "zh": "「不如讓我站住。」"
   },
   "mn20:6.12": {
     "pi": "So tiṭṭheyya",
@@ -9462,7 +9462,7 @@
   },
   "mn20:6.15": {
     "pi": "Yannūnāhaṁ nisīdeyyan ti",
-    "zh": "「不如讓我……」（引述結語，接下一句動作）"
+    "zh": "「不如讓我坐下。」"
   },
   "mn20:6.16": {
     "pi": "So nisīdeyya",
@@ -9478,7 +9478,7 @@
   },
   "mn20:6.19": {
     "pi": "Yannūnāhaṁ nipajjeyyan ti",
-    "zh": "「不如讓我……」（引述結語，接下一句動作）"
+    "zh": "「不如讓我躺下。」"
   },
   "mn20:6.20": {
     "pi": "So nipajjeyya",
@@ -9582,7 +9582,7 @@
   },
   "mn20:8.13": {
     "pi": "Acchecchi taṇhaṁ vivattayi saṁyojanaṁ sammā mānābhisamayā antamakāsi dukkhassā ti",
-    "zh": "他徹底斬斷了渴愛，解開了結縛，由於住於對慢的完全通達，而作了終結。"
+    "zh": "他徹底斬斷了渴愛，解開了結縛，由於住於對慢的完全通達，而作了苦的終結。"
   },
   "mn20:8.14": {
     "pi": "Idamavoca bhagavā",
@@ -9618,7 +9618,7 @@
   },
   "mn20:9.4": {
     "pi": "Pañcanimittakathā puna vaggo",
-    "zh": "五相之論說，令清淨，（此品）不完整"
+    "zh": "以及五相之論，又為一品"
   },
   "mn21:1.1": {
     "pi": "Evaṁ me sutaṁ",
@@ -9714,7 +9714,7 @@
   },
   "mn21:5.5": {
     "pi": "Evaṁ saṁsaṭṭho kira tvaṁ phagguna bhikkhunīhi saddhiṁ viharasī ti",
-    "zh": "「帕鞠那，（如此）你這樣與諸比丘尼親密往來——（引語終）。」"
+    "zh": "「帕鞠那，（如此）你這樣與諸比丘尼親密往來同住嗎？」"
   },
   "mn21:5.6": {
     "pi": "Evaṁ bhante ti",
@@ -9811,7 +9811,7 @@
   },
   "mn21:7.7": {
     "pi": "Ekāsanabhojanaṁ kho bhikkhave tumhepi bhuñjamānā appābādhatañca sañjānissatha appātaṅkatañca lahuṭṭhānañca balañca phāsuvihārañcāti",
-    "zh": "諸比丘，你們也確實在受一座食時，將會覺知到少病、少惱、輕盈，以及力量。"
+    "zh": "諸比丘，你們也確實在受一座食時，將會覺知到少病、少惱、輕盈、力量，以及安樂住。"
   },
   "mn21:7.8": {
     "pi": "Na me bhikkhave tesu bhikkhūsu anusāsanī karaṇīyā ahosi",
@@ -9939,11 +9939,11 @@
   },
   "mn21:9.16": {
     "pi": "Na khvayye kiñcī ti",
-    "zh": "「不。」"
+    "zh": "「沒什麼，女主人。」"
   },
   "mn21:9.17": {
     "pi": "No vata re kiñci pāpi dāsi divā uṭṭhāsī ti kupitā anattamanā bhākuṭiṁ akāsi",
-    "zh": "「那個壞女僕連白日都不做任何事！」——她怒火中燒、鬱悶不歡，皺起眉頭。"
+    "zh": "「真的沒什麼？你這壞女僕，竟到白天才起身！」——她怒火中燒、鬱悶不歡，皺起眉頭。"
   },
   "mn21:9.18": {
     "pi": "Atha kho bhikkhave kāḷiyā dāsiyā etadahosi",
@@ -9979,11 +9979,11 @@
   },
   "mn21:9.26": {
     "pi": "Kiṁ je divātaraṁ uṭṭhāsī ti",
-    "zh": "「什麼，（所生之人），今天起得這麼晚？」"
+    "zh": "「喂，怎麼起身得更晚了？」"
   },
   "mn21:9.27": {
     "pi": "Na khvayye kiñcī ti",
-    "zh": "「不。」"
+    "zh": "「沒什麼，女主人。」"
   },
   "mn21:9.28": {
     "pi": "No vata re kiñci pāpi dāsi divātaraṁ uṭṭhāsī ti kupitā anattamanā anattamanavācaṁ nicchāresi",
@@ -10015,19 +10015,19 @@
   },
   "mn21:9.35": {
     "pi": "he je kāḷī ti",
-    "zh": "「（喂），（所生之人），迦利！」"
+    "zh": "「喂，迦利！」"
   },
   "mn21:9.36": {
     "pi": "Kiṁ ayye ti",
-    "zh": "「什麼，〔尊者〕？」（引語）"
+    "zh": "「什麼事，女主人？」"
   },
   "mn21:9.37": {
     "pi": "Kiṁ je divā uṭṭhāsī ti",
-    "zh": "「什麼——天空所生的？」（依提供資料直譯；語境或指「白晝起身」，但提供資料 divā 僅給 '天；天空'，je 僅給 '生自……的'，無法確認）"
+    "zh": "「喂，怎麼白天才起身？」"
   },
   "mn21:9.38": {
     "pi": "Na khvayye kiñcī ti",
-    "zh": "「不。」"
+    "zh": "「沒什麼，女主人。」"
   },
   "mn21:9.39": {
     "pi": "No vata re kiñci pāpi dāsi divā uṭṭhāsī ti kupitā anattamanā aggaḷasūciṁ gahetvā sīse pahāraṁ adāsi sīsaṁ vobhindi",
@@ -10039,11 +10039,11 @@
   },
   "mn21:9.41": {
     "pi": "passathayye soratāya kammaṁ",
-    "zh": "溫和的行為，"
+    "zh": "「諸位女士，看看那溫和女子的行為！"
   },
   "mn21:9.42": {
     "pi": "passathayye nivātāya kammaṁ passathayye upasantāya kammaṁ",
-    "zh": "謙遜的行為，平靜的行為。"
+    "zh": "諸位女士，看看那謙遜女子的行為！諸位女士，看看那平靜女子的行為！」"
   },
   "mn21:9.43": {
     "pi": "Kathañhi nāma ekadāsikāya divā uṭṭhāsīti kupitā anattamanā aggaḷasūciṁ gahetvā sīse pahāraṁ dassati sīsaṁ vobhindissatī ti",
@@ -10083,7 +10083,7 @@
   },
   "mn21:10.7": {
     "pi": "Tasmātiha bhikkhave dhammaṁyeva sakkarontā dhammaṁ garuṁ karontā dhammaṁ mānentā dhammaṁ pūjentā dhammaṁ apacāyamānā suvacā bhavissāma sovacassataṁ āpajjissāmā ti",
-    "zh": "因此，諸比丘，「我們將敬重法、以法為重、尊重法、禮敬法、恭敬法，成為易受教導者，獲得易受教誨之性」——應如此學習。（t16 缺資料，依語境推測為相應動詞）"
+    "zh": "因此，諸比丘，「我們將敬重法、以法為重、尊重法、禮敬法、恭敬法，成為易受教導者，獲得易受教誨之性。」"
   },
   "mn21:10.8": {
     "pi": "Evañhi vo bhikkhave sikkhitabbaṁ",
@@ -10363,7 +10363,7 @@
   },
   "mn21:18.1": {
     "pi": "Seyyathāpi bhikkhave biḷārabhastā madditā sumadditā suparimadditā mudukā tūlinī chinnasassarā chinnabhabbharā",
-    "zh": "比丘們，譬如一只貓皮袋，已被揉捏、充分揉捏、徹底揉捏，柔軟、（資料不足）、無沙沙聲、無嘎嘎聲——"
+    "zh": "比丘們，譬如一只貓皮袋，已被揉捏、充分揉捏、徹底揉捏，柔軟、如棉絮般輕軟、無沙沙聲、無嘎嘎聲——"
   },
   "mn21:18.2": {
     "pi": "Atha puriso āgaccheyya kaṭṭhaṁ vā kathalaṁ vā ādāya",
@@ -10375,7 +10375,7 @@
   },
   "mn21:18.4": {
     "pi": "ahaṁ imaṁ biḷārabhastaṁ madditaṁ sumadditaṁ suparimadditaṁ mudukaṁ tūliniṁ chinnasassaraṁ chinnabhabbharaṁ kaṭṭhena vā kathalena vā sarasaraṁ karissāmi bharabharaṁ karissāmī ti",
-    "zh": "『我要把這只已被揉捏、充分揉捏、徹底揉捏、柔軟、（資料不足）、無沙沙聲、無嘎嘎聲的貓皮袋，用木棒或礫石弄出沙沙聲、嘎嘎聲。』"
+    "zh": "『我要把這只已被揉捏、充分揉捏、徹底揉捏、柔軟、如棉絮般輕軟、無沙沙聲、無嘎嘎聲的貓皮袋，用木棒或礫石弄出沙沙聲、嘎嘎聲。』"
   },
   "mn21:18.5": {
     "pi": "Taṁ kiṁ maññatha bhikkhave",
@@ -10383,7 +10383,7 @@
   },
   "mn21:18.6": {
     "pi": "api nu so puriso amuṁ biḷārabhastaṁ madditaṁ sumadditaṁ suparimadditaṁ mudukaṁ tūliniṁ chinnasassaraṁ chinnabhabbharaṁ kaṭṭhena vā kathalena vā sarasaraṁ kareyya bharabharaṁ kareyyā ti",
-    "zh": "那個人是否能用耕耘過之物或卵石，對那個已揉搓、徹底揉軟、四面揉透、柔軟、[資料不足]、已除沙沙聲、已除嘎嘎聲的貓皮袋，製造出沙沙聲或嘎嘎聲呢？"
+    "zh": "那個人是否能用木棒或卵石，對那個已揉搓、徹底揉軟、四面揉透、柔軟、如棉絮般輕軟、已除沙沙聲、已除嘎嘎聲的貓皮袋，製造出沙沙聲或嘎嘎聲呢？"
   },
   "mn21:18.7": {
     "pi": "No hetaṁ bhante",
@@ -10395,11 +10395,11 @@
   },
   "mn21:18.9": {
     "pi": "Amu hi bhante biḷārabhastā madditā sumadditā suparimadditā mudukā tūlinī chinnasassarā chinnabhabbharā",
-    "zh": "尊者，那個貓皮袋已揉搓、徹底揉軟、四面揉透、柔軟、[資料不足]、已除去沙沙聲、已除去嘎嘎聲。"
+    "zh": "尊者，那個貓皮袋已揉搓、徹底揉軟、四面揉透、柔軟、如棉絮般輕軟、已除去沙沙聲、已除去嘎嘎聲。"
   },
   "mn21:18.10": {
     "pi": "Sā na sukarā kaṭṭhena vā kathalena vā sarasaraṁ kātuṁ bharabharaṁ kātuṁ",
-    "zh": "那個（貓皮袋）不容易用耕耘過之物或卵石來發出沙沙聲或嘎嘎聲。"
+    "zh": "那個（貓皮袋）不容易用木棒或卵石來發出沙沙聲或嘎嘎聲。"
   },
   "mn21:18.11": {
     "pi": "yāvadeva ca pana so puriso kilamathassa vighātassa bhāgī assā ti",
@@ -10491,7 +10491,7 @@
   },
   "mn21:21.2": {
     "pi": "Passatha no tumhe bhikkhave taṁ vacanapathaṁ aṇuṁ vā thūlaṁ vā yaṁ tumhe nādhivāseyyāthā ti",
-    "zh": "諸比丘，你們是否看見任何細微或粗大的言說之道？"
+    "zh": "諸比丘，你們是否看見任何細微或粗大的言說之道，是你們所不能忍受的？"
   },
   "mn21:21.3": {
     "pi": "No hetaṁ bhante",
@@ -10503,7 +10503,7 @@
   },
   "mn21:21.5": {
     "pi": "Taṁ vo bhavissati dīgharattaṁ hitāya sukhāyā ti",
-    "zh": "「那將長久地對你們有益。」"
+    "zh": "「那將長久地為你們帶來利益與安樂。」"
   },
   "mn21:21.6": {
     "pi": "Idamavoca bhagavā",
@@ -10799,7 +10799,7 @@
   },
   "mn22:6.15": {
     "pi": "Tañhi te moghapurisa bhavissati dīgharattaṁ ahitāya dukkhāyā ti",
-    "zh": "「那，愚人啊，長久以來將對（你）有害。」"
+    "zh": "「那，愚人啊，將長久地為你帶來不利益與苦。」"
   },
   "mn22:7.1": {
     "pi": "Atha kho bhagavā bhikkhū āmantesi",
@@ -10835,7 +10835,7 @@
   },
   "mn22:7.9": {
     "pi": "Idhāhaṁ bhikkhū paṭipucchissāmī ti",
-    "zh": "「在此，我，比丘們……」（引文片段，資料僅提供三個 token）"
+    "zh": "「在此，我將反問諸比丘。」"
   },
   "mn22:8.1": {
     "pi": "Atha kho bhagavā bhikkhū āmantesi",
@@ -10855,7 +10855,7 @@
   },
   "mn22:8.5": {
     "pi": "alañca pana te paṭisevato antarāyāya",
-    "zh": "而且〔alañca 字義資料不足〕，那些對修習者而言，乃是障礙之因。"
+    "zh": "而且那些對修習者而言，確實足以成為障礙。"
   },
   "mn22:8.6": {
     "pi": "Appassādā kāmā vuttā bhagavatā bahudukkhā bahupāyāsā ādīnavo ettha bhiyyo",
@@ -10863,7 +10863,7 @@
   },
   "mn22:8.7": {
     "pi": "Aṭṭhikaṅkalūpamā kāmā vuttā bhagavatā pe",
-    "zh": "欲如骸骨，被世尊〔宣說〕……〔pe 字義資料不足〕"
+    "zh": "欲如骸骨，被世尊〔宣說〕……（以下省略）"
   },
   "mn22:8.8": {
     "pi": "sappasirūpamā kāmā vuttā bhagavatā bahudukkhā bahupāyāsā ādīnavo ettha bhiyyo ti",
@@ -10875,7 +10875,7 @@
   },
   "mn22:8.10": {
     "pi": "Anekapariyāyena hi kho bhikkhave antarāyikā dhammā vuttā mayā alañca pana te paṭisevato antarāyāya",
-    "zh": "「諸比丘，確實，以種種方式，障礙性的諸法已由我〔宣說為〕障礙性的，而且〔alañca 字義資料不足〕對修習者而言，乃是障礙之因。」"
+    "zh": "「諸比丘，確實，以種種方式，障礙性的諸法已由我〔宣說為〕障礙性的，而且那些對修習者而言，確實足以成為障礙。」"
   },
   "mn22:8.11": {
     "pi": "Appassādā kāmā vuttā mayā bahudukkhā bahupāyāsā ādīnavo ettha bhiyyo",
@@ -10971,11 +10971,11 @@
   },
   "mn22:10.18": {
     "pi": "suttaṁ geyyaṁ veyyākaraṇaṁ gāthaṁ udānaṁ itivuttakaṁ jātakaṁ abbhutadhammaṁ vedallaṁ",
-    "zh": "（所學內容為）：suttam（依資料：睡眠）、geyyam（混合韻文）、veyyakaranam（解答）、gatham（偈頌）、udanam（依資料：水）、itivuttakam（如是語）、jatakam（依資料：新生者）、abbhutadhammam（未曾有法）、vedallam（問答）。"
+    "zh": "契經、應頌、記說、偈頌、感興語、如是語、本生、未曾有法、問答。"
   },
   "mn22:10.19": {
     "pi": "Te taṁ dhammaṁ pariyāpuṇitvā tesaṁ dhammānaṁ paññāya atthaṁ na upaparikkhanti",
-    "zh": "他們學習精通（具如此性質的）法之後，不去審察那些（法）的義是否顯現。"
+    "zh": "他們學習精通（具如此性質的）法之後，不以慧審察那些法的義理。"
   },
   "mn22:10.20": {
     "pi": "Tesaṁ te dhammā paññāya atthaṁ anupaparikkhataṁ na nijjhānaṁ khamanti",
@@ -11115,7 +11115,7 @@
   },
   "mn22:13.2": {
     "pi": "Taṁ suṇātha sādhukaṁ manasikarotha bhāsissāmī ti",
-    "zh": "你們聆聽，善加作意於心。"
+    "zh": "你們聆聽，善加作意於心，我將說。"
   },
   "mn22:13.3": {
     "pi": "Evaṁ bhante ti kho te bhikkhū bhagavato paccassosuṁ",
@@ -11247,7 +11247,7 @@
   },
   "mn22:15.8": {
     "pi": "yampi taṁ diṭṭhaṁ sutaṁ mutaṁ viññātaṁ pattaṁ pariyesitaṁ anuvicaritaṁ manasā tampi etaṁ mama esohamasmi eso me attā ti samanupassati",
-    "zh": "凡那所見的、所聞的、所覺的、所識的、所至的（存疑）、所求的、以心所尋思的——那也觀見為：「此是我的，此即是我，此是我的自我。」"
+    "zh": "凡那所見的、所聞的、所覺的、所識的、所至的、所求的、以心所尋思的——那也觀見為：「此是我的，此即是我，此是我的自我。」"
   },
   "mn22:15.9": {
     "pi": "yampi taṁ diṭṭhiṭṭhānaṁ",
@@ -11283,11 +11283,11 @@
   },
   "mn22:16.6": {
     "pi": "yampi taṁ diṭṭhaṁ sutaṁ mutaṁ viññātaṁ pattaṁ pariyesitaṁ anuvicaritaṁ manasā tampi netaṁ mama nesohamasmi na meso attā ti samanupassati",
-    "zh": "凡是所見、所聞、所覺知、所識知、有葉的（資料所給）、所尋求、以意所思維的，他也如實觀察：「這不是我的，這不是我，這不是我的自我。」"
+    "zh": "凡是所見、所聞、所覺知、所識知、所至、所尋求、以意所思維的，他也如實觀察：「這不是我的，這不是我，這不是我的自我。」"
   },
   "mn22:16.7": {
     "pi": "yampi taṁ diṭṭhiṭṭhānaṁ",
-    "zh": "凡是那見地的根基……（段落僅三詞，不完整）"
+    "zh": "凡是那見地的根基——"
   },
   "mn22:16.8": {
     "pi": "so loko so attā so pecca bhavissāmi nicco dhuvo sassato avipariṇāmadhammo sassatisamaṁ tatheva ṭhassāmīti",
@@ -11299,7 +11299,7 @@
   },
   "mn22:17.1": {
     "pi": "So evaṁ samanupassanto asati na paritassatī ti",
-    "zh": "他如此如實觀察，於不實（不存在）之中……不……（t5 缺失，段落不完整）"
+    "zh": "他如此如實觀察，對於不存在者，便不焦躁。"
   },
   "mn22:18.1": {
     "pi": "Evaṁ vutte aññataro bhikkhu bhagavantaṁ etadavoca",
@@ -11591,7 +11591,7 @@
   },
   "mn22:26.17": {
     "pi": "Yaṁ panāniccaṁ dukkhaṁ vipariṇāmadhammaṁ kallaṁ nu taṁ samanupassituṁ",
-    "zh": "凡是無常的、苦的、本質上會變異的，去觀視它為……這是聰明（適切）的嗎？（下接 mn22:26.18）"
+    "zh": "凡是無常的、苦的、本質上會變異的，這樣去觀視它，適切嗎——"
   },
   "mn22:26.18": {
     "pi": "etaṁ mama esohamasmi eso me attā ti",
@@ -11703,7 +11703,7 @@
   },
   "mn22:36.2": {
     "pi": "idaṁ nissitaṁ tathāgatassa viññāṇan ti",
-    "zh": "「此為如來之所依」——（諸天尋求此點而不得）。"
+    "zh": "「如來的識依止於此」——（諸天尋求此點而不得）。"
   },
   "mn22:36.3": {
     "pi": "Taṁ kissa hetu",
@@ -11759,7 +11759,7 @@
   },
   "mn22:39.3": {
     "pi": "Tasmātiha bhikkhave tumhe cepi pare sakkareyyuṁ garuṁ kareyyuṁ māneyyuṁ pūjeyyuṁ tatra tumhākaṁ evamassa",
-    "zh": "因此，比丘們，你們——[cepi 資料不足]——[pare 資料不足]——（他們）願供養、願敬重、願尊重、願禮敬（你們），在那裡對你們應如此（想）："
+    "zh": "因此，比丘們，即使他人尊重、敬重、崇敬、供養你們，在那種情況下，你們應如此（想）："
   },
   "mn22:39.4": {
     "pi": "yaṁ kho idaṁ pubbe pariññātaṁ tattha me evarūpā kārā karīyantī ti",
@@ -11771,35 +11771,35 @@
   },
   "mn22:40.2": {
     "pi": "taṁ vo pahīnaṁ dīgharattaṁ hitāya sukhāya bhavissati",
-    "zh": "那——[vo 資料不足]——已捨棄者，將會長久地帶來利益與安樂。"
+    "zh": "那已被你們捨棄，將會長久地帶來利益與安樂。"
   },
   "mn22:41.1": {
     "pi": "Kiñca bhikkhave na tumhākaṁ",
-    "zh": "〔kiñca：依提供資料為「壓碎；踩踏」〕，比丘們，不屬於你們的——"
+    "zh": "比丘們，什麼不屬於你們？"
   },
   "mn22:41.2": {
     "pi": "Rūpaṁ bhikkhave na tumhākaṁ taṁ pajahatha",
-    "zh": "色（rūpa）——具有（某）性質者，比丘們，不屬於你們——你們捨棄它。"
+    "zh": "色，比丘們，不屬於你們——你們捨棄它。"
   },
   "mn22:41.3": {
     "pi": "taṁ vo pahīnaṁ dīgharattaṁ hitāya sukhāya bhavissati",
-    "zh": "那——[vo 資料不足]——已捨棄者，將會長久地帶來利益與安樂。"
+    "zh": "那已被你們捨棄，將會長久地帶來利益與安樂。"
   },
   "mn22:41.4": {
     "pi": "Vedanā bhikkhave na tumhākaṁ taṁ pajahatha",
-    "zh": "受（vedanā）——具有感受者，比丘們，不屬於你們——你們捨棄它。"
+    "zh": "受，比丘們，不屬於你們——你們捨棄它。"
   },
   "mn22:41.5": {
     "pi": "sā vo pahīnā dīgharattaṁ hitāya sukhāya bhavissati",
-    "zh": "那（受）——[vo 資料不足]——已捨棄者，將會長久地帶來利益與安樂。"
+    "zh": "那（受）已被你們捨棄，將會長久地帶來利益與安樂。"
   },
   "mn22:41.6": {
     "pi": "Saññā bhikkhave na tumhākaṁ taṁ pajahatha",
-    "zh": "想（saññā）——有感知者，比丘們，不屬於你們——你們捨棄它。"
+    "zh": "想，比丘們，不屬於你們——你們捨棄它。"
   },
   "mn22:41.7": {
     "pi": "sā vo pahīnā dīgharattaṁ hitāya sukhāya bhavissati",
-    "zh": "那（陰性所指之物）已被你們捨棄，將長久地成為利益與安樂。"
+    "zh": "那（想）已被你們捨棄，將長久地成為利益與安樂。"
   },
   "mn22:41.8": {
     "pi": "Saṅkhārā bhikkhave na tumhākaṁ te pajahatha",
@@ -11823,7 +11823,7 @@
   },
   "mn22:41.13": {
     "pi": "yaṁ imasmiṁ jetavane tiṇakaṭṭhasākhāpalāsaṁ taṁ jano hareyya vā daheyya vā yathāpaccayaṁ vā kareyya",
-    "zh": "在這祇樹林中，任何草木枝葉，若有人取走、視為（某物）、或隨意處置，"
+    "zh": "在這祇樹林中，任何草木枝葉，若有人取走、焚燒、或隨意處置，"
   },
   "mn22:41.14": {
     "pi": "Api nu tumhākaṁ evamassa",
@@ -11831,7 +11831,7 @@
   },
   "mn22:41.15": {
     "pi": "amhe jano harati vā dahati vā yathāpaccayaṁ vā karotī ti",
-    "zh": "「那人正在帶走我們、視為（某物）、或隨意處置。」"
+    "zh": "「人們正在帶走我們、焚燒我們、或隨意處置我們。」"
   },
   "mn22:41.16": {
     "pi": "No hetaṁ bhante",
@@ -11971,11 +11971,11 @@
   },
   "mn23:2.3": {
     "pi": "abhikkhaṇa sumedha satthaṁ ādāyā ti",
-    "zh": "「不斷挖吧，聰慧者！取上鐵鍬！」"
+    "zh": "「不斷挖吧，聰慧者！拿起刀！」"
   },
   "mn23:2.4": {
     "pi": "Abhikkhaṇanto sumedho satthaṁ ādāya addasa laṅgiṁ",
-    "zh": "聰慧者不斷挖，取了鐵鍬，看見了一根門閂。"
+    "zh": "聰慧者拿起刀不斷挖，看見了一根門閂。"
   },
   "mn23:2.5": {
     "pi": "laṅgī bhadante ti",
@@ -11991,11 +11991,11 @@
   },
   "mn23:2.8": {
     "pi": "abhikkhaṇa sumedha satthaṁ ādāyā ti",
-    "zh": "「繼續挖掘吧，賢智者，帶著商隊前行。」"
+    "zh": "「繼續挖掘吧，賢智者，拿起刀。」"
   },
   "mn23:2.9": {
     "pi": "Abhikkhaṇanto sumedho satthaṁ ādāya addasa uddhumāyikaṁ",
-    "zh": "正在挖掘的賢智者帶著商隊，看見了一隻印度虎紋蛙（脹起的大青蛙）。"
+    "zh": "賢智者拿起刀挖掘，看見了一隻印度虎紋蛙（脹起的大青蛙）。"
   },
   "mn23:2.10": {
     "pi": "Uddhumāyikā bhadante ti",
@@ -12011,11 +12011,11 @@
   },
   "mn23:2.13": {
     "pi": "abhikkhaṇa sumedha satthaṁ ādāyā ti",
-    "zh": "「繼續挖掘吧，賢智者，帶著商隊前行。」"
+    "zh": "「繼續挖掘吧，賢智者，拿起刀。」"
   },
   "mn23:2.14": {
     "pi": "Abhikkhaṇanto sumedho satthaṁ ādāya addasa dvidhāpathaṁ",
-    "zh": "正在挖掘的賢智者帶著商隊，看見了一個岔路。"
+    "zh": "賢智者拿起刀挖掘，看見了一個岔路。"
   },
   "mn23:2.15": {
     "pi": "Dvidhāpatho bhadante ti",
@@ -12031,11 +12031,11 @@
   },
   "mn23:2.18": {
     "pi": "abhikkhaṇa sumedha satthaṁ ādāyā ti",
-    "zh": "「繼續掘吧，智慧者啊，帶著商隊！」（引語）"
+    "zh": "「繼續掘吧，智慧者啊，拿起刀！」"
   },
   "mn23:2.19": {
     "pi": "Abhikkhaṇanto sumedho satthaṁ ādāya addasa caṅgavāraṁ",
-    "zh": "智慧的掘土者帶著商隊繼續，看見了一個篩子。"
+    "zh": "智慧者拿起刀繼續掘，看見了一個篩子。"
   },
   "mn23:2.20": {
     "pi": "Caṅgavāro bhadante ti",
@@ -12051,11 +12051,11 @@
   },
   "mn23:2.23": {
     "pi": "abhikkhaṇa sumedha satthaṁ ādāyā ti",
-    "zh": "「繼續掘吧，智慧者啊，帶著商隊！」（引語）"
+    "zh": "「繼續掘吧，智慧者啊，拿起刀！」"
   },
   "mn23:2.24": {
     "pi": "Abhikkhaṇanto sumedho satthaṁ ādāya addasa kummaṁ",
-    "zh": "智慧的掘土者帶著商隊繼續，看見了一隻龜。"
+    "zh": "智慧者拿起刀繼續掘，看見了一隻龜。"
   },
   "mn23:2.25": {
     "pi": "Kummo bhadante ti",
@@ -12071,15 +12071,15 @@
   },
   "mn23:2.28": {
     "pi": "abhikkhaṇa sumedha satthaṁ ādāyā ti",
-    "zh": "「正在挖掘的智者，（去找）商隊！」（引言止）"
+    "zh": "「繼續挖掘吧，智者，拿起刀！」"
   },
   "mn23:2.29": {
     "pi": "Abhikkhaṇanto sumedho satthaṁ ādāya addasa asisūnaṁ",
-    "zh": "「正在挖掘的智者取了商隊，看見了屠宰場。」"
+    "zh": "「智者拿起刀挖掘，看見了屠宰場。」"
   },
   "mn23:2.30": {
     "pi": "Asisūnā bhadante ti",
-    "zh": "「『屠宰場，尊者。』」（引言止）"
+    "zh": "「『屠宰場，尊者。』」"
   },
   "mn23:2.31": {
     "pi": "Brāhmaṇo evamāha",
@@ -12091,15 +12091,15 @@
   },
   "mn23:2.33": {
     "pi": "abhikkhaṇa sumedha satthaṁ ādāyā ti",
-    "zh": "「正在挖掘的智者，（去找）商隊！」（引言止）"
+    "zh": "「繼續挖掘吧，智者，拿起刀！」"
   },
   "mn23:2.34": {
     "pi": "Abhikkhaṇanto sumedho satthaṁ ādāya addasa maṁsapesiṁ",
-    "zh": "「正在挖掘的智者取了商隊，看見了一塊肉。」"
+    "zh": "「智者拿起刀挖掘，看見了一塊肉。」"
   },
   "mn23:2.35": {
     "pi": "Maṁsapesi bhadante ti",
-    "zh": "「『肉塊，尊者。』」（引言止）"
+    "zh": "「『肉塊，尊者。』」"
   },
   "mn23:2.36": {
     "pi": "Brāhmaṇo evamāha",
@@ -12111,15 +12111,15 @@
   },
   "mn23:2.38": {
     "pi": "abhikkhaṇa sumedha satthaṁ ādāyā ti",
-    "zh": "「正在挖掘的智者啊，（找到那）商旅隊！」"
+    "zh": "「繼續挖掘吧，智者，拿起刀！」"
   },
   "mn23:2.39": {
     "pi": "Abhikkhaṇanto sumedho satthaṁ ādāya addasa nāgaṁ",
-    "zh": "那位正在挖掘的智者帶著商旅隊，看見了那位大人（那伽）。"
+    "zh": "那位智者拿起刀挖掘，看見了那位大人（那伽）。"
   },
   "mn23:2.40": {
     "pi": "Nāgo bhadante ti",
-    "zh": "（那位大人說：）「尊者（們）！」"
+    "zh": "「是那伽，尊者！」"
   },
   "mn23:2.41": {
     "pi": "Brāhmaṇo evamāha",
@@ -12163,11 +12163,11 @@
   },
   "mn23:3.5": {
     "pi": "abhikkhaṇa sumedha satthaṁ ādāyā ti",
-    "zh": "『智者啊，請持續挖掘，（帶著）器具。』"
+    "zh": "『智者啊，請持續挖掘，拿起刀。』"
   },
   "mn23:3.6": {
     "pi": "Abhikkhaṇanto sumedho satthaṁ ādāya pe",
-    "zh": "智者持續挖掘，取了（器具）……（以下省略）"
+    "zh": "智者持續挖掘，拿起刀……（以下省略）"
   },
   "mn23:3.7": {
     "pi": "ito vā pana sutvā ti",
@@ -12183,7 +12183,7 @@
   },
   "mn23:3.10": {
     "pi": "Ko nu kho bhante vammiko kā rattiṁ dhūmāyanā kā divā pajjalanā ko brāhmaṇo ko sumedho kiṁ satthaṁ kiṁ abhikkhaṇaṁ kā laṅgī kā uddhumāyikā ko dvidhāpatho kiṁ caṅgavāraṁ ko kummo kā asisūnā kā maṁsapesi ko nāgo ti",
-    "zh": "大德，（請問）蟻塚究竟是什麼？夜間冒煙是什麼？白天燃燒是什麼？婆羅門是誰？智者是誰？器具是什麼？挖掘是什麼？門閂是什麼？（印度虎）蛙是什麼？岔路是什麼？篩子是什麼？龜是誰？屠宰場是什麼？肉塊是什麼？那伽又是誰？"
+    "zh": "大德，（請問）蟻塚究竟是什麼？夜間冒煙是什麼？白天燃燒是什麼？婆羅門是誰？智者是誰？刀是什麼？挖掘是什麼？門閂是什麼？（印度虎）蛙是什麼？岔路是什麼？篩子是什麼？龜是誰？屠宰場是什麼？肉塊是什麼？那伽又是誰？"
   },
   "mn23:4.1": {
     "pi": "Vammiko ti kho bhikkhu imassetaṁ cātumahābhūtikassa kāyassa adhivacanaṁ mātāpettikasambhavassa odanakummāsūpacayassa aniccucchādanaparimaddanabhedanaviddhaṁsanadhammassa",
@@ -12207,23 +12207,23 @@
   },
   "mn23:4.6": {
     "pi": "Brāhmaṇo ti kho bhikkhu tathāgatassetaṁ adhivacanaṁ arahato sammāsambuddhassa",
-    "zh": "「『婆羅門』，比丘，確實是阿羅漢正自覺者的名稱。」"
+    "zh": "「『婆羅門』，比丘，確實是如來、阿羅漢、正自覺者的名稱。」"
   },
   "mn23:4.7": {
     "pi": "Sumedho ti kho bhikkhu sekkhassetaṁ bhikkhuno adhivacanaṁ",
-    "zh": "「『善慧者』，比丘，確實是比丘的名稱。」"
+    "zh": "「『善慧者』，比丘，確實是有學比丘的名稱。」"
   },
   "mn23:4.8": {
     "pi": "Satthan ti kho bhikkhu ariyāyetaṁ paññāya adhivacanaṁ",
-    "zh": "「〔引語詞 t0 未提供〕，比丘，確實是〔對象詞 t4 未提供〕的名稱。（paññāya：資料標為動詞 paññāyati 之形式，語境疑為 paññā「慧」之格形，資料不足以確認。）」"
+    "zh": "「『刀』，比丘，確實是聖慧的名稱。」"
   },
   "mn23:4.9": {
     "pi": "Abhikkhaṇan ti kho bhikkhu vīriyārambhassetaṁ adhivacanaṁ",
-    "zh": "「〔引語詞 t0 及對象詞 t4 均未提供〕，比丘，確實是……的名稱。（現有 token 不足以重建完整句義。）」"
+    "zh": "「『挖掘』，比丘，確實是發起精進的名稱。」"
   },
   "mn23:4.10": {
     "pi": "Laṅgī ti kho bhikkhu avijjāyetaṁ adhivacanaṁ",
-    "zh": "「『門閂（橫桿）』，比丘，確實是〔對象詞 t4 未提供〕的名稱。」"
+    "zh": "「『門閂（橫桿）』，比丘，確實是無明的名稱。」"
   },
   "mn23:4.11": {
     "pi": "Ukkhipa laṅgiṁ pajaha avijjaṁ",
@@ -12231,11 +12231,11 @@
   },
   "mn23:4.12": {
     "pi": "abhikkhaṇa sumedha satthaṁ ādāyāti ayametassa attho",
-    "zh": "繼續挖掘吧，智者，攜商旅前行，目的即在其中。"
+    "zh": "繼續挖掘吧，智者，拿起刀，目的即在其中。"
   },
   "mn23:4.13": {
     "pi": "Uddhumāyikā ti kho bhikkhu kodhūpāyāsassetaṁ adhivacanaṁ",
-    "zh": "「蟾蜍」，比丘，確實是（某物的）代稱。"
+    "zh": "「蟾蜍」，比丘，確實是憤怒與煩惱的代稱。"
   },
   "mn23:4.14": {
     "pi": "Ukkhipa uddhumāyikaṁ pajaha kodhūpāyāsaṁ",
@@ -12243,11 +12243,11 @@
   },
   "mn23:4.15": {
     "pi": "abhikkhaṇa sumedha satthaṁ ādāyāti ayametassa attho",
-    "zh": "繼續挖掘吧，智者，攜商旅前行，目的即在其中。"
+    "zh": "繼續挖掘吧，智者，拿起刀，目的即在其中。"
   },
   "mn23:4.16": {
     "pi": "Dvidhāpatho ti kho bhikkhu vicikicchāyetaṁ adhivacanaṁ",
-    "zh": "「叉路」，比丘，確實是（某物的）代稱。"
+    "zh": "「叉路」，比丘，確實是疑的代稱。"
   },
   "mn23:4.17": {
     "pi": "Ukkhipa dvidhāpathaṁ pajaha vicikicchaṁ",
@@ -12255,11 +12255,11 @@
   },
   "mn23:4.18": {
     "pi": "abhikkhaṇa sumedha satthaṁ ādāyāti ayametassa attho",
-    "zh": "繼續挖掘吧，智者，攜商旅前行，目的即在其中。"
+    "zh": "繼續挖掘吧，智者，拿起刀，目的即在其中。"
   },
   "mn23:4.19": {
     "pi": "Caṅgavāran ti kho bhikkhu pañcannetaṁ nīvaraṇānaṁ adhivacanaṁ seyyathidaṁ",
-    "zh": "比丘，這確實是諸蓋的代稱，即："
+    "zh": "「篩子」，比丘，確實是五蓋的代稱，即："
   },
   "mn23:4.20": {
     "pi": "kāmacchandanīvaraṇassa byāpādanīvaraṇassa thinamiddhanīvaraṇassa uddhaccakukkuccanīvaraṇassa vicikicchānīvaraṇassa",
@@ -12271,11 +12271,11 @@
   },
   "mn23:4.22": {
     "pi": "abhikkhaṇa sumedha satthaṁ ādāyāti ayametassa attho",
-    "zh": "繼續挖掘吧，智慧者；帶上商隊，此乃有益之事。"
+    "zh": "繼續挖掘吧，智慧者；拿起刀，此乃要義。"
   },
   "mn23:4.23": {
     "pi": "Kummo ti kho bhikkhu pañcannetaṁ upādānakkhandhānaṁ adhivacanaṁ seyyathidaṁ",
-    "zh": "「龜」，比丘啊，確實是取蘊的稱謂，即："
+    "zh": "「龜」，比丘啊，確實是五取蘊的稱謂，即："
   },
   "mn23:4.24": {
     "pi": "rūpupādānakkhandhassa vedanupādānakkhandhassa saññupādānakkhandhassa saṅkhārupādānakkhandhassa viññāṇupādānakkhandhassa",
@@ -12287,7 +12287,7 @@
   },
   "mn23:4.26": {
     "pi": "abhikkhaṇa sumedha satthaṁ ādāyāti ayametassa attho",
-    "zh": "繼續挖掘吧，智慧者；帶上商隊，此乃有益之事。"
+    "zh": "繼續挖掘吧，智慧者；拿起刀，此乃要義。"
   },
   "mn23:4.27": {
     "pi": "Asisūnā ti kho bhikkhu pañcannetaṁ kāmaguṇānaṁ adhivacanaṁ",
@@ -12307,7 +12307,7 @@
   },
   "mn23:4.31": {
     "pi": "jivhāviññeyyānaṁ rasānaṁ pe",
-    "zh": "舌所識知的諸味……（pe 省略後續同列）"
+    "zh": "舌所識知的諸味……（以下略同）"
   },
   "mn23:4.32": {
     "pi": "kāyaviññeyyānaṁ phoṭṭhabbānaṁ iṭṭhānaṁ kantānaṁ manāpānaṁ piyarūpānaṁ kāmūpasaṁhitānaṁ rajanīyānaṁ",
@@ -12319,11 +12319,11 @@
   },
   "mn23:4.34": {
     "pi": "abhikkhaṇa sumedha satthaṁ ādāyāti ayametassa attho",
-    "zh": "不斷掘地的智者啊，攜帶商隊前行！此乃要義。"
+    "zh": "不斷掘地的智者啊，拿起刀！此乃要義。"
   },
   "mn23:4.35": {
     "pi": "Maṁsapesī ti kho bhikkhu nandīrāgassetaṁ adhivacanaṁ",
-    "zh": "「肉塊」，確實是比丘（某人）的名稱。"
+    "zh": "「肉塊」，比丘，確實是喜與貪的名稱。"
   },
   "mn23:4.36": {
     "pi": "Ukkhipa maṁsapesiṁ pajaha nandīrāgaṁ",
@@ -12331,15 +12331,15 @@
   },
   "mn23:4.37": {
     "pi": "abhikkhaṇa sumedha satthaṁ ādāyāti ayametassa attho",
-    "zh": "不斷掘地的智者啊，攜帶商隊前行！此乃要義。"
+    "zh": "不斷掘地的智者啊，拿起刀！此乃要義。"
   },
   "mn23:4.38": {
     "pi": "Nāgo ti kho bhikkhu khīṇāsavassetaṁ bhikkhuno adhivacanaṁ",
-    "zh": "「那迦（大人）」，確實是比丘的名稱。"
+    "zh": "「那迦（大人）」，比丘，確實是漏盡比丘的名稱。"
   },
   "mn23:4.39": {
     "pi": "Tiṭṭhatu nāgo mā nāgaṁ ghaṭṭesi namo karohi nāgassāti ayametassa attho ti",
-    "zh": "讓那迦立著，資料不足（勿…）那迦，向那迦禮敬——此乃要義。"
+    "zh": "讓那迦立著，勿打擾那迦，向那迦禮敬——此乃要義。"
   },
   "mn23:4.40": {
     "pi": "Idamavoca bhagavā",
@@ -12439,7 +12439,7 @@
   },
   "mn24:6.2": {
     "pi": "yassa kho tvaṁ āvuso sāriputta puṇṇassa nāma bhikkhuno mantāṇiputtassa abhiṇhaṁ kittayamāno ahosi so bhagavatā dhammiyā kathāya sandassito samādapito samuttejito sampahaṁsito bhagavato bhāsitaṁ abhinanditvā anumoditvā uṭṭhāyāsanā bhagavantaṁ abhivādetvā padakkhiṇaṁ katvā yena andhavanaṁ tena pakkanto divāvihārāyā ti",
-    "zh": "道友舍利弗，那位您時常讚揚、名叫富樓那的滿慈子比丘，他受世尊以與法相關的言說開示、勸勵、激勵、令喜悅後，歡喜隨喜世尊所說，從座位起身，頂禮世尊，右繞世尊後，便朝安陀林方向離去了。"
+    "zh": "道友舍利弗，那位您時常讚揚、名叫富樓那的滿慈子比丘，他受世尊以與法相關的言說開示、勸勵、激勵、令喜悅後，歡喜隨喜世尊所說，從座位起身，頂禮世尊，右繞世尊後，便朝安陀林方向離去，以作日間禪修。"
   },
   "mn24:7.1": {
     "pi": "Atha kho āyasmā sāriputto taramānarūpo nisīdanaṁ ādāya āyasmantaṁ puṇṇaṁ mantāṇiputtaṁ piṭṭhito piṭṭhito anubandhi sīsānulokī",
@@ -12563,7 +12563,7 @@
   },
   "mn24:11.1": {
     "pi": "Kiṁ nu kho āvuso sīlavisuddhi anupādāparinibbānan ti",
-    "zh": "「道友，難道（目的）就是戒清淨嗎？」"
+    "zh": "「道友，難道戒清淨就是無取般涅槃嗎？」"
   },
   "mn24:11.2": {
     "pi": "No hidaṁ āvuso",
@@ -12571,7 +12571,7 @@
   },
   "mn24:11.3": {
     "pi": "Kiṁ panāvuso cittavisuddhi anupādāparinibbānan ti",
-    "zh": "「那麼，道友，（目的）是心清淨嗎？」"
+    "zh": "「那麼，道友，心清淨就是無取般涅槃嗎？」"
   },
   "mn24:11.4": {
     "pi": "No hidaṁ āvuso",
@@ -12579,7 +12579,7 @@
   },
   "mn24:11.5": {
     "pi": "Kiṁ nu kho āvuso diṭṭhivisuddhi anupādāparinibbānan ti",
-    "zh": "「道友，難道（目的）是見清淨嗎？」"
+    "zh": "「道友，難道見清淨就是無取般涅槃嗎？」"
   },
   "mn24:11.6": {
     "pi": "No hidaṁ āvuso",
@@ -12587,7 +12587,7 @@
   },
   "mn24:11.7": {
     "pi": "Kiṁ panāvuso kaṅkhāvitaraṇavisuddhi anupādāparinibbānan ti",
-    "zh": "「那麼，道友，（目的）是度疑清淨嗎？」"
+    "zh": "「那麼，道友，度疑清淨就是無取般涅槃嗎？」"
   },
   "mn24:11.8": {
     "pi": "No hidaṁ āvuso",
@@ -12595,7 +12595,7 @@
   },
   "mn24:11.9": {
     "pi": "Kiṁ nu kho āvuso maggāmaggañāṇadassanavisuddhi anupādāparinibbānan ti",
-    "zh": "「賢友，那麼確實，道與非道之智見清淨又是什麼呢？」"
+    "zh": "「賢友，那麼，道與非道之智見清淨就是無取般涅槃嗎？」"
   },
   "mn24:11.10": {
     "pi": "No hidaṁ āvuso",
@@ -12603,7 +12603,7 @@
   },
   "mn24:11.11": {
     "pi": "Kiṁ panāvuso paṭipadāñāṇadassanavisuddhi anupādāparinibbānan ti",
-    "zh": "「那麼，賢友，行道之智見清淨又是什麼呢？」"
+    "zh": "「那麼，賢友，行道之智見清淨就是無取般涅槃嗎？」"
   },
   "mn24:11.12": {
     "pi": "No hidaṁ āvuso",
@@ -12611,7 +12611,7 @@
   },
   "mn24:11.13": {
     "pi": "Kiṁ nu kho āvuso ñāṇadassanavisuddhi anupādāparinibbānan ti",
-    "zh": "「賢友，那麼確實，智見清淨又是什麼呢？」"
+    "zh": "「賢友，那麼，智見清淨就是無取般涅槃嗎？」"
   },
   "mn24:11.14": {
     "pi": "No hidaṁ āvuso",
@@ -12619,7 +12619,7 @@
   },
   "mn24:11.15": {
     "pi": "Kiṁ panāvuso aññatra imehi dhammehi anupādāparinibbānan ti",
-    "zh": "「那麼，賢友，（梵行的目的）是在這些法之外的某處嗎？」"
+    "zh": "「那麼，賢友，無取般涅槃是在這些法之外嗎？」"
   },
   "mn24:11.16": {
     "pi": "No hidaṁ āvuso",
@@ -12627,15 +12627,15 @@
   },
   "mn24:12.1": {
     "pi": "Kiṁ nu kho āvuso sīlavisuddhi anupādāparinibbānan ti iti puṭṭho samāno no hidaṁ āvuso ti vadesi",
-    "zh": "「賢友，如此被問及『那麼確實，賢友，什麼是戒清淨？』時，你說『賢友，並非如此。』—你確實這樣說了。」"
+    "zh": "「賢友，被問及『戒清淨就是無取般涅槃嗎？』時，你說『賢友，並非如此。』」"
   },
   "mn24:12.2": {
     "pi": "Kiṁ panāvuso cittavisuddhi anupādāparinibbānan ti iti puṭṭho samāno no hidaṁ āvuso ti vadesi",
-    "zh": "「那麼，賢友，被問及『心清淨』時，你同樣也說『賢友，並非如此。』—你確實這樣說了。」"
+    "zh": "「那麼，賢友，被問及『心清淨就是無取般涅槃嗎？』時，你同樣也說『賢友，並非如此。』」"
   },
   "mn24:12.3": {
     "pi": "Kiṁ nu kho āvuso diṭṭhivisuddhi anupādāparinibbānan ti pe",
-    "zh": "「賢友，什麼確實是見清淨呢？」……（以下略）"
+    "zh": "「賢友，見清淨就是無取般涅槃嗎？」……（以下略）"
   },
   "mn24:12.4": {
     "pi": "kaṅkhāvitaraṇavisuddhi",
@@ -12651,11 +12651,11 @@
   },
   "mn24:12.7": {
     "pi": "kiṁ nu kho āvuso ñāṇadassanavisuddhi anupādāparinibbānan ti iti puṭṭho samāno no hidaṁ āvuso ti vadesi",
-    "zh": "當被問及「賢友，究竟什麼是知見清淨？」時，你卻說：「賢友，確實不是這樣。」"
+    "zh": "當被問及「賢友，知見清淨就是無取般涅槃嗎？」時，你卻說：「賢友，確實不是這樣。」"
   },
   "mn24:12.8": {
     "pi": "Kiṁ panāvuso aññatra imehi dhammehi anupādāparinibbānan ti iti puṭṭho samāno no hidaṁ āvuso ti vadesi",
-    "zh": "當被問及「那麼，賢友，除了這些法之外還有什麼？」時，你卻說：「賢友，確實不是這樣。」"
+    "zh": "當被問及「那麼，賢友，無取般涅槃是在這些法之外嗎？」時，你卻說：「賢友，確實不是這樣。」"
   },
   "mn24:12.9": {
     "pi": "Yathākathaṁ panāvuso imassa bhāsitassa attho daṭṭhabbo ti",
@@ -12663,31 +12663,31 @@
   },
   "mn24:13.1": {
     "pi": "Sīlavisuddhiñce āvuso bhagavā anupādāparinibbānaṁ paññapeyya saupādānaṁyeva samānaṁ anupādāparinibbānaṁ paññapeyya",
-    "zh": "「賢友，世尊宣說無取般涅槃——然而，正仍有取著之時，[又能]宣說無取般涅槃[嗎]？」"
+    "zh": "「賢友，世尊若把戒清淨宣說為無取般涅槃，那便是把仍有取著者宣說為無取般涅槃了。」"
   },
   "mn24:13.2": {
     "pi": "Cittavisuddhiñce āvuso bhagavā anupādāparinibbānaṁ paññapeyya saupādānaṁyeva samānaṁ anupādāparinibbānaṁ paññapeyya",
-    "zh": "「賢友，世尊宣說無取般涅槃——然而，正仍有取著之時，[又能]宣說無取般涅槃[嗎]？」"
+    "zh": "「賢友，世尊若把心清淨宣說為無取般涅槃，那便是把仍有取著者宣說為無取般涅槃了。」"
   },
   "mn24:13.3": {
     "pi": "Diṭṭhivisuddhiñce āvuso bhagavā anupādāparinibbānaṁ paññapeyya saupādānaṁyeva samānaṁ anupādāparinibbānaṁ paññapeyya",
-    "zh": "「賢友，世尊宣說無取般涅槃——然而，正仍有取著之時，[又能]宣說無取般涅槃[嗎]？」"
+    "zh": "「賢友，世尊若把見清淨宣說為無取般涅槃，那便是把仍有取著者宣說為無取般涅槃了。」"
   },
   "mn24:13.4": {
     "pi": "Kaṅkhāvitaraṇavisuddhiñce āvuso bhagavā anupādāparinibbānaṁ paññapeyya saupādānaṁyeva samānaṁ anupādāparinibbānaṁ paññapeyya",
-    "zh": "道友，世尊宣說無取般涅槃，〔而此人〕仍是有取的，〔竟〕宣說無取般涅槃。"
+    "zh": "道友，世尊若把度疑清淨宣說為無取般涅槃，那便是把仍有取著者宣說為無取般涅槃了。"
   },
   "mn24:13.5": {
     "pi": "Maggāmaggañāṇadassanavisuddhiñce āvuso bhagavā anupādāparinibbānaṁ paññapeyya saupādānaṁyeva samānaṁ anupādāparinibbānaṁ paññapeyya",
-    "zh": "道友，世尊宣說無取般涅槃，〔而此人〕仍是有取的，〔竟〕宣說無取般涅槃。"
+    "zh": "道友，世尊若把道與非道之智見清淨宣說為無取般涅槃，那便是把仍有取著者宣說為無取般涅槃了。"
   },
   "mn24:13.6": {
     "pi": "Paṭipadāñāṇadassanavisuddhiñce āvuso bhagavā anupādāparinibbānaṁ paññapeyya saupādānaṁyeva samānaṁ anupādāparinibbānaṁ paññapeyya",
-    "zh": "道友，世尊宣說無取般涅槃，〔而此人〕仍是有取的，〔竟〕宣說無取般涅槃。"
+    "zh": "道友，世尊若把行道之智見清淨宣說為無取般涅槃，那便是把仍有取著者宣說為無取般涅槃了。"
   },
   "mn24:13.7": {
     "pi": "Ñāṇadassanavisuddhiñce āvuso bhagavā anupādāparinibbānaṁ paññapeyya saupādānaṁyeva samānaṁ anupādāparinibbānaṁ paññapeyya",
-    "zh": "道友，世尊宣說無取般涅槃，〔而此人〕仍是有取的，〔竟〕宣說無取般涅槃。"
+    "zh": "道友，世尊若把智見清淨宣說為無取般涅槃，那便是把仍有取著者宣說為無取般涅槃了。"
   },
   "mn24:13.8": {
     "pi": "Aññatra ce āvuso imehi dhammehi anupādāparinibbānaṁ abhavissa puthujjano parinibbāyeyya",
@@ -12747,7 +12747,7 @@
   },
   "mn24:14.13": {
     "pi": "iminā tvaṁ mahārāja rathavinītena sāvatthiyā sāketaṁ anuppatto antepuradvāran ti",
-    "zh": "『大王，您是乘坐這輛驛車從舍衛城抵達沙祇城的嗎？』"
+    "zh": "『大王，您是乘坐這輛驛車從舍衛城抵達沙祇城內宮門的嗎？』"
   },
   "mn24:14.14": {
     "pi": "Kathaṁ byākaramāno nu kho āvuso rājā pasenadi kosalo sammā byākaramāno byākareyyā ti",
@@ -12795,11 +12795,11 @@
   },
   "mn24:14.25": {
     "pi": "Sattamena rathavinītena sāketaṁ anuppatto antepuradvāran ti",
-    "zh": "乘第七輛驛車，抵達了沙祇多城。"
+    "zh": "乘第七輛驛車，抵達了沙祇多城的內宮門。』"
   },
   "mn24:14.26": {
     "pi": "Evaṁ byākaramāno kho āvuso rājā pasenadi kosalo sammā byākaramāno byākareyyā ti",
-    "zh": "如此，友，憍薩羅王波斯匿，居住著，（如此）回答著。"
+    "zh": "友，憍薩羅王波斯匿如此回答，才算是正確回答。"
   },
   "mn24:15.1": {
     "pi": "Evameva kho āvuso sīlavisuddhi yāvadeva cittavisuddhatthā cittavisuddhi yāvadeva diṭṭhivisuddhatthā diṭṭhivisuddhi yāvadeva kaṅkhāvitaraṇavisuddhatthā kaṅkhāvitaraṇavisuddhi yāvadeva maggāmaggañāṇadassanavisuddhatthā maggāmaggañāṇadassanavisuddhi yāvadeva paṭipadāñāṇadassanavisuddhatthā paṭipadāñāṇadassanavisuddhi yāvadeva ñāṇadassanavisuddhatthā ñāṇadassanavisuddhi yāvadeva anupādāparinibbānatthā",
@@ -13159,7 +13159,7 @@
   },
   "mn25:6.16": {
     "pi": "Yannūna mayaṁ sabbaso nivāpabhojanā paṭivirameyyāma bhayabhogā paṭiviratā araññāyatanāni ajjhogāhetvā vihareyyāmā ti",
-    "zh": "「我們應當完全戒除食餌——那危險的享樂——戒除之後，深入進入森林地帶……」"
+    "zh": "「我們應當完全戒除食餌——那危險的享樂——戒除之後，深入森林地帶而住。」"
   },
   "mn25:6.17": {
     "pi": "Te sabbaso nivāpabhojanā paṭiviramiṁsu pe",
@@ -13255,7 +13255,7 @@
   },
   "mn25:6.40": {
     "pi": "Yannūna mayaṁ catutthe migajāte ajjhupekkheyyāmā ti",
-    "zh": "（我們就放過）第四種鹿族吧。（引語結束；本段語彙殘缺，動詞未見於所提供語料）"
+    "zh": "「我們就對第四種鹿族漠然置之吧。」"
   },
   "mn25:6.41": {
     "pi": "Ajjhupekkhiṁsu kho bhikkhave nevāpiko ca nevāpikaparisā ca catutthe migajāte",
@@ -13275,19 +13275,19 @@
   },
   "mn25:7.3": {
     "pi": "nivāpoti kho bhikkhave pañcannetaṁ kāmaguṇānaṁ adhivacanaṁ",
-    "zh": "諸比丘，「誘餌」確實是諸欲樂的代稱。（t3 資料未提供，所指承接對象依 t4 kāmaguṇānaṁ推知。）"
+    "zh": "諸比丘，「誘餌」確實是五種欲樂的代稱。"
   },
   "mn25:7.4": {
     "pi": "Nevāpikoti kho bhikkhave mārassetaṁ pāpimato adhivacanaṁ",
-    "zh": "諸比丘，「誘捕者」確實是惡者（魔）的代稱。（t3 資料未提供。）"
+    "zh": "諸比丘，「誘捕者」確實是惡者魔羅的代稱。"
   },
   "mn25:7.5": {
     "pi": "Nevāpikaparisāti kho bhikkhave māraparisāyetaṁ adhivacanaṁ",
-    "zh": "諸比丘，「誘捕者的眷屬」確實是（某眾）的代稱。（t3 資料未提供，所指對象不明，無法補全。）"
+    "zh": "諸比丘，「誘捕者的眷屬」確實是魔羅的眷屬的代稱。"
   },
   "mn25:7.6": {
     "pi": "Migajātāti kho bhikkhave samaṇabrāhmaṇānametaṁ adhivacanaṁ",
-    "zh": "諸比丘，「鹿群」確實是（某眾）的代稱。（t3 資料未提供，所指對象不明，無法補全。）"
+    "zh": "諸比丘，「鹿群」確實是沙門婆羅門的代稱。"
   },
   "mn25:8.1": {
     "pi": "Tatra bhikkhave paṭhamā samaṇabrāhmaṇā amuṁ nivāpaṁ nivuttaṁ mārassa amūni ca lokāmisāni anupakhajja mucchitā bhojanāni bhuñjiṁsu",
@@ -13527,7 +13527,7 @@
   },
   "mn25:11.14": {
     "pi": "Yannūna mayaṁ sabbaso nivāpabhojanā lokāmisā paṭivirameyyāma bhayabhogā paṭiviratā araññāyatanāni ajjhogāhetvā vihareyyāmā ti",
-    "zh": "「願我們完全遠離誘餌食物與世俗欲樂，（成為）已遠離危險欲樂者，深入進入森林之所……」"
+    "zh": "「願我們完全遠離誘餌食物與世俗欲樂，（成為）已遠離危險欲樂者，深入森林之所而住。」"
   },
   "mn25:11.15": {
     "pi": "Te sabbaso nivāpabhojanā lokāmisā paṭiviramiṁsu pe",
@@ -13666,7 +13666,7 @@
   },
   "mn25:19.2": {
     "pi": "Ayaṁ vuccati bhikkhave pe pāpimato",
-    "zh": "諸比丘，此（比丘）被稱為……（略文）……邪惡者……"
+    "zh": "諸比丘，此（比丘）被稱為……（中略）……邪惡者……"
   },
   "mn25:20.1": {
     "pi": "Puna caparaṁ bhikkhave bhikkhu sabbaso nevasaññānāsaññāyatanaṁ samatikkamma saññāvedayitanirodhaṁ upasampajja viharati Paññāya cassa disvā āsavā parikkhīṇā honti",
@@ -13674,7 +13674,7 @@
   },
   "mn25:20.2": {
     "pi": "Ayaṁ vuccati bhikkhave bhikkhu andhamakāsi māraṁ apadaṁ vadhitvā māracakkhuṁ adassanaṁ gato pāpimato tiṇṇo loke visattikan ti",
-    "zh": "諸比丘，此比丘被稱為：令魔羅盲目，無跡地殺滅（魔），已去至魔之眼目所不能見之處，對惡者而言，已渡越世間。"
+    "zh": "諸比丘，此比丘被稱為：令魔羅盲目，無跡地殺滅（魔），已去至魔之眼目所不能見之處，對惡者而言，已渡越世間的愛著。"
   },
   "mn25:20.3": {
     "pi": "Idamavoca bhagavā",
@@ -13730,7 +13730,7 @@
   },
   "mn26:3.2": {
     "pi": "āyāmānanda yena pubbārāmo migāramātupāsādo tenupasaṅkamissāma divāvihārāyā ti",
-    "zh": "「來吧，阿難！我們去東園鹿母講堂。」"
+    "zh": "「來吧，阿難！我們去東園鹿母講堂，以作日間禪修。」"
   },
   "mn26:3.3": {
     "pi": "Evaṁ bhante ti kho āyasmā ānando bhagavato paccassosi",
@@ -14346,7 +14346,7 @@
   },
   "mn26:19.9": {
     "pi": "halaṁ dāni pakāsituṁ",
-    "zh": "何必（現在）揭示——（halaṁ、dāni 兩詞依所提供資料無法確定確切含義）"
+    "zh": "何必（現在）揭示——"
   },
   "mn26:19.10": {
     "pi": "Rāgadosaparetehi",
@@ -14422,11 +14422,11 @@
   },
   "mn26:20.12": {
     "pi": "Apāpuretaṁ amatassa dvāraṁ",
-    "zh": "不死之門"
+    "zh": "請開啟這不死之門！"
   },
   "mn26:20.13": {
     "pi": "Suṇantu dhammaṁ vimalenānubuddhaṁ",
-    "zh": "願（眾生）聽聞法"
+    "zh": "願（眾生）聽聞無垢者所覺悟的法"
   },
   "mn26:20.14": {
     "pi": "Sele yathā pabbatamuddhaniṭṭhito",
@@ -14446,7 +14446,7 @@
   },
   "mn26:20.18": {
     "pi": "Sokāvatiṇṇaṁ janatamapetasoko",
-    "zh": "（俯視）沉浸於憂愁之中的（眾生）"
+    "zh": "離憂者（俯視）沉浸於憂愁之中的（眾生）"
   },
   "mn26:20.19": {
     "pi": "Avekkhassu jātijarābhibhūtaṁ",
@@ -14502,7 +14502,7 @@
   },
   "mn26:21.9": {
     "pi": "Dhammaṁ paṇītaṁ manujesu brahme ti",
-    "zh": "（此乃）在人類之中殊勝之法，梵天啊。（引用結束）"
+    "zh": "（此乃）在人類之中殊勝之法，梵天啊。"
   },
   "mn26:21.10": {
     "pi": "Atha kho bhikkhave brahmā sahampati katāvakāso khomhi bhagavatā dhammadesanāyā ti maṁ abhivādetvā padakkhiṇaṁ katvā tatthevantaradhāyi",
@@ -14518,7 +14518,7 @@
   },
   "mn26:22.3": {
     "pi": "ko imaṁ dhammaṁ khippameva ājānissatī ti",
-    "zh": "「誰能迅速地（領悟）這個法？」（引用結束）"
+    "zh": "「誰能迅速地（領悟）這個法？」"
   },
   "mn26:22.4": {
     "pi": "Tassa mayhaṁ bhikkhave etadahosi",
@@ -14534,7 +14534,7 @@
   },
   "mn26:22.7": {
     "pi": "So imaṁ dhammaṁ khippameva ājānissatī ti",
-    "zh": "「他將迅速（領悟）此法。」（t4 未提供資料，動詞從缺，句義不完整）"
+    "zh": "「他將迅速領悟此法。」"
   },
   "mn26:22.8": {
     "pi": "Atha kho maṁ bhikkhave devatā upasaṅkamitvā etadavoca",
@@ -14562,7 +14562,7 @@
   },
   "mn26:22.14": {
     "pi": "Sace hi so imaṁ dhammaṁ suṇeyya khippameva ājāneyyā ti",
-    "zh": "「若他確實聽聞此法，將迅速（領悟）——」（t7 提供之詞義「良種馬」與語境不符，該 token 存疑）"
+    "zh": "「若他確實聽聞此法，將迅速領悟。」"
   },
   "mn26:23.1": {
     "pi": "Tassa mayhaṁ bhikkhave etadahosi",
@@ -14574,7 +14574,7 @@
   },
   "mn26:23.3": {
     "pi": "ko imaṁ dhammaṁ khippameva ājānissatī ti",
-    "zh": "「誰能迅速地（領悟）這法……」"
+    "zh": "「誰能迅速地領悟這法？」"
   },
   "mn26:23.4": {
     "pi": "Tassa mayhaṁ bhikkhave etadahosi",
@@ -14682,7 +14682,7 @@
   },
   "mn26:25.6": {
     "pi": "Sabbābhibhū sabbavidūhamasmi",
-    "zh": "「一切征服者，"
+    "zh": "「我是一切征服者、一切知者，"
   },
   "mn26:25.7": {
     "pi": "Sabbesu dhammesu anūpalitto",
@@ -14694,7 +14694,7 @@
   },
   "mn26:25.9": {
     "pi": "Sayaṁ abhiññāya kamuddiseyyaṁ",
-    "zh": "親自以直接智（親證）"
+    "zh": "既親自以直接智了知，我能指誰（為師）？"
   },
   "mn26:25.10": {
     "pi": "Na me ācariyo atthi",
@@ -14722,11 +14722,11 @@
   },
   "mn26:25.16": {
     "pi": "Ekomhi sammāsambuddho",
-    "zh": "正等正覺者，"
+    "zh": "我是唯一的正等正覺者，"
   },
   "mn26:25.17": {
     "pi": "sītibhūtosmi nibbuto",
-    "zh": "已寂滅（煩惱）。"
+    "zh": "我已清涼、已寂滅。"
   },
   "mn26:25.18": {
     "pi": "Dhammacakkaṁ pavattetuṁ",
@@ -14742,7 +14742,7 @@
   },
   "mn26:25.21": {
     "pi": "Āhañchaṁ amatadundubhin ti",
-    "zh": "「我將擊（法）鼓」"
+    "zh": "「我將擊響不死之鼓。」"
   },
   "mn26:25.22": {
     "pi": "Yathā kho tvaṁ āvuso paṭijānāsi arahasi anantajino ti",
@@ -14762,11 +14762,11 @@
   },
   "mn26:25.26": {
     "pi": "tasmāhamupaka jino ti",
-    "zh": "「（我是）勝者」"
+    "zh": "「因此，優婆迦，我是勝者。」"
   },
   "mn26:25.27": {
     "pi": "Evaṁ vutte bhikkhave upako ājīvako hupeyyapāvuso ti vatvā sīsaṁ okampetvā ummaggaṁ gahetvā pakkāmi",
-    "zh": "比丘們，如此（說完後），郁伽邪命外道說了這番話，搖了搖頭，走上岔路，離去了。"
+    "zh": "比丘們，如此（說完後），優婆迦邪命外道說了「或許如此吧，朋友」，搖了搖頭，走上岔路，離去了。"
   },
   "mn26:26.1": {
     "pi": "Atha khvāhaṁ bhikkhave anupubbena cārikaṁ caramāno yena bārāṇasī isipatanaṁ migadāyo yena pañcavaggiyā bhikkhū tenupasaṅkamiṁ",
@@ -14886,7 +14886,7 @@
   },
   "mn26:28.2": {
     "pi": "abhijānātha me no tumhe bhikkhave ito pubbe evarūpaṁ pabhāvitametan ti",
-    "zh": "「諸比丘，你們是否曾體驗到我在此之前有如此這般的〔言行〕？」"
+    "zh": "「諸比丘，你們是否曾聽我在此之前說過這樣的話？」"
   },
   "mn26:28.3": {
     "pi": "No hetaṁ bhante",
@@ -17333,7 +17333,7 @@
   },
   "mn2:2.2": {
     "pi": "Taṁ suṇātha sādhukaṁ manasi karotha bhāsissāmī ti",
-    "zh": "「你們聽那，（當）於心（如實）作意。」"
+    "zh": "「你們聽那，（當）於心（如實）作意，我將說。」"
   },
   "mn2:2.3": {
     "pi": "Evaṁ bhante ti kho te bhikkhū bhagavato paccassosuṁ",
@@ -17476,7 +17476,7 @@
   },
   "mn2:8.7": {
     "pi": "atha vā panassa evaṁ diṭṭhi hoti",
-    "zh": "或者，他亦有如此的見解。（t2 資料標為「消失；滅失」，與前後文意存在詮釋差異；此處傳統上有不同理解。）"
+    "zh": "或者，他亦有如此的見解。"
   },
   "mn2:8.8": {
     "pi": "yo me ayaṁ attā vado vedeyyo tatra tatra kalyāṇapāpakānaṁ kammānaṁ vipākaṁ paṭisaṁvedeti so kho pana me ayaṁ attā nicco dhuvo sassato avipariṇāmadhammo sassatisamaṁ tatheva ṭhassatī ti",
@@ -17556,7 +17556,7 @@
   },
   "mn2:11.1": {
     "pi": "So idaṁ dukkhan ti yoniso manasi karoti ayaṁ dukkhasamudayo ti yoniso manasi karoti ayaṁ dukkhanirodho ti yoniso manasi karoti ayaṁ dukkhanirodhagāminī paṭipadā ti yoniso manasi karoti",
-    "zh": "他如理作意「此〔苦〕」（t2 缺失，資料不足）；如理作意「此是苦的集起」；如理作意「此是苦的滅」；如理作意「此是導向苦滅的道跡」。"
+    "zh": "他如理作意「此是苦」；如理作意「此是苦的集起」；如理作意「此是苦的滅」；如理作意「此是導向苦滅的道跡」。"
   },
   "mn2:11.2": {
     "pi": "Tassa evaṁ yoniso manasikaroto tīṇi saṁyojanāni pahīyanti",
@@ -17673,7 +17673,7 @@
   },
   "mn2:18.2": {
     "pi": "Idha bhikkhave bhikkhu paṭisaṅkhā yoniso khamo hoti sītassa uṇhassa jighacchāya pipāsāya Ḍaṁsamakasavātātapasarīsapasamphassānaṁ duruttānaṁ durāgatānaṁ vacanapathānaṁ uppannānaṁ sārīrikānaṁ vedanānaṁ dukkhānaṁ tibbānaṁ kharānaṁ kaṭukānaṁ asātānaṁ amanāpānaṁ pāṇaharānaṁ adhivāsakajātiko hoti",
-    "zh": "在此，比丘們，比丘如理省察，〔資料不足〕，對寒冷、炎熱、飢餓、口渴、牛虻蚊蟲風烈日爬蟲之觸，以及粗魯、不悅意的言辭，對於已生起的身體上苦、劇烈、粗硬、嚴酷、不愉快、不可意、威脅生命之感受，成為能忍受者。"
+    "zh": "在此，比丘們，比丘如理省察，能忍耐寒冷、炎熱、飢餓、口渴、牛虻蚊蟲風烈日爬蟲之觸，以及粗魯、不悅意的言辭；對於已生起的身體上苦、劇烈、粗硬、嚴酷、不愉快、不可意、威脅生命之感受，成為能忍受者。"
   },
   "mn2:18.3": {
     "pi": "Yañhissa bhikkhave anadhivāsayato uppajjeyyuṁ āsavā vighātapariḷāhā adhivāsayato evaṁsa te āsavā vighātapariḷāhā na honti",
@@ -17692,7 +17692,7 @@
   },
   "mn2:19.2": {
     "pi": "Idha bhikkhave bhikkhu paṭisaṅkhā yoniso caṇḍaṁ hatthiṁ parivajjeti caṇḍaṁ assaṁ parivajjeti caṇḍaṁ goṇaṁ parivajjeti caṇḍaṁ kukkuraṁ parivajjeti ahiṁ khāṇuṁ kaṇṭakaṭṭhānaṁ sobbhaṁ papātaṁ candanikaṁ oḷigallaṁ",
-    "zh": "諸比丘，於此，比丘如理省察，迴避兇猛的象、迴避兇猛的「此」（依資料；見注）、迴避兇猛的公牛、迴避兇猛的狗、蛇、樹樁、荊棘叢、坑穴、懸崖、污水溝、糞坑。"
+    "zh": "諸比丘，於此，比丘如理省察，迴避兇猛的象、迴避兇猛的馬、迴避兇猛的公牛、迴避兇猛的狗、蛇、樹樁、荊棘叢、坑穴、懸崖、污水溝、糞坑。"
   },
   "mn2:19.3": {
     "pi": "Yathārūpe anāsane nisinnaṁ yathārūpe agocare carantaṁ yathārūpe pāpake mitte bhajantaṁ viññū sabrahmacārī pāpakesu ṭhānesu okappeyyuṁ so tañca anāsanaṁ tañca agocaraṁ te ca pāpake mitte paṭisaṅkhā yoniso parivajjeti",
@@ -17774,7 +17774,7 @@
   },
   "mn2:22.2": {
     "pi": "ayaṁ vuccati bhikkhave bhikkhu sabbāsavasaṁvarasaṁvuto viharati acchecchi taṇhaṁ vivattayi saṁyojanaṁ sammā mānābhisamayā antamakāsi dukkhassā ti",
-    "zh": "諸比丘，此人被稱為比丘——對一切漏防護自制而住，完全斷絕了渴愛，揭解了結縛，藉由徹底了知我慢而作了終結。"
+    "zh": "諸比丘，此人被稱為比丘——對一切漏防護自制而住，完全斷絕了渴愛，揭解了結縛，藉由徹底了知我慢而作了苦的終結。"
   },
   "mn2:22.3": {
     "pi": "Idamavoca bhagavā",
@@ -25894,11 +25894,11 @@
   },
   "mn3:5.4": {
     "pi": "āyasmato sāriputtassa sutvā bhikkhū dhāressantī ti",
-    "zh": "比丘們聽聞了尊者舍利弗（的話）。"
+    "zh": "比丘們聽聞了尊者舍利弗（的話），將會憶持。"
   },
   "mn3:5.5": {
     "pi": "Tena hāvuso suṇātha sādhukaṁ manasi karotha bhāsissāmī ti",
-    "zh": "「那麼，賢友，你們聽，好好地在心中作意。」"
+    "zh": "「那麼，賢友，你們聽，好好地在心中作意，我將說。」"
   },
   "mn3:5.6": {
     "pi": "Evamāvuso ti kho te bhikkhū āyasmato sāriputtassa paccassosuṁ",
@@ -25918,7 +25918,7 @@
   },
   "mn3:6.3": {
     "pi": "yesañca dhammānaṁ satthā pahānamāha te ca dhamme nappajahanti",
-    "zh": "那些導師〔所……之〕諸法，彼等且不捨斷（注：t3 於提供資料中缺失，相關動詞無從確認）"
+    "zh": "凡導師說應捨斷的那些法，他們也不捨斷；"
   },
   "mn3:6.4": {
     "pi": "bāhulikā ca honti sāthalikā okkamane pubbaṅgamā paviveke nikkhittadhurā",
@@ -25930,7 +25930,7 @@
   },
   "mn3:6.6": {
     "pi": "Satthu pavivittassa viharato sāvakā vivekaṁ nānusikkhantī ti",
-    "zh": "「導師住於獨處之時，聲聞弟子們不隨學獨處」（注：t5 nānusikkhanti 於提供資料中缺失）——"
+    "zh": "「導師住於獨處之時，聲聞弟子們不隨學獨處」——"
   },
   "mn3:6.7": {
     "pi": "iminā paṭhamena ṭhānena therā bhikkhū gārayhā bhavanti",
@@ -25938,7 +25938,7 @@
   },
   "mn3:6.8": {
     "pi": "Yesañca dhammānaṁ satthā pahānamāha te ca dhamme nappajahantī ti",
-    "zh": "「那些導師〔所……之〕諸法，彼等且不〔捨斷〕」（注：t3、t7 於提供資料中缺失）——"
+    "zh": "「凡導師說應捨斷的那些法，他們也不捨斷」——"
   },
   "mn3:6.9": {
     "pi": "iminā dutiyena ṭhānena therā bhikkhū gārayhā bhavanti",
@@ -25946,7 +25946,7 @@
   },
   "mn3:6.10": {
     "pi": "Bāhulikā ca sāthalikā okkamane pubbaṅgamā paviveke nikkhittadhurā ti",
-    "zh": "（他們）奢侈放縱且懈怠散漫，以進入（放逸）為先行，在與遠離相關之事上捨棄職責。（ca、ti 兩 token 資料不足，整段中文依其餘 token 合成）"
+    "zh": "（他們）奢侈放縱且懈怠散漫，以進入（放逸）為先行，在與遠離相關之事上捨棄職責。"
   },
   "mn3:6.11": {
     "pi": "iminā tatiyena ṭhānena therā bhikkhū gārayhā bhavanti",
@@ -25958,7 +25958,7 @@
   },
   "mn3:6.13": {
     "pi": "Tatrāvuso majjhimā bhikkhū pe",
-    "zh": "於此，道友們，中輩比丘們……（pe 為省略符號，token 資料不足，依原典慣例後續三處原因同前長老段落）"
+    "zh": "於此，道友們，中輩比丘們……（以下省略）"
   },
   "mn3:6.14": {
     "pi": "navā bhikkhū tīhi ṭhānehi gārayhā bhavanti",
@@ -25966,7 +25966,7 @@
   },
   "mn3:6.15": {
     "pi": "Satthu pavivittassa viharato sāvakā vivekaṁ nānusikkhantī ti",
-    "zh": "（當）導師已遠離而住時，聲聞弟子們（對）遠離……（t5 缺，段落不完整，無法合成完整中譯）"
+    "zh": "「導師已遠離而住時，聲聞弟子們不隨學遠離」——"
   },
   "mn3:6.16": {
     "pi": "iminā paṭhamena ṭhānena navā bhikkhū gārayhā bhavanti",
@@ -25974,7 +25974,7 @@
   },
   "mn3:6.17": {
     "pi": "Yesañca dhammānaṁ satthā pahānamāha te ca dhamme nappajahantī ti",
-    "zh": "那些（具如此性質的）法，導師……（t3 缺）；彼等那些法……（t7 缺，段落不完整，無法合成完整中譯）"
+    "zh": "「凡導師說應捨斷的那些法，他們也不捨斷」——"
   },
   "mn3:6.18": {
     "pi": "iminā dutiyena ṭhānena navā bhikkhū gārayhā bhavanti",
@@ -25982,7 +25982,7 @@
   },
   "mn3:6.19": {
     "pi": "Bāhulikā ca honti sāthalikā okkamane pubbaṅgamā paviveke nikkhittadhurā ti",
-    "zh": "他們是奢侈放縱者、懈怠散漫者，以進入（放逸）為先行，在與遠離相關之事上捨棄職責。（ca、ti 兩 token 資料不足，整段中文依其餘 token 合成）"
+    "zh": "他們是奢侈放縱者、懈怠散漫者，以進入（放逸）為先行，在與遠離相關之事上捨棄職責。"
   },
   "mn3:6.20": {
     "pi": "iminā tatiyena ṭhānena navā bhikkhū gārayhā bhavanti",
@@ -26006,7 +26006,7 @@
   },
   "mn3:7.3": {
     "pi": "yesañca dhammānaṁ satthā pahānamāha te ca dhamme pajahanti",
-    "zh": "凡導師（t3 缺，完整語意無法還原）之諸法——他們且捨棄那些法。"
+    "zh": "凡導師說應捨斷的那些法，他們都捨斷；"
   },
   "mn3:7.4": {
     "pi": "na ca bāhulikā honti na sāthalikā okkamane nikkhittadhurā paviveke pubbaṅgamā",
@@ -26018,7 +26018,7 @@
   },
   "mn3:7.6": {
     "pi": "Satthu pavivittassa viharato sāvakā vivekamanusikkhantī ti",
-    "zh": "「住於獨居的導師之聲聞弟子們」——（引文，作第一讚嘆理由之標題）"
+    "zh": "「導師住於獨居時，聲聞弟子們隨學遠離」——"
   },
   "mn3:7.7": {
     "pi": "iminā paṭhamena ṭhānena therā bhikkhū pāsaṁsā bhavanti",
@@ -26026,7 +26026,7 @@
   },
   "mn3:7.8": {
     "pi": "Yesañca dhammānaṁ satthā pahānamāha te ca dhamme pajahantī ti",
-    "zh": "凡是那些導師所[指示的]諸法，他們亦捨斷那些法。"
+    "zh": "「凡導師說應捨斷的那些法，他們都捨斷」——"
   },
   "mn3:7.9": {
     "pi": "iminā dutiyena ṭhānena therā bhikkhū pāsaṁsā bhavanti",
@@ -26054,7 +26054,7 @@
   },
   "mn3:7.15": {
     "pi": "Satthu pavivittassa viharato sāvakā vivekamanusikkhantī ti",
-    "zh": "導師安住於遠離時，聲聞弟子們……"
+    "zh": "「導師安住於遠離時，聲聞弟子們隨學遠離」——"
   },
   "mn3:7.16": {
     "pi": "iminā paṭhamena ṭhānena navā bhikkhū pāsaṁsā bhavanti",
@@ -26062,7 +26062,7 @@
   },
   "mn3:7.17": {
     "pi": "Yesañca dhammānaṁ satthā pahānamāha te ca dhamme pajahantī ti",
-    "zh": "凡是那些導師所[指示的]諸法，他們亦捨斷那些法。"
+    "zh": "「凡導師說應捨斷的那些法，他們都捨斷」——"
   },
   "mn3:7.18": {
     "pi": "iminā dutiyena ṭhānena navā bhikkhū pāsaṁsā bhavanti",
@@ -26118,7 +26118,7 @@
   },
   "mn3:9-15.3": {
     "pi": "issā ca pāpikā maccherañca pāpakaṁ",
-    "zh": "issā（資料不足）是惡的，慳吝也是惡的，"
+    "zh": "嫉妒是惡的，慳吝也是惡的，"
   },
   "mn3:9-15.4": {
     "pi": "māyā ca pāpikā sāṭheyyañca pāpakaṁ",
@@ -26290,7 +26290,7 @@
   },
   "mn40:6.2": {
     "pi": "ehi tvaṁ bhadramukha saṅghāṭiko hohi saṅghāṭikassa te sato saṅghāṭidhāraṇamattena abhijjhālussa abhijjhā pahīyissati byāpannacittassa byāpādo pahīyissati kodhanassa kodho pahīyissati upanāhissa upanāho pahīyissati makkhissa makkho pahīyissati paḷāsissa paḷāso pahīyissati issukissa issā pahīyissati maccharissa macchariyaṁ pahīyissati saṭhassa sāṭheyyaṁ pahīyissati māyāvissa māyā pahīyissati pāpicchassa pāpikā icchā pahīyissati micchādiṭṭhikassa micchādiṭṭhi pahīyissatī ti",
-    "zh": "『來吧，善士，你就做一個身著袈裟之人吧！當你成為身著袈裟之人，僅憑身著袈裟，你的貪求將被捨斷，你的瞋恚將被捨斷，你的憤怒將被捨斷……你的惡欲將被捨斷，你的邪見將被捨斷。』"
+    "zh": "『來吧，善士，你就做一個身著袈裟之人吧！當你成為身著袈裟之人，僅憑身著袈裟，你的貪求將被捨斷，你的瞋恚將被捨斷，你的憤怒將被捨斷，你的怨恨將被捨斷，你的謾毀將被捨斷，你的爭競將被捨斷，你的嫉妒將被捨斷，你的慳吝將被捨斷，你的詐偽將被捨斷，你的虛誑將被捨斷，你的惡欲將被捨斷，你的邪見將被捨斷。』"
   },
   "mn40:6.3": {
     "pi": "Yasmā ca kho ahaṁ bhikkhave saṅghāṭikampi idhekaccaṁ passāmi abhijjhāluṁ byāpannacittaṁ kodhanaṁ upanāhiṁ makkhiṁ paḷāsiṁ issukiṁ macchariṁ saṭhaṁ māyāviṁ pāpicchaṁ micchādiṭṭhikaṁ tasmā na saṅghāṭikassa saṅghāṭidhāraṇamattena sāmaññaṁ vadāmi",
@@ -27655,7 +27655,7 @@
   },
   "mn4:13.4": {
     "pi": "anattukkaṁsako aparavambhīhamasmi",
-    "zh": "〔我〕不自我讚揚。"
+    "zh": "〔我〕不自我讚揚，也不輕蔑他人。"
   },
   "mn4:13.5": {
     "pi": "Ye hi vo ariyā anattukkaṁsakā aparavambhī araññavanapatthāni pantāni senāsanāni paṭisevanti tesamahaṁ aññataro ti",
@@ -27821,7 +27821,7 @@
   },
   "mn4:20.4": {
     "pi": "tathārūpāsu rattīsu yāni tāni ārāmacetiyāni vanacetiyāni rukkhacetiyāni bhiṁsanakāni salomahaṁsāni tathārūpesu senāsanesu vihareyyaṁ appeva nāmāhaṁ bhayabheravaṁ passeyyan ti",
-    "zh": "在那樣的夜晚，在那些令人恐懼、毛骨悚然的園林祠堂、森林祠堂、樹木祠堂等住所中居住；或許我確實（能面對）那恐懼與驚怖。」"
+    "zh": "在那樣的夜晚，在那些令人恐懼、毛骨悚然的園林祠堂、森林祠堂、樹木祠堂等住所中居住；或許我能見到那恐懼與驚怖。」"
   },
   "mn4:20.5": {
     "pi": "So kho ahaṁ brāhmaṇa aparena samayena yā tā rattiyo abhiññātā abhilakkhitā",
@@ -27837,7 +27837,7 @@
   },
   "mn4:20.8": {
     "pi": "Tattha ca me brāhmaṇa viharato mago vā āgacchati moro vā kaṭṭhaṁ pāteti vāto vā paṇṇakasaṭaṁ ereti",
-    "zh": "婆羅門，在那裡，當我居住時，或有鹿走來，或有孔雀使（某物）落下，或有風攪動一堆落葉。"
+    "zh": "婆羅門，在那裡，當我居住時，或有鹿走來，或有孔雀使枯枝落下，或有風攪動一堆落葉。"
   },
   "mn4:20.9": {
     "pi": "tassa mayhaṁ brāhmaṇa etadahosi",
@@ -27857,7 +27857,7 @@
   },
   "mn4:20.13": {
     "pi": "Yannūnāhaṁ yathābhūtaṁ yathābhūtassa me taṁ bhayabheravaṁ āgacchati tathābhūtaṁ tathābhūtova taṁ bhayabheravaṁ paṭivineyyan ti",
-    "zh": "「我何不如實地——當那令人恐懼怖畏之物如實到來時——就以那樣本然的（姿態），面對那令人恐懼怖畏之物。」"
+    "zh": "「我何不這樣——當那令人恐懼怖畏之物到來時，我正處於什麼姿態，就在那同樣的姿態中，消除那令人恐懼怖畏之物。」"
   },
   "mn4:20.14": {
     "pi": "Tassa mayhaṁ brāhmaṇa caṅkamantassa taṁ bhayabheravaṁ āgacchati",
@@ -27917,7 +27917,7 @@
   },
   "mn4:22-26.1": {
     "pi": "Āraddhaṁ kho pana me brāhmaṇa vīriyaṁ ahosi asallīnaṁ upaṭṭhitā sati asammuṭṭhā passaddho kāyo asāraddho samāhitaṁ cittaṁ ekaggaṁ",
-    "zh": "婆羅門，然而確實，我的精進已發起、不懈怠；於存在之際，已現前、無混亂；已寂靜、不激動；莊嚴的心已集中、一境。"
+    "zh": "婆羅門，然而確實，我的精進已發起、不懈怠；念已現前、無混亂；身已寂靜、不激動；心已得定、一境。"
   },
   "mn4:22-26.2": {
     "pi": "So kho ahaṁ brāhmaṇa vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṁ savicāraṁ vivekajaṁ pītisukhaṁ paṭhamaṁ jhānaṁ upasampajja vihāsiṁ",
@@ -27941,7 +27941,7 @@
   },
   "mn4:27.2": {
     "pi": "seyyathidaṁ ekampi jātiṁ dvepi jātiyo tissopi jātiyo catassopi jātiyo pañcapi jātiyo dasapi jātiyo vīsampi jātiyo tiṁsampi jātiyo cattālīsampi jātiyo paññāsampi jātiyo jātisatampi jātisahassampi jātisatasahassampi anekepi saṁvaṭṭakappe anekepi vivaṭṭakappe anekepi saṁvaṭṭavivaṭṭakappe amutrāsiṁ evaṁnāmo evaṅgotto evaṁvaṇṇo evamāhāro evaṁsukhadukkhappaṭisaṁvedī evamāyupariyanto so tato cuto amutra udapādiṁ tatrāpāsiṁ evaṁnāmo evaṅgotto evaṁvaṇṇo evamāhāro evaṁsukhadukkhappaṭisaṁvedī evamāyupariyanto so tato cuto idhūpapanno ti Iti sākāraṁ sauddesaṁ anekavihitaṁ pubbenivāsaṁ anussarāmi",
-    "zh": "即：一生、兩生、三生、四生、五生、十生、二十生、三十生、四十生、[資料不足]生、百生、千生、十萬生，許多壞劫、許多成劫、許多成壞劫——「在彼處我曾是，如是名、如是族、如是形色、如是飲食、如是感受苦樂、如是壽量，彼從彼處死去，生於他處；在那裡我曾是，如是名……彼從彼處死去，生於此處。」如是，連同相狀，詳細地，我憶念種種宿住。"
+    "zh": "即：一生、兩生、三生、四生、五生、十生、二十生、三十生、四十生、五十生、百生、千生、十萬生，許多壞劫、許多成劫、許多成壞劫——「在彼處我曾是，如是名、如是族、如是形色、如是飲食、如是感受苦樂、如是壽量，彼從彼處死去，生於他處；在那裡我也曾是，如是名、如是族、如是形色、如是飲食、如是感受苦樂、如是壽量，彼從彼處死去，生於此處。」如是，連同相狀，詳細地，我憶念種種宿住。"
   },
   "mn4:28.1": {
     "pi": "Ayaṁ kho me brāhmaṇa rattiyā paṭhame yāme paṭhamā vijjā adhigatā",
@@ -27957,7 +27957,7 @@
   },
   "mn4:29.2": {
     "pi": "So dibbena cakkhunā visuddhena atikkantamānusakena satte passāmi cavamāne upapajjamāne hīne paṇīte suvaṇṇe dubbaṇṇe sugate duggate yathākammūpage satte pajānāmi ime vata bhonto sattā kāyaduccaritena samannāgatā vacīduccaritena samannāgatā manoduccaritena samannāgatā ariyānaṁ upavādakā micchādiṭṭhikā micchādiṭṭhikammasamādānā te kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapannā Ime vā pana bhonto sattā kāyasucaritena samannāgatā vacīsucaritena samannāgatā manosucaritena samannāgatā ariyānaṁ anupavādakā sammādiṭṭhikā sammādiṭṭhikammasamādānā te kāyassa bhedā paraṁ maraṇā sugatiṁ saggaṁ lokaṁ upapannā ti Iti dibbena cakkhunā visuddhena atikkantamānusakena satte passāmi cavamāne upapajjamāne hīne paṇīte suvaṇṇe dubbaṇṇe sugate duggate yathākammūpage satte pajānāmi",
-    "zh": "以清淨、超越人類的天眼，我見眾生死去、受生，或低劣或殊勝，或形色美醜，或善趣或惡趣，隨業而往；我了知：「啊，這些諸位，這些眾生具足身惡行、語惡行、意惡行，誹謗聖者，持邪見，行邪見業，彼等身壞命終後，投生於[資料不足]、惡趣、墮處、地獄。或者，這些眾生具足身善行、語善行、意善行，不誹謗聖者，持正見，行正見業，彼等身壞命終後，投生於善趣、天界。」如是以清淨、超越人類的天眼，我見眾生死去、受生，或低劣或殊勝，或善趣或惡趣，隨業而往，了然知見。"
+    "zh": "以清淨、超越人類的天眼，我見眾生死去、受生，或低劣或殊勝，或形色美醜，或善趣或惡趣，隨業而往；我了知：「啊，這些諸位，這些眾生具足身惡行、語惡行、意惡行，誹謗聖者，持邪見，行邪見業，彼等身壞命終後，投生於苦界、惡趣、墮處、地獄。或者，這些眾生具足身善行、語善行、意善行，不誹謗聖者，持正見，行正見業，彼等身壞命終後，投生於善趣、天界。」如是以清淨、超越人類的天眼，我見眾生死去、受生，或低劣或殊勝，或形色美醜，或善趣或惡趣，隨業而往，了然知見。"
   },
   "mn4:30.1": {
     "pi": "Ayaṁ kho me brāhmaṇa rattiyā majjhime yāme dutiyā vijjā adhigatā",
@@ -27973,7 +27973,7 @@
   },
   "mn4:31.2": {
     "pi": "So idaṁ dukkhan ti yathābhūtaṁ abbhaññāsiṁ ayaṁ dukkhasamudayo ti yathābhūtaṁ abbhaññāsiṁ ayaṁ dukkhanirodho ti yathābhūtaṁ abbhaññāsiṁ ayaṁ dukkhanirodhagāminī paṭipadā ti yathābhūtaṁ abbhaññāsiṁ",
-    "zh": "他如實了知「此是苦」（t2 缺）；如實了知「此是苦集」；如實了知「此是苦滅」；如實了知「此是導向苦滅之道」。"
+    "zh": "他如實了知「此是苦」；如實了知「此是苦集」；如實了知「此是苦滅」；如實了知「此是導向苦滅之道」。"
   },
   "mn4:31.3": {
     "pi": "Ime āsavā ti yathābhūtaṁ abbhaññāsiṁ ayaṁ āsavasamudayo ti yathābhūtaṁ abbhaññāsiṁ ayaṁ āsavanirodho ti yathābhūtaṁ abbhaññāsiṁ ayaṁ āsavanirodhagāminī paṭipadā ti yathābhūtaṁ abbhaññāsiṁ",
@@ -27989,7 +27989,7 @@
   },
   "mn4:32.3": {
     "pi": "Khīṇā jāti vusitaṁ brahmacariyaṁ kataṁ karaṇīyaṁ nāparaṁ itthattāyā ti abbhaññāsiṁ",
-    "zh": "他如實了知：「生已盡，梵行已修，應作已作，不更[後有]（t7 缺）。」"
+    "zh": "他如實了知：「生已盡，梵行已修，應作已作，不更受後有。」"
   },
   "mn4:33.1": {
     "pi": "Ayaṁ kho me brāhmaṇa rattiyā pacchime yāme tatiyā vijjā adhigatā",
@@ -28165,7 +28165,7 @@
   },
   "mn5:5.4": {
     "pi": "Tamenaṁ sāmikā paribhuñjeyyuñceva pariyodapeyyuñca na ca naṁ rajāpathe nikkhipeyyuṁ",
-    "zh": "主人們會淨化那個（銅缽），而不會將它棄置於塵路上。"
+    "zh": "主人們會使用並淨化那個（銅缽），而不會將它棄置於塵路上。"
   },
   "mn5:5.5": {
     "pi": "Evañhi sā āvuso kaṁsapāti aparena samayena parisuddhatarā assa pariyodātā ti",
@@ -28229,7 +28229,7 @@
   },
   "mn5:7.4": {
     "pi": "Tamenaṁ sāmikā paribhuñjeyyuñceva pariyodapeyyuñca na ca naṁ rajāpathe nikkhipeyyuṁ",
-    "zh": "主人們清洗那缽，而不將它丟棄在塵埃之處。"
+    "zh": "主人們使用並清洗那缽，而不將它丟棄在塵埃之處。"
   },
   "mn5:7.5": {
     "pi": "Evañhi sā āvuso kaṁsapāti aparena samayena parisuddhatarā assa pariyodātā ti",
@@ -28261,11 +28261,11 @@
   },
   "mn5:9.2": {
     "pi": "Kissa nu kho etaṁ āvuso adhivacanaṁ yadidaṁ aṅgaṇan ti",
-    "zh": "賢友，「即是……」這究竟是何者的名稱？"
+    "zh": "賢友，所謂「垢」，這究竟是何者的名稱？"
   },
   "mn5:9.3": {
     "pi": "Pāpakānaṁ kho etaṁ āvuso akusalānaṁ icchāvacarānaṁ adhivacanaṁ yadidaṁ aṅgaṇan ti",
-    "zh": "賢友，確實，「即是……」這個名稱，是針對惡的、不善的、屬欲界範疇的（事物）的稱謂。"
+    "zh": "賢友，確實，所謂「垢」，是針對惡的、不善的、屬欲界範疇的（事物）的稱謂。"
   },
   "mn5:10.1": {
     "pi": "Ṭhānaṁ kho panetaṁ āvuso vijjati yaṁ idhekaccassa bhikkhuno evaṁ icchā uppajjeyya",
@@ -28285,7 +28285,7 @@
   },
   "mn5:10.5": {
     "pi": "Jānanti maṁ bhikkhū āpattiṁ āpanno ti",
-    "zh": "「諸比丘知道我犯了過罪。」（引述語）"
+    "zh": "「諸比丘知道我犯了過罪。」"
   },
   "mn5:10.6": {
     "pi": "iti so kupito hoti appatīto",
@@ -28313,7 +28313,7 @@
   },
   "mn5:11.4": {
     "pi": "Saṅghamajjhe maṁ bhikkhū codenti no anuraho ti",
-    "zh": "「諸比丘在僧伽中責問我，而非私下地。」（引述語）"
+    "zh": "「諸比丘在僧伽中責問我，而非私下地。」"
   },
   "mn5:11.5": {
     "pi": "iti so kupito hoti appatīto",
@@ -28417,7 +28417,7 @@
   },
   "mn5:15.2": {
     "pi": "aho vata ahameva labheyyaṁ bhattagge aggāsanaṁ aggodakaṁ aggapiṇḍaṁ na añño bhikkhu labheyya bhattagge aggāsanaṁ aggodakaṁ aggapiṇḍan ti",
-    "zh": "「啊！但願唯有我得到齋堂的上座、上等水、上等食物，而其他比丘不得齋堂的上座、上等水。」"
+    "zh": "「啊！但願唯有我得到齋堂的上座、上等水、上等食物，而其他比丘不得齋堂的上座、上等水、上等食物。」"
   },
   "mn5:15.3": {
     "pi": "Ṭhānaṁ kho panetaṁ āvuso vijjati yaṁ añño bhikkhu labheyya bhattagge aggāsanaṁ aggodakaṁ aggapiṇḍaṁ na so bhikkhu labheyya bhattagge aggāsanaṁ aggodakaṁ aggapiṇḍaṁ",
@@ -28425,7 +28425,7 @@
   },
   "mn5:15.4": {
     "pi": "Añño bhikkhu labhati bhattagge aggāsanaṁ aggodakaṁ aggapiṇḍaṁ nāhaṁ labhāmi bhattagge aggāsanaṁ aggodakaṁ aggapiṇḍan ti",
-    "zh": "「另一位比丘得到齋堂的上座、上等水、上等食物，而我未得齋堂的上座、上等水。」"
+    "zh": "「另一位比丘得到齋堂的上座、上等水、上等食物，而我未得齋堂的上座、上等水、上等食物。」"
   },
   "mn5:15.5": {
     "pi": "iti so kupito hoti appatīto",
@@ -28537,7 +28537,7 @@
   },
   "mn5:21.2": {
     "pi": "aho vata mameva bhikkhū sakkareyyuṁ garuṁ kareyyuṁ māneyyuṁ pūjeyyuṁ na aññaṁ bhikkhuṁ bhikkhū sakkareyyuṁ garuṁ kareyyuṁ māneyyuṁ pūjeyyun ti",
-    "zh": "「願比丘們唯恭敬我、以我為重、禮敬我、供養我，而不（如此）恭敬其他比丘、以（其）為重、禮敬（之）。」"
+    "zh": "「願比丘們唯恭敬我、以我為重、禮敬我、供養我，而不（如此）恭敬其他比丘、以（其）為重、禮敬（之）、供養（之）。」"
   },
   "mn5:21.3": {
     "pi": "Ṭhānaṁ kho panetaṁ āvuso vijjati yaṁ aññaṁ bhikkhuṁ bhikkhū sakkareyyuṁ garuṁ kareyyuṁ māneyyuṁ pūjeyyuṁ na taṁ bhikkhuṁ bhikkhū sakkareyyuṁ garuṁ kareyyuṁ māneyyuṁ pūjeyyuṁ",
@@ -28565,7 +28565,7 @@
   },
   "mn5:22-24.2": {
     "pi": "aho vata mameva bhikkhuniyo pe",
-    "zh": "「日！修持行儀者！唯我……比丘尼眾……（下略）」"
+    "zh": "「啊！但願比丘尼眾唯獨對我……（下略）」"
   },
   "mn5:22-24.3": {
     "pi": "upāsakā pe",
@@ -28573,7 +28573,7 @@
   },
   "mn5:22-24.4": {
     "pi": "upāsikā sakkareyyuṁ garuṁ kareyyuṁ māneyyuṁ pūjeyyuṁ na aññaṁ bhikkhuṁ upāsikā sakkareyyuṁ garuṁ kareyyuṁ māneyyuṁ pūjeyyun ti",
-    "zh": "「（願）優婆夷們尊敬（我）、視（我）為重、尊重（我）、供養（我），（而）不（願）優婆夷們尊敬另一位比丘、視他為重、尊重他。」"
+    "zh": "「（願）優婆夷們尊敬（我）、視（我）為重、尊重（我）、供養（我），（而）不（願）優婆夷們尊敬另一位比丘、視他為重、尊重他、供養他。」"
   },
   "mn5:22-24.5": {
     "pi": "Ṭhānaṁ kho panetaṁ āvuso vijjati yaṁ aññaṁ bhikkhuṁ upāsikā sakkareyyuṁ garuṁ kareyyuṁ māneyyuṁ pūjeyyuṁ na taṁ bhikkhuṁ upāsikā sakkareyyuṁ garuṁ kareyyuṁ māneyyuṁ pūjeyyuṁ",
@@ -28601,7 +28601,7 @@
   },
   "mn5:25.2": {
     "pi": "aho vata ahameva lābhī assaṁ paṇītānaṁ cīvarānaṁ na añño bhikkhu lābhī assa paṇītānaṁ cīvarānan ti",
-    "zh": "「日！修持行儀者！唯我才是這些勝妙袈裟的獲得者，其他比丘不（是）這些勝妙（袈裟）的獲得者。」"
+    "zh": "「啊！但願唯有我是這些勝妙袈裟的獲得者，其他比丘不是這些勝妙袈裟的獲得者。」"
   },
   "mn5:25.3": {
     "pi": "Ṭhānaṁ kho panetaṁ āvuso vijjati yaṁ añño bhikkhu lābhī assa paṇītānaṁ cīvarānaṁ na so bhikkhu lābhī assa paṇītānaṁ cīvarānaṁ",
@@ -28880,7 +28880,7 @@
   },
   "mn6:4.1": {
     "pi": "Ākaṅkheyya ce bhikkhave bhikkhu lābhī assaṁ cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhārānan ti sīlesvevassa paripūrakārī ajjhattaṁ cetosamathamanuyutto anirākatajjhāno vipassanāya samannāgato brūhetā suññāgārānaṁ",
-    "zh": "「比丘們，若比丘希望能（有所）獲得……彼應於戒中圓滿實踐，致力於內心的止，不廢棄禪修，具足觀，修習空閑處。」"
+    "zh": "「比丘們，若比丘希望：『願我能獲得衣、缽食、住所、病緣醫藥資具』，彼應於戒中圓滿實踐，致力於內心的止，不廢棄禪修，具足觀，修習空閑處。」"
   },
   "mn6:5.1": {
     "pi": "Ākaṅkheyya ce bhikkhave bhikkhu yesāhaṁ cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhāraṁ paribhuñjāmi tesaṁ te kārā mahapphalā assu mahānisaṁsā ti sīlesvevassa paripūrakārī ajjhattaṁ cetosamathamanuyutto anirākatajjhāno vipassanāya samannāgato brūhetā suññāgārānaṁ",
@@ -29008,7 +29008,7 @@
   },
   "mn6:18.1": {
     "pi": "Ākaṅkheyya ce bhikkhave bhikkhu dibbena cakkhunā visuddhena atikkantamānusakena satte passeyyaṁ cavamāne upapajjamāne hīne paṇīte suvaṇṇe dubbaṇṇe sugate duggate yathākammūpage satte pajāneyyaṁ ime vata bhonto sattā kāyaduccaritena samannāgatā vacīduccaritena samannāgatā manoduccaritena samannāgatā ariyānaṁ upavādakā micchādiṭṭhikā micchādiṭṭhikammasamādānā te kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapannā ime vā pana bhonto sattā kāyasucaritena samannāgatā vacīsucaritena samannāgatā manosucaritena samannāgatā ariyānaṁ anupavādakā sammādiṭṭhikā sammādiṭṭhikammasamādānā te kāyassa bhedā paraṁ maraṇā sugatiṁ saggaṁ lokaṁ upapannāti iti dibbena cakkhunā visuddhena atikkantamānusakena satte passeyyaṁ cavamāne upapajjamāne hīne paṇīte suvaṇṇe dubbaṇṇe sugate duggate yathākammūpage satte pajāneyyan ti",
-    "zh": "諸比丘，若比丘願望：「願我以清淨、超越人類的天眼，見眾生死去與再生——卑下的、殊勝的、外貌美好的、醜陋的、善趣的、惡趣的——願我了知依業趣行的眾生：『哦，這些尊者眾生，具足身惡行、語惡行、意惡行，誹謗聖者，持邪見，執取邪見業行；彼等身壞命終後投生於惡趣、墮落處、地獄。而這些尊者眾生，具足身善行、語善行、意善行，不誹謗聖者，持正見，執取正見業行；彼等身壞命終後投生於善趣、天界。』」——以清淨、超越人類的天眼見眾生死去與再生……。"
+    "zh": "諸比丘，若比丘願望：「願我以清淨、超越人類的天眼，見眾生死去與再生——卑下的、殊勝的、外貌美好的、醜陋的、善趣的、惡趣的——願我了知依業趣行的眾生：『哦，這些尊者眾生，具足身惡行、語惡行、意惡行，誹謗聖者，持邪見，執取邪見業行；彼等身壞命終後投生於苦界、惡趣、墮落處、地獄。而這些尊者眾生，具足身善行、語善行、意善行，不誹謗聖者，持正見，執取正見業行；彼等身壞命終後投生於善趣、天界。』如是，願我以清淨、超越人類的天眼，見眾生死去與再生——卑下的、殊勝的、外貌美好的、醜陋的、善趣的、惡趣的——了知依業趣行的眾生。」"
   },
   "mn6:18.2": {
     "pi": "sīlesvevassa paripūrakārī ajjhattaṁ cetosamathamanuyutto anirākatajjhāno vipassanāya samannāgato brūhetā suññāgārānaṁ",
@@ -29072,7 +29072,7 @@
   },
   "mn7:2.2": {
     "pi": "tamenaṁ rajako yasmiṁ yasmiṁ raṅgajāte upasaṁhareyya yadi nīlakāya yadi pītakāya yadi lohitakāya yadi mañjiṭṭhakāya durattavaṇṇamevassa aparisuddhavaṇṇamevassa",
-    "zh": "染師將那布施於任何染料中——無論藍色、黃色、紅色，還是茜紅色——"
+    "zh": "染師將那布施於任何染料中——無論藍色、黃色、紅色，還是茜紅色——它都會染得不好、色澤不淨。"
   },
   "mn7:2.3": {
     "pi": "Taṁ kissa hetu",
@@ -29092,7 +29092,7 @@
   },
   "mn7:2.7": {
     "pi": "tamenaṁ rajako yasmiṁ yasmiṁ raṅgajāte upasaṁhareyya yadi nīlakāya yadi pītakāya yadi lohitakāya yadi mañjiṭṭhakāya surattavaṇṇamevassa parisuddhavaṇṇamevassa",
-    "zh": "畫師若將那塊布施以各色染料——藍色、黃色、紅色或絳紅色——"
+    "zh": "畫師若將那塊布施以各色染料——藍色、黃色、紅色或絳紅色——它都會染得良好、色澤清淨。"
   },
   "mn7:2.8": {
     "pi": "Taṁ kissa hetu",
@@ -29160,11 +29160,11 @@
   },
   "mn7:4.12": {
     "pi": "issā cittassa upakkileso ti",
-    "zh": "「〔issā，資料不足〕，是心的隨煩惱。」"
+    "zh": "「嫉妒，是心的隨煩惱。」"
   },
   "mn7:4.13": {
     "pi": "iti viditvā issaṁ cittassa upakkilesaṁ pajahati",
-    "zh": "如此了知，（他）捨斷〔issa，字義資料不足〕——心的隨煩惱。"
+    "zh": "如此了知，（他）捨斷嫉妒——心的隨煩惱。"
   },
   "mn7:4.14": {
     "pi": "macchariyaṁ cittassa upakkileso ti",
@@ -29192,11 +29192,11 @@
   },
   "mn7:4.20": {
     "pi": "thambho cittassa upakkileso ti",
-    "zh": "固執（字面：柱）是心的隨煩惱。"
+    "zh": "固執是心的隨煩惱。"
   },
   "mn7:4.21": {
     "pi": "iti viditvā thambhaṁ cittassa upakkilesaṁ pajahati",
-    "zh": "如此了知，（他）捨斷固執（字面：柱）——心的隨煩惱。"
+    "zh": "如此了知，（他）捨斷固執——心的隨煩惱。"
   },
   "mn7:4.22": {
     "pi": "sārambho cittassa upakkileso ti",
@@ -29212,7 +29212,7 @@
   },
   "mn7:4.25": {
     "pi": "iti viditvā mānaṁ cittassa upakkilesaṁ pajahati",
-    "zh": "如是了知（mānaṁ，t2 資料不足）是心的隨煩惱，便捨斷它。"
+    "zh": "如是了知慢是心的隨煩惱，便捨斷它。"
   },
   "mn7:4.26": {
     "pi": "atimāno cittassa upakkileso ti",
@@ -29284,11 +29284,11 @@
   },
   "mn7:5.12": {
     "pi": "issā cittassa upakkileso ti",
-    "zh": "「〔issā（資料不足：lemma issa，詞義欄未提供）〕是心的染污。」"
+    "zh": "「嫉妒是心的染污。」"
   },
   "mn7:5.13": {
     "pi": "iti viditvā issā cittassa upakkileso pahīno hoti",
-    "zh": "如是了知，〔issā（資料不足）〕這一心的染污即得捨棄。"
+    "zh": "如是了知，嫉妒這一心的染污即得捨棄。"
   },
   "mn7:5.14": {
     "pi": "macchariyaṁ cittassa upakkileso ti",
@@ -29316,11 +29316,11 @@
   },
   "mn7:5.20": {
     "pi": "thambho cittassa upakkileso ti",
-    "zh": "「〔thambho（依提供詞義：柱；於此心理染污語境之引申義資料未提供）〕是心的染污。」"
+    "zh": "「固執是心的染污。」"
   },
   "mn7:5.21": {
     "pi": "iti viditvā thambho cittassa upakkileso pahīno hoti",
-    "zh": "如是了知，〔thambho（柱；心理染污義資料未提供）〕這一心的染污即得捨棄。"
+    "zh": "如是了知，固執這一心的染污即得捨棄。"
   },
   "mn7:5.22": {
     "pi": "sārambho cittassa upakkileso ti",
@@ -29376,7 +29376,7 @@
   },
   "mn7:6.2": {
     "pi": "svākkhāto bhagavatā dhammo sandiṭṭhiko akāliko ehipassiko opaneyyiko paccattaṁ veditabbo viññūhī ti",
-    "zh": "「世尊所善說之法，是當下可見的、即時的、可來見的、導向的，各自應親知的。」"
+    "zh": "「世尊所善說之法，是當下可見的、即時的、可來見的、導向的，智者各自應親知的。」"
   },
   "mn7:7.1": {
     "pi": "saṅghe aveccappasādena samannāgato hoti",
@@ -29388,11 +29388,11 @@
   },
   "mn7:8.1": {
     "pi": "Yathodhi kho panassa cattaṁ hoti vantaṁ muttaṁ pahīnaṁ paṭinissaṭṭhaṁ so buddhe aveccappasādena samannāgatomhī ti labhati atthavedaṁ labhati dhammavedaṁ labhati dhammūpasaṁhitaṁ pāmojjaṁ",
-    "zh": "就其所達程度，確實……被捨棄、飄散、被釋放、被遠離、被放棄——他對佛以如實正信……他獲得義的喜悅，獲得法的喜悅，獲得與法相應的喜悅。"
+    "zh": "就其所達程度，（那些染污）確實已被他捨棄、吐出、釋放、遠離、放棄；他（心想）「我對佛具足如實正信」，獲得義的喜悅，獲得法的喜悅，獲得與法相應的喜悅。"
   },
   "mn7:8.2": {
     "pi": "Pamuditassa pīti jāyati pītimanassa kāyo passambhati passaddhakāyo sukhaṁ vedeti sukhino cittaṁ samādhiyati",
-    "zh": "已喜悅者生起喜；心喜者……平息；身已平息者感受樂；得樂者心得定。"
+    "zh": "已喜悅者生起喜；心喜者身平息；身已平息者感受樂；得樂者心得定。"
   },
   "mn7:9.1": {
     "pi": "dhamme pe",
@@ -29400,7 +29400,7 @@
   },
   "mn7:10.1": {
     "pi": "saṅghe aveccappasādena samannāgatomhī ti labhati atthavedaṁ labhati dhammavedaṁ labhati dhammūpasaṁhitaṁ pāmojjaṁ",
-    "zh": "對僧伽以如實正信……獲得義的喜悅，獲得法的喜悅，獲得與法相應的喜悅。"
+    "zh": "（他心想）「我對僧伽具足如實正信」，獲得義的喜悅，獲得法的喜悅，獲得與法相應的喜悅。"
   },
   "mn7:10.2": {
     "pi": "pamuditassa pīti jāyati pītimanassa kāyo passambhati passaddhakāyo sukhaṁ vedeti sukhino cittaṁ samādhiyati",
@@ -29408,7 +29408,7 @@
   },
   "mn7:11.1": {
     "pi": "Yathodhi kho pana me cattaṁ vantaṁ muttaṁ pahīnaṁ paṭinissaṭṭhan ti labhati atthavedaṁ labhati dhammavedaṁ labhati dhammūpasaṁhitaṁ pāmojjaṁ",
-    "zh": "就此而言，「凡我已捨棄的、〔vantaṁ資料不足〕的、已釋放的、已捨離的」——他獲得對義理的喜悅，獲得對法的喜悅，獲得與法相應的欣喜。"
+    "zh": "就此而言，「凡我已捨棄的、已吐出的、已釋放的、已捨離的、已放棄的」——他獲得對義理的喜悅，獲得對法的喜悅，獲得與法相應的欣喜。"
   },
   "mn7:11.2": {
     "pi": "pamuditassa pīti jāyati pītimanassa kāyo passambhati passaddhakāyo sukhaṁ vedeti sukhino cittaṁ samādhiyati",
@@ -29416,7 +29416,7 @@
   },
   "mn7:12.1": {
     "pi": "Sa kho so bhikkhave bhikkhu evaṁsīlo evaṁdhammo evaṁpañño sālīnañcepi piṇḍapātaṁ bhuñjati vicitakāḷakaṁ anekasūpaṁ anekabyañjanaṁ nevassa taṁ hoti antarāyāya",
-    "zh": "諸比丘，那位如此具戒、如此之法、如此具慧的比丘，食用已揀去黑粒、備有多種羹湯與多種菜餚的缽食，對他而言，那也不成障礙。"
+    "zh": "諸比丘，那位如此具戒、如此之法、如此具慧的比丘，即使食用已揀去黑粒的精米、備有多種羹湯與多種菜餚的缽食，對他而言，那也不成障礙。"
   },
   "mn7:12.2": {
     "pi": "Seyyathāpi bhikkhave vatthaṁ saṅkiliṭṭhaṁ malaggahitaṁ acchodakaṁ āgamma parisuddhaṁ hoti pariyodātaṁ ukkāmukhaṁ vā panāgamma jātarūpaṁ parisuddhaṁ hoti pariyodātaṁ",
@@ -29424,7 +29424,7 @@
   },
   "mn7:12.3": {
     "pi": "evameva kho bhikkhave bhikkhu evaṁsīlo evaṁdhammo evaṁpañño sālīnañcepi piṇḍapātaṁ bhuñjati vicitakāḷakaṁ anekasūpaṁ anekabyañjanaṁ nevassa taṁ hoti antarāyāya",
-    "zh": "諸比丘，同樣地，如此具戒、如此之法、如此具慧的比丘，食用已揀去黑粒、備有多種羹湯與多種菜餚的缽食，對他而言，那也不成障礙。"
+    "zh": "諸比丘，同樣地，如此具戒、如此之法、如此具慧的比丘，即使食用已揀去黑粒的精米、備有多種羹湯與多種菜餚的缽食，對他而言，那也不成障礙。"
   },
   "mn7:13.1": {
     "pi": "So mettāsahagatena cetasā ekaṁ disaṁ pharitvā viharati tathā dutiyaṁ tathā tatiyaṁ tathā catutthaṁ Iti uddhamadho tiriyaṁ sabbadhi sabbattatāya sabbāvantaṁ lokaṁ mettāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā viharati",
@@ -29456,7 +29456,7 @@
   },
   "mn7:18.3": {
     "pi": "Khīṇā jāti vusitaṁ brahmacariyaṁ kataṁ karaṇīyaṁ nāparaṁ itthattāyā ti pajānāti",
-    "zh": "他了知：『生已盡，梵行已成就，應作已作，不再另有（須作之事）。』"
+    "zh": "他了知：『生已盡，梵行已成就，應作已作，不更受後有。』"
   },
   "mn7:18.4": {
     "pi": "Ayaṁ vuccati bhikkhave",
@@ -29476,7 +29476,7 @@
   },
   "mn7:19.3": {
     "pi": "gacchati pana bhavaṁ gotamo bāhukaṁ nadiṁ sināyitun ti",
-    "zh": "「那麼，尊者瞿曇是否前往婆呼迦河？」"
+    "zh": "「那麼，尊者瞿曇是否前往婆呼迦河沐浴？」"
   },
   "mn7:19.4": {
     "pi": "Kiṁ brāhmaṇa bāhukāya nadiyā",
@@ -29484,11 +29484,11 @@
   },
   "mn7:19.5": {
     "pi": "Kiṁ bāhukā nadī karissatī ti",
-    "zh": "「什麼是芭呼迦河？」〔引語訖〕"
+    "zh": "「芭呼迦河能做什麼呢？」"
   },
   "mn7:19.6": {
     "pi": "Lokkhasammatā hi bho gotama bāhukā nadī bahujanassa puññasammatā hi bho gotama bāhukā nadī bahujanassa bāhukāya pana nadiyā bahujano pāpakammaṁ kataṁ pavāhetī ti",
-    "zh": "「喬達摩尊者，芭呼迦河確實被世人認為能給予清淨，確實被眾多人認為有功德；然而，喬達摩尊者，眾多人藉由芭呼迦河所造作的惡業……」〔引語訖〕"
+    "zh": "「喬達摩尊者，芭呼迦河確實被世人認為能給予清淨，確實被眾多人認為有功德；然而，喬達摩尊者，眾多人藉由芭呼迦河沖去所造作的惡業。」"
   },
   "mn7:20.1": {
     "pi": "Atha kho bhagavā sundarikabhāradvājaṁ brāhmaṇaṁ gāthāhi ajjhabhāsi",
@@ -29540,7 +29540,7 @@
   },
   "mn7:20.13": {
     "pi": "Suddhassuposatho sadā",
-    "zh": "常常"
+    "zh": "對清淨者而言，布薩常常（臨在）。"
   },
   "mn7:20.14": {
     "pi": "Suddhassa sucikammassa",
@@ -29600,7 +29600,7 @@
   },
   "mn7:21.5": {
     "pi": "Labheyyāhaṁ bhoto gotamassa santike pabbajjaṁ labheyyaṁ upasampadan ti",
-    "zh": "願我得於尊者喬答摩座下出家。"
+    "zh": "願我得於尊者喬答摩座下出家，願得具足戒。"
   },
   "mn7:22.1": {
     "pi": "Alattha kho sundarikabhāradvājo brāhmaṇo bhagavato santike pabbajjaṁ alattha upasampadaṁ",
@@ -30260,7 +30260,7 @@
   },
   "mn8:4.3": {
     "pi": "sallekhena viharāmī ti",
-    "zh": "「這是磨除。」"
+    "zh": "「我以磨除而住。」"
   },
   "mn8:4.4": {
     "pi": "Na kho panete cunda ariyassa vinaye sallekhā vuccanti",
@@ -30280,7 +30280,7 @@
   },
   "mn8:5.3": {
     "pi": "sallekhena viharāmī ti",
-    "zh": "「這是磨除。」"
+    "zh": "「我以磨除而住。」"
   },
   "mn8:5.4": {
     "pi": "Na kho panete cunda ariyassa vinaye sallekhā vuccanti",
@@ -30300,7 +30300,7 @@
   },
   "mn8:6.3": {
     "pi": "sallekhena viharāmī ti",
-    "zh": "「（這是）以消除（而修行）。」"
+    "zh": "「我以消除而住。」"
   },
   "mn8:6.4": {
     "pi": "Na kho panete cunda ariyassa vinaye sallekhā vuccanti",
@@ -30320,7 +30320,7 @@
   },
   "mn8:7.3": {
     "pi": "sallekhena viharāmī ti",
-    "zh": "「（這是）以消除（而修行）。」"
+    "zh": "「我以消除而住。」"
   },
   "mn8:7.4": {
     "pi": "Na kho panete cunda ariyassa vinaye sallekhā vuccanti",
@@ -30340,7 +30340,7 @@
   },
   "mn8:8.3": {
     "pi": "sallekhena viharāmī ti",
-    "zh": "「（此乃）以磨滅（之道）。」"
+    "zh": "「我以磨滅而住。」"
   },
   "mn8:8.4": {
     "pi": "Na kho panete cunda ariyassa vinaye sallekhā vuccanti",
@@ -30360,7 +30360,7 @@
   },
   "mn8:9.3": {
     "pi": "sallekhena viharāmī ti",
-    "zh": "「（此乃）以磨滅（之道）。」"
+    "zh": "「我以磨滅而住。」"
   },
   "mn8:9.4": {
     "pi": "Na kho panete cunda ariyassa vinaye sallekhā vuccanti",
@@ -30380,7 +30380,7 @@
   },
   "mn8:10.3": {
     "pi": "sallekhena viharāmī ti",
-    "zh": "「……以磨除之法。」"
+    "zh": "「我以磨除而住。」"
   },
   "mn8:10.4": {
     "pi": "Na kho panete cunda ariyassa vinaye sallekhā vuccanti",
@@ -30400,7 +30400,7 @@
   },
   "mn8:11.3": {
     "pi": "sallekhena viharāmī ti",
-    "zh": "「……以磨除之法。」"
+    "zh": "「我以磨除而住。」"
   },
   "mn8:11.4": {
     "pi": "Na kho panete cunda ariyassa vinaye sallekhā vuccanti",
@@ -30596,7 +30596,7 @@
   },
   "mn8:13.0": {
     "pi": "2 Cittupapādapariyāya",
-    "zh": "引發心意之法門（段落標題）"
+    "zh": "引發心意之法門"
   },
   "mn8:13.1": {
     "pi": "Cittuppādampi kho ahaṁ cunda kusalesu dhammesu bahukāraṁ vadāmi ko pana vādo kāyena vācāya anuvidhīyanāsu",
@@ -30640,7 +30640,7 @@
   },
   "mn8:15.0": {
     "pi": "4 Uparibhāgapariyāya",
-    "zh": "向上部分之說法（段落標題）"
+    "zh": "向上部分之說法"
   },
   "mn8:15.1": {
     "pi": "Seyyathāpi cunda ye keci akusalā dhammā sabbe te adhobhāgaṅgamanīyā ye keci kusalā dhammā sabbe te uparibhāgaṅgamanīyā",
@@ -30652,7 +30652,7 @@
   },
   "mn8:15.3": {
     "pi": "sandiṭṭhiparāmāsiādhānaggāhiduppaṭinissaggissa purisapuggalassa asandiṭṭhiparāmāsianādhānaggāhisuppaṭinissaggitā hoti uparibhāgāya",
-    "zh": "……個人而言……是向上之助（此段為節略片段，僅保留部分語詞）"
+    "zh": "對於執取己見、緊抓不捨、難以捨棄己見的個人，不執取己見、不緊抓不捨、易於捨棄己見，是向上之助。"
   },
   "mn8:16.0": {
     "pi": "5 Parinibbānapariyāya",
@@ -30752,7 +30752,7 @@
   },
   "mn8:16.24": {
     "pi": "Thinamiddhapariyuṭṭhitassa purisapuggalassa vigatathinamiddhatā hoti parinibbānāya",
-    "zh": "對於那個人，遠離惛沉睡眠的狀態得以生起，趨向般涅槃。"
+    "zh": "對於為惛沉睡眠所纏縛的人，遠離惛沉睡眠的狀態得以生起，趨向般涅槃。"
   },
   "mn8:16.25": {
     "pi": "Uddhatassa purisapuggalassa anuddhaccaṁ hoti parinibbānāya",
@@ -30872,7 +30872,7 @@
   },
   "mn8:17.7": {
     "pi": "sandhayo pañca desitā",
-    "zh": "五個連聲（連音）已宣說。"
+    "zh": "五個段落已宣說。"
   },
   "mn8:17.8": {
     "pi": "Sallekho nāma suttanto",
@@ -30916,7 +30916,7 @@
   },
   "mn9:2.2": {
     "pi": "Kittāvatā nu kho āvuso ariyasāvako sammādiṭṭhi hoti ujugatāssa diṭṭhi dhamme aveccappasādena samannāgato āgato imaṁ saddhamman ti",
-    "zh": "「賢友，聖弟子以何種方式成為具正見者，具備對諸法的確立淨信，來至於此〔……〕？」（本段 t7、t14 未見於所提供資料。）"
+    "zh": "「賢友，聖弟子以何種方式成為具正見者，見解正直，具備對諸法的確立淨信，來至於此正法？」"
   },
   "mn9:2.3": {
     "pi": "Dūratopi kho mayaṁ āvuso āgaccheyyāma āyasmato sāriputtassa santike etassa bhāsitassa atthamaññātuṁ",
@@ -30928,11 +30928,11 @@
   },
   "mn9:2.5": {
     "pi": "Āyasmato sāriputtassa sutvā bhikkhū dhāressantī ti",
-    "zh": "諸比丘聽聞了尊者舍利弗（所說之話）……"
+    "zh": "諸比丘聽聞了尊者舍利弗（所說之話），將會憶持。"
   },
   "mn9:2.6": {
     "pi": "Tena hi āvuso suṇātha sādhukaṁ manasi karotha bhāsissāmī ti",
-    "zh": "「那麼，諸友，你們聽，放在心上。」"
+    "zh": "「那麼，諸友，你們聽，放在心上，我將說。」"
   },
   "mn9:2.7": {
     "pi": "Evamāvuso ti kho te bhikkhū āyasmato sāriputtassa paccassosuṁ",
@@ -31032,7 +31032,7 @@
   },
   "mn9:11.2": {
     "pi": "Cattārome āvuso āhārā bhūtānaṁ vā sattānaṁ ṭhitiyā sambhavesīnaṁ vā anuggahāya",
-    "zh": "「朋友，這四種食，是為了諸現存有情或眾生的維持，或為了尋求再生者的（資助）。」（anuggahāya 依所提供資料作「不執取」，此處傳統上有不同理解）"
+    "zh": "「朋友，這四種食，是為了諸現存有情或眾生的維持，或為了尋求再生者的（資助）。」"
   },
   "mn9:11.3": {
     "pi": "Katame cattāro",
@@ -31128,7 +31128,7 @@
   },
   "mn9:18.3": {
     "pi": "sammādiṭṭhi pe sammāsamādhi",
-    "zh": "正見……乃至……正定（省略格式，中間各正道項目依序略去）"
+    "zh": "正見……乃至……正定"
   },
   "mn9:18.4": {
     "pi": "ayaṁ vuccatāvuso dukkhanirodhagāminī paṭipadā",
@@ -31208,7 +31208,7 @@
   },
   "mn9:23.2": {
     "pi": "ettāvatāpi kho āvuso ariyasāvako sammādiṭṭhi hoti ujugatāssa diṭṭhi dhamme aveccappasādena samannāgato āgato imaṁ saddhamman ti",
-    "zh": "就此而言，確實，賢友，聖弟子是具正見者，持有見解，對諸法以親證淨信具足，已來到此。（引語終）"
+    "zh": "就此而言，確實，賢友，聖弟子是具正見者，持有見解，對諸法以親證淨信具足，已來到此正法。"
   },
   "mn9:24.1": {
     "pi": "Sādhāvuso ti kho pe apucchuṁ",
@@ -31256,7 +31256,7 @@
   },
   "mn9:27.2": {
     "pi": "ettāvatāpi kho āvuso ariyasāvako sammādiṭṭhi hoti ujugatāssa diṭṭhi dhamme aveccappasādena samannāgato āgato imaṁ saddhamman ti",
-    "zh": "賢友，就此而言，聖弟子確實成為具正見的……具有正見、對諸法以如實信成就、已到達此……（引述）"
+    "zh": "賢友，就此而言，聖弟子確實成為具正見者，見解正直，對諸法以如實信成就，已到達此正法。"
   },
   "mn9:28.1": {
     "pi": "Sādhāvuso ti kho pe apucchuṁ",
@@ -31264,7 +31264,7 @@
   },
   "mn9:28.2": {
     "pi": "siyā panāvuso pe",
-    "zh": "然而，賢友，或許……（縮略）"
+    "zh": "然而，賢友，或許……（以下省略）"
   },
   "mn9:29.1": {
     "pi": "siyā āvuso",
@@ -31276,7 +31276,7 @@
   },
   "mn9:29.3": {
     "pi": "ettāvatāpi kho āvuso ariyasāvako sammādiṭṭhi hoti ujugatāssa diṭṭhi dhamme aveccappasādena samannāgato āgato imaṁ saddhammaṁ",
-    "zh": "賢友，就此而言，聖弟子確實成為具正見的……具有正見、對諸法以如實信成就、已到達此正法。"
+    "zh": "賢友，就此而言，聖弟子確實成為具正見者，見解正直，對諸法以如實信成就，已到達此正法。"
   },
   "mn9:30.1": {
     "pi": "Katamo panāvuso bhavo katamo bhavasamudayo katamo bhavanirodho katamā bhavanirodhagāminī paṭipadā",
@@ -31284,7 +31284,7 @@
   },
   "mn9:30.2": {
     "pi": "Tayome āvuso bhavā",
-    "zh": "賢友，此三者……"
+    "zh": "賢友，有此三種有。"
   },
   "mn9:30.3": {
     "pi": "kāmabhavo rūpabhavo arūpabhavo",
@@ -31304,7 +31304,7 @@
   },
   "mn9:31.2": {
     "pi": "Ettāvatāpi kho āvuso ariyasāvako sammādiṭṭhi hoti ujugatāssa diṭṭhi dhamme aveccappasādena samannāgato āgato imaṁ saddhamman ti",
-    "zh": "賢友，到此程度，聖弟子便是正見者，具足對諸法以透徹信心的見解，到達此……（t6、t13 未見於所提供資料，從略）"
+    "zh": "賢友，到此程度，聖弟子便是正見者，見解正直，對諸法具足透徹信心，到達此正法。"
   },
   "mn9:32.1": {
     "pi": "Sādhāvuso ti kho pe apucchuṁ",
@@ -31352,7 +31352,7 @@
   },
   "mn9:35.2": {
     "pi": "ettāvatāpi kho āvuso ariyasāvako sammādiṭṭhi hoti ujugatāssa diṭṭhi dhamme aveccappasādena samannāgato āgato imaṁ saddhamman ti",
-    "zh": "「諸賢，僅此而已，聖弟子即成為具正見者，持見，以於法之不壞淨信成就，來到此。」"
+    "zh": "「諸賢，僅此而已，聖弟子即成為具正見者，持見，以於法之不壞淨信成就，來到此正法。」"
   },
   "mn9:36.1": {
     "pi": "Sādhāvuso ti kho pe apucchuṁ",
@@ -31400,7 +31400,7 @@
   },
   "mn9:39.2": {
     "pi": "ettāvatāpi kho āvuso ariyasāvako sammādiṭṭhi hoti ujugatāssa diṭṭhi dhamme aveccappasādena samannāgato āgato imaṁ saddhamman ti",
-    "zh": "賢友，聖弟子僅憑如此，便成為具足正見者，對諸法具備透徹的淨信，已來到此。」"
+    "zh": "賢友，聖弟子僅憑如此，便成為具足正見者，對諸法具備透徹的淨信，已來到此正法。」"
   },
   "mn9:40.1": {
     "pi": "Sādhāvuso ti kho pe apucchuṁ",
@@ -31448,7 +31448,7 @@
   },
   "mn9:43.2": {
     "pi": "ettāvatāpi kho āvuso ariyasāvako sammādiṭṭhi hoti ujugatāssa diṭṭhi dhamme aveccappasādena samannāgato āgato imaṁ saddhamman ti",
-    "zh": "諸賢，就到這個程度，聖弟子確實具有正見——以見解傾向於諸法，具足如實確信，已來到此（法）。"
+    "zh": "諸賢，就到這個程度，聖弟子確實具有正見——以見解傾向於諸法，具足如實確信，已來到此正法。"
   },
   "mn9:44.1": {
     "pi": "Sādhāvuso ti kho pe apucchuṁ",
@@ -31496,7 +31496,7 @@
   },
   "mn9:47.2": {
     "pi": "ettāvatāpi kho āvuso ariyasāvako sammādiṭṭhi hoti ujugatāssa diṭṭhi dhamme aveccappasādena samannāgato āgato imaṁ saddhamman ti",
-    "zh": "賢友，聖弟子乃至如此成為具正見者，具見，以如理信具足於（諸法），已到達此……」"
+    "zh": "賢友，聖弟子乃至如此成為具正見者，具見，以如理信具足於（諸法），已到達此正法。」"
   },
   "mn9:48.1": {
     "pi": "Sādhāvuso ti kho pe apucchuṁ",
@@ -31504,7 +31504,7 @@
   },
   "mn9:48.2": {
     "pi": "siyā panāvuso pe",
-    "zh": "然而，賢友，或許……（縮略）"
+    "zh": "然而，賢友，或許……（以下省略）"
   },
   "mn9:49.1": {
     "pi": "siyā āvuso",
@@ -31524,7 +31524,7 @@
   },
   "mn9:50.2": {
     "pi": "Chayimāni āvuso āyatanāni",
-    "zh": "賢友，此六種感官基……"
+    "zh": "賢友，有此六處。"
   },
   "mn9:50.3": {
     "pi": "cakkhāyatanaṁ sotāyatanaṁ ghānāyatanaṁ jivhāyatanaṁ kāyāyatanaṁ manāyatanaṁ",
@@ -31536,23 +31536,23 @@
   },
   "mn9:50.5": {
     "pi": "sammādiṭṭhi pe sammāsamādhi",
-    "zh": "正見……〔資料不足〕……正定。"
+    "zh": "正見……乃至……正定。"
   },
   "mn9:51.1": {
     "pi": "Yato kho āvuso ariyasāvako evaṁ saḷāyatanaṁ pajānāti evaṁ saḷāyatanasamudayaṁ pajānāti evaṁ saḷāyatananirodhaṁ pajānāti evaṁ saḷāyatananirodhagāminiṁ paṭipadaṁ pajānāti so sabbaso rāgānusayaṁ pahāya pe dukkhassantakaro hoti",
-    "zh": "賢友，當聖弟子如此了知六處，如此了知六處之集起，如此了知六處之滅盡，如此了知趣向六處滅盡之道，彼完全應當捨棄貪的隨眠……〔資料不足〕……成為令苦終結者。"
+    "zh": "賢友，當聖弟子如此了知六處，如此了知六處之集起，如此了知六處之滅盡，如此了知趣向六處滅盡之道，彼完全捨棄貪的隨眠……（中略）……成為令苦終結者。"
   },
   "mn9:51.2": {
     "pi": "ettāvatāpi kho āvuso ariyasāvako sammādiṭṭhi hoti ujugatāssa diṭṭhi dhamme aveccappasādena samannāgato āgato imaṁ saddhamman ti",
-    "zh": "賢友，就此而言，聖弟子確實成為具正見者，具見，以基於理解的信心具足於諸法，已到達此……"
+    "zh": "賢友，就此而言，聖弟子確實成為具正見者，具見，以基於理解的信心具足於諸法，已到達此正法。"
   },
   "mn9:52.1": {
     "pi": "Sādhāvuso ti kho pe apucchuṁ",
-    "zh": "「善哉，賢友！」確實……〔資料不足〕……（他們）問道。"
+    "zh": "「善哉，賢友！」確實……（中略）……（他們）問道。"
   },
   "mn9:52.2": {
     "pi": "siyā panāvuso pe",
-    "zh": "而賢友，或許……〔資料不足〕……"
+    "zh": "而賢友，或許……（以下省略）"
   },
   "mn9:53.1": {
     "pi": "siyā āvuso",
@@ -31608,7 +31608,7 @@
   },
   "mn9:55.2": {
     "pi": "ettāvatāpi kho āvuso ariyasāvako sammādiṭṭhi hoti ujugatāssa diṭṭhi dhamme aveccappasādena samannāgato āgato imaṁ saddhamman ti",
-    "zh": "「朋友們，確實就到這程度，聖弟子成為具正見者，持有見地，就諸法而言以通達信心具備，已到達此。」"
+    "zh": "「朋友們，確實就到這程度，聖弟子成為具正見者，持有見地，就諸法而言以通達信心具備，已到達此正法。」"
   },
   "mn9:56.1": {
     "pi": "Sādhāvuso ti kho pe apucchuṁ",
@@ -31656,7 +31656,7 @@
   },
   "mn9:59.2": {
     "pi": "ettāvatāpi kho āvuso ariyasāvako sammādiṭṭhi hoti ujugatāssa diṭṭhi dhamme aveccappasādena samannāgato āgato imaṁ saddhamman ti",
-    "zh": "賢者，就此而言，聖弟子確實是具正見者，持有見地，以對諸法的親證淨信而具足，已來到此〔法〕。"
+    "zh": "賢者，就此而言，聖弟子確實是具正見者，持有見地，以對諸法的親證淨信而具足，已來到此正法。"
   },
   "mn9:60.1": {
     "pi": "Sādhāvuso ti kho pe apucchuṁ",
@@ -31704,7 +31704,7 @@
   },
   "mn9:63.2": {
     "pi": "ettāvatāpi kho āvuso ariyasāvako sammādiṭṭhi hoti ujugatāssa diṭṭhi dhamme aveccappasādena samannāgato āgato imaṁ saddhamman ti",
-    "zh": "賢友，就到此程度，聖弟子便是具正見者，於諸法中，具足體證的淨信，到達此……"
+    "zh": "賢友，就到此程度，聖弟子便是具正見者，於諸法中，具足體證的淨信，到達此正法。"
   },
   "mn9:64.1": {
     "pi": "Sādhāvuso ti kho pe apucchuṁ",
@@ -31748,11 +31748,11 @@
   },
   "mn9:67.1": {
     "pi": "Yato kho āvuso ariyasāvako evaṁ avijjaṁ pajānāti evaṁ avijjāsamudayaṁ pajānāti evaṁ avijjānirodhaṁ pajānāti evaṁ avijjānirodhagāminiṁ paṭipadaṁ pajānāti so sabbaso rāgānusayaṁ pahāya paṭighānusayaṁ paṭivinodetvā asmī ti diṭṭhimānānusayaṁ samūhanitvā avijjaṁ pahāya vijjaṁ uppādetvā diṭṭheva dhamme dukkhassantakaro hoti",
-    "zh": "「友啊，當聖弟子如此明知無明、如此明知無明之集、如此明知無明之滅、如此明知導向無明之滅之道，彼便以一切方式捨棄貪的隨眠，消除瞋的隨眠，連根拔除見與慢的隨眠，捨棄無明、令（明）生起，從而（依提供資料詞義）於現見諸法中成為使苦終結者。」"
+    "zh": "「友啊，當聖弟子如此明知無明、如此明知無明之集、如此明知無明之滅、如此明知導向無明之滅之道，彼便以一切方式捨棄貪的隨眠，消除瞋的隨眠，連根拔除見與慢的隨眠，捨棄無明、令（明）生起，從而於現見諸法中成為使苦終結者。」"
   },
   "mn9:67.2": {
     "pi": "ettāvatāpi kho āvuso ariyasāvako sammādiṭṭhi hoti ujugatāssa diṭṭhi dhamme aveccappasādena samannāgato āgato imaṁ saddhamman ti",
-    "zh": "「朋友，僅此，聖弟子即是具正見者，具足於法中不壞的淨信，已來到此——」"
+    "zh": "「朋友，僅此，聖弟子即是具正見者，具足於法中不壞的淨信，已來到此正法。」"
   },
   "mn9:68.1": {
     "pi": "Sādhāvuso ti kho te bhikkhū āyasmato sāriputtassa bhāsitaṁ abhinanditvā anumoditvā āyasmantaṁ sāriputtaṁ uttari pañhaṁ apucchuṁ",
@@ -31760,7 +31760,7 @@
   },
   "mn9:68.2": {
     "pi": "siyā panāvuso aññopi pariyāyo yathā ariyasāvako sammādiṭṭhi hoti ujugatāssa diṭṭhi dhamme aveccappasādena samannāgato āgato imaṁ saddhamman ti",
-    "zh": "「『然而，朋友，是否還有另一種方式，使聖弟子成為具正見者，具足於法中不壞的淨信，已來到此？』」"
+    "zh": "「『然而，朋友，是否還有另一種方式，使聖弟子成為具正見者，具足於法中不壞的淨信，已來到此正法？』」"
   },
   "mn9:69.1": {
     "pi": "Siyā āvuso",
