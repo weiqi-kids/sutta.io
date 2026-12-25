@@ -2104,7 +2104,7 @@
   },
   "mn12:3.5": {
     "pi": "Yassa ca khvāssa atthāya dhammo desito so niyyāti takkarassa sammā dukkhakkhayāyā ti",
-    "zh": "確實，為他所宣說的那法，能引導實踐者居住（於……）——（資料缺 t10，句義不完整）「」。"
+    "zh": "但他為某個目的所宣說的法，確實能引導照著實踐的人，走到苦的完全滅盡。"
   },
   "mn12:3.6": {
     "pi": "Atha kho āyasmā sāriputto vesāliyaṁ piṇḍāya caritvā pacchābhattaṁ piṇḍapātapaṭikkanto yena bhagavā tenupasaṅkami upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi Ekamantaṁ nisinno kho āyasmā sāriputto bhagavantaṁ etadavoca",
@@ -2128,7 +2128,7 @@
   },
   "mn12:3.11": {
     "pi": "Yassa ca khvāssa atthāya dhammo desito so niyyāti takkarassa sammā dukkhakkhayāyā ti",
-    "zh": "確實，為他所宣說的那法，能引導實踐者居住（於……）——（資料缺 t10，句義不完整）「」。"
+    "zh": "但他為某個目的所宣說的法，確實能引導照著實踐的人，走到苦的完全滅盡。"
   },
   "mn12:4.1": {
     "pi": "Kodhano heso sāriputta sunakkhatto moghapuriso",
@@ -6860,7 +6860,7 @@
   },
   "mn17:26.6": {
     "pi": "Ye ca kho ime pabbajitena jīvitaparikkhārā samudānetabbā cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhārā te appakasirena samudāgacchantī ti",
-    "zh": "『凡是出家者應當籌備的生活資具——袈裟、缽食、住所、病緣醫藥資具——這些都能輕易地獲得。』（引語作結；t10 token 資料缺漏，samudāgacchanti 動詞省略）"
+    "zh": "『凡是出家者應當籌備的生活資具——袈裟、缽食、住所、病緣醫藥資具——這些都能輕易地獲得。』"
   },
   "mn17:26.7": {
     "pi": "Tena bhikkhave bhikkhunā yāvajīvampi so puggalo anubandhitabbo na pakkamitabbaṁ api panujjamānenapī ti",
@@ -10559,7 +10559,7 @@
   },
   "mn22:3.4": {
     "pi": "Evaṁ byā kho ahaṁ āvuso bhagavatā dhammaṁ desitaṁ ājānāmi yathā yeme antarāyikā dhammā vuttā bhagavatā te paṭisevato nālaṁ antarāyāyā ti",
-    "zh": "如此，確實，朋友們，我了解世尊所宣說之具有如此性質的法——那些被世尊說為有障礙性質的諸法（t18 資料缺漏），修習那些法者並不足以（為障礙）。"
+    "zh": "「確實如此，賢友們，我這樣了知世尊所說的法：世尊說是障礙的那些法，對受用它們的人，並不足以成為障礙。」"
   },
   "mn22:3.5": {
     "pi": "Atha kho tepi bhikkhū ariṭṭhaṁ bhikkhuṁ gaddhabādhipubbaṁ etasmā pāpakā diṭṭhigatā vivecetukāmā samanuyuñjanti samanugāhanti samanubhāsanti",
@@ -10699,11 +10699,11 @@
   },
   "mn22:3.39": {
     "pi": "evaṁ byā kho ahaṁ āvuso bhagavatā dhammaṁ desitaṁ ājānāmi yathā yeme antarāyikā dhammā vuttā bhagavatā te paṭisevato nālaṁ antarāyāyā ti",
-    "zh": "「道友，我確實如此了知世尊所宣說之法：凡世尊所說的那些障礙之法，對修習者而言不適合……（資料缺 t18，句意不完整）。」"
+    "zh": "「確實如此，賢友們，我這樣了知世尊所說的法：世尊說是障礙的那些法，對受用它們的人，並不足以成為障礙。」"
   },
   "mn22:4.1": {
     "pi": "Yato kho mayaṁ bhante nāsakkhimha ariṭṭhaṁ bhikkhuṁ gaddhabādhipubbaṁ etasmā pāpakā diṭṭhigatā vivecetuṁ atha mayaṁ etamatthaṁ bhagavato ārocemā ti",
-    "zh": "「尊者，既然我們無法使那位前捕鷹者阿利吒比丘從此邪見中分離，我們便將此事（稟告）世尊。」（資料缺 t16，句意不完整）"
+    "zh": "「尊者，由於我們無法使那位前捕鷹者阿利吒比丘脫離這惡見，我們便將此事稟告世尊。」"
   },
   "mn22:5.1": {
     "pi": "Atha kho bhagavā aññataraṁ bhikkhuṁ āmantesi",
@@ -10715,7 +10715,7 @@
   },
   "mn22:5.3": {
     "pi": "satthā taṁ āvuso ariṭṭha āmantetī ti",
-    "zh": "「『道友阿利吒，導師（召喚）你。』（資料缺 t4，動詞不見於提供資料）」"
+    "zh": "「『賢友阿利吒，導師召喚你。』」"
   },
   "mn22:5.4": {
     "pi": "Evaṁ bhante ti kho so bhikkhu bhagavato paṭissutvā yena ariṭṭho bhikkhu gaddhabādhipubbo tenupasaṅkami upasaṅkamitvā ariṭṭhaṁ bhikkhuṁ gaddhabādhipubbaṁ etadavoca",
@@ -25882,7 +25882,7 @@
   },
   "mn3:5.1": {
     "pi": "Kittāvatā nu kho āvuso satthu pavivittassa viharato sāvakā vivekaṁ nānusikkhanti kittāvatā ca pana satthu pavivittassa viharato sāvakā vivekamanusikkhantī ti",
-    "zh": "「賢友，以何種方式，住於遠離的導師的聲聞弟子們不隨學遠離？又以何種方式，住於遠離的導師的聲聞弟子們〔隨學遠離〕？」（注：t17 資料缺失，據對句結構推定段末省略部分）"
+    "zh": "「賢友們，導師遠離而住時，弟子們怎樣是不隨學遠離？又怎樣是隨學遠離？」"
   },
   "mn3:5.2": {
     "pi": "Dūratopi kho mayaṁ āvuso āgacchāma āyasmato sāriputtassa santike etassa bhāsitassa atthamaññātuṁ",
