@@ -828,10 +828,10 @@ const { leafBook, leafSingle, slab, agamaScroll, jetavana } = heritage;
       aspect-ratio: auto;
       height: calc(100vh - var(--head) - var(--foot) - var(--ask));
       height: calc(100svh - var(--head) - var(--foot) - var(--ask));
-      object-position: 50% 30%;
+      object-position: 50% 0; /* 從照片頂端開始，繩圈才完整 */
     }
     .hero-text {
-      padding-top: clamp(20px, 5vh, 64px);
+      padding-top: clamp(20px, 3.4vh, 64px); /* 窄一點的電腦，副標才不會壓到灰色繩頭 */
     }
     .hero-text h1 {
       font-size: min(7.6vw, 14vh, 7rem);
@@ -852,6 +852,15 @@ const { leafBook, leafSingle, slab, agamaScroll, jetavana } = heritage;
       min-height: var(--ask);
       align-items: center;
       margin-bottom: 0;
+    }
+  }
+  @media (min-width: 1200px) and (min-height: 500px) and (orientation: landscape) {
+    /* 繩圈頂端在照片寬度的 4% 處：往上只裁 2.6vw，繩圈整個留著，貝葉也多露一點；照片沒有多餘高度可裁時（100%）不留空 */
+    .hero-fig img {
+      object-position: 50% max(-2.6vw, 100%);
+    }
+    .hero-text {
+      padding-top: clamp(20px, 5vh, 64px);
     }
   }
 </style>
