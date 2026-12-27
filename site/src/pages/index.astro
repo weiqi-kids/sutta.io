@@ -781,4 +781,77 @@ const { leafBook, leafSingle, slab, agamaScroll, jetavana } = heritage;
       align-self: end;
     }
   }
+
+  /* ── 第一個畫面剛好一個螢幕（2026-12-27）：頁首＋照片＋說明＋「你想問的是」，問題清單接在下面。
+        --head＝頁首高（56px＋1px 線）、--foot＝照片說明列、--ask＝提問標題列；照片吃掉剩下的高度。
+        螢幕矮於 500px（手機橫放）與直式平板照原本排版。 ── */
+  .hero,
+  .ask {
+    --head: 57px;
+    --foot: 2.6rem;
+    --ask: 6.6rem;
+  }
+  @media (max-width: 767.98px) and (min-height: 500px) {
+    .hero-fig img {
+      height: calc(100vh - var(--head) - var(--foot) - var(--ask));
+      height: calc(100svh - var(--head) - var(--foot) - var(--ask));
+      min-height: 15rem;
+      max-height: 44rem;
+    }
+    .hero-text {
+      padding-top: clamp(12px, 2.6vh, 22px);
+    }
+    .hero-value {
+      margin-top: clamp(4px, 1.2vh, 12px);
+    }
+    .hero-foot {
+      box-sizing: border-box;
+      min-height: var(--foot);
+      padding-top: var(--space-2);
+    }
+    .ask {
+      padding-top: 0;
+    }
+    .ask-head {
+      box-sizing: border-box;
+      min-height: var(--ask);
+      align-content: center;
+      margin-bottom: 0;
+    }
+  }
+  @media (min-width: 768px) and (min-height: 500px) and (orientation: landscape) {
+    .hero,
+    .ask {
+      --ask: clamp(5.25rem, 13vh, 8.5rem);
+    }
+    .hero-fig img {
+      aspect-ratio: auto;
+      height: calc(100vh - var(--head) - var(--foot) - var(--ask));
+      height: calc(100svh - var(--head) - var(--foot) - var(--ask));
+      object-position: 50% 30%;
+    }
+    .hero-text {
+      padding-top: clamp(20px, 5vh, 64px);
+    }
+    .hero-text h1 {
+      font-size: min(7.6vw, 14vh, 7rem);
+    }
+    .hero-value {
+      margin-top: var(--space-2);
+    }
+    .hero-foot {
+      box-sizing: border-box;
+      min-height: var(--foot);
+      padding-top: var(--space-2);
+    }
+    .ask {
+      padding-top: 0;
+    }
+    .ask-head {
+      box-sizing: border-box;
+      min-height: var(--ask);
+      align-items: center;
+      margin-bottom: 0;
+    }
+  }
 </style>
