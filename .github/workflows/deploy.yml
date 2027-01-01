@@ -65,6 +65,13 @@ jobs:
       - name: Secret scan on artifacts (BUILD §4)
         run: pnpm dlx tsx@4 scripts/scan-secrets.ts
 
+      # 給總管看板讀：這份檔跟著網站一起上線，部署沒成功時間就會停住，看板超過 36 小時就示警。
+      # name 要和看板設定裡的名稱完全相同。
+      - name: 寫入 health.json
+        run: |
+          t="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          printf '{"ok":true,"updated":"%s","max_age_hours":36,"jobs":[{"name":"每日重建與上線","ok":true,"last_ok":"%s"}]}\n' "$t" "$t" > site/dist/health.json
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site/dist
